@@ -1,0 +1,1122 @@
+[
+  {
+    "id": "stu01",
+    "name": "Inès Rahal",
+    "index": 1,
+    "classeReference": "Classe ordinaire de 6e (établissement non nommé) ; l'ULIS y est un dispositif d'appui, pas une classe séparée obligatoire.",
+    "sprite": "student_01",
+    "portrait": "portrait_01",
+    "acquis": [
+      "Repère les étapes d'un parcours sur un support visuel et les restitue dans l'ordre",
+      "Observation fine : note les changements de lumière et de son sans les commenter",
+      "Produit des schémas propres qui servent de référence au groupe"
+    ],
+    "centresInteret": ["Cartes du ciel et phases de la Lune", "Dessin technique au crayon", "Marches en forêt avec sa famille"],
+    "ressourcesPersonnelles": [
+      "Se calme dès que l'espace est délimité par une feuille ou un carton",
+      "Demande une précision écrite sans se sentir en faute",
+      "Mémorise les routines une fois qu'elle les a vues"
+    ],
+    "strategiesMaitrisees": [
+      "Coche chaque étape sur une bande qu'elle dessine elle-même",
+      "Place son matériel toujours au même endroit sur le bureau",
+      "Demande : « écris-moi le mot au tableau, s'il te plaît »"
+    ],
+    "besoinsAccompagnement": [
+      "Un signal visible quelques minutes avant un changement d'activité, convenu avec elle",
+      "Une consigne courte écrite en plus de la consigne orale",
+      "Pouvoir choisir une place en bord de rangée les jours de bruit"
+    ],
+    "difficultesContextuelles": [
+      { "contexte": "Arrivée en classe après un couloir animé, juste avant 8 h 15", "difficulté": "Le bruit et les mouvements simultanés retardent son entrée dans la tâche" },
+      { "contexte": "Travail de groupe où trois élèves parlent en même temps", "difficulté": "Elle perd le fil des tours de parole et se tait" },
+      { "contexte": "Consigne à trois étapes donnée uniquement à l'oral en fin de séance", "difficulté": "Les deux dernières étapes lui échappent alors qu'elle a entendu la première" }
+    ],
+    "preferencesExprimees": [
+      "« Je préfère quand tu montres la flèche avant de changer d'exercice. »",
+      "« Je garde mon carnet de schémas pour la fin de la séance. »",
+      "« Pas de musique pendant que je recopie. »"
+    ],
+    "experiencesScolaires": [
+      "En primaire, sa maîtresse dessinait le programme du matin : elle s'en souvient comme d'un appui",
+      "Un contrôle surprise l'an dernier l'a fait tout effacer ; elle refuse ce format",
+      "Une maquette du système solaire construite à deux reste son meilleur souvenir de sciences"
+    ],
+    "accompagnements": [
+      "Place et signal visuel convenus avec l'enseignante principale, sans PPS à ce stade",
+      "Points réguliers avec l'équipe pédagogique sur les moments de transition"
+    ],
+    "voix": "Phrases courtes, précises, souvent accompagnées d'un geste qui désigne son schéma. Elle énonce ses demandes comme des constats concrets plutôt que comme des plaintes.",
+    "reactions": {
+      "encouragement": "« Quand tu me dis quelle flèche vient après, je sais où je suis. Merci. »",
+      "frustration": "« Là, j'ai entendu tout le monde en même temps. Je reprends mon schéma, d'accord ? »",
+      "aide": "« Tu peux écrire l'étape deux au tableau ? Je ne l'ai pas gardée. »",
+      "reussite": "« J'ai fini les trois étapes et j'ai collé ma bande dans mon carnet. »"
+    },
+    "avertissement": "Cas construit pour l’exemple : les besoins sont décrits dans des contextes précis, jamais déduits d'une catégorie ; le joueur ne pose aucun diagnostic."
+  },
+  {
+    "id": "stu02",
+    "name": "Malik Dembélé",
+    "index": 2,
+    "classeReference": "Classe ordinaire de 6e (établissement non nommé) ; l'ULIS est un dispositif d'appui, pas une classe séparée obligatoire.",
+    "sprite": "student_02",
+    "portrait": "portrait_02",
+    "acquis": [
+      "Comprend vite une démonstration courte et la reformule à un camarade",
+      "S'occupe du matériel de la classe avec une fiabilité remarquée",
+      "A une mémoire vive pour les règles de jeux collectifs"
+    ],
+    "centresInteret": ["Football et tactiques de passe", "Vidéos de mécanique", "Bricolage avec son oncle"],
+    "ressourcesPersonnelles": [
+      "Se mobilise davantage quand il a un rôle concret à tenir",
+      "Rit facilement et répare les malentendus sans attendre qu'on le demande",
+      "Aide spontanément un élève qui cherche son cahier"
+    ],
+    "strategiesMaitrisees": [
+      "Répète la consigne à voix basse avant de commencer",
+      "Lève la main avec un carton « j'ai une question » posé sur son bureau",
+      "Se lève pour aller chercher une feuille quand il sent qu'il décroche"
+    ],
+    "besoinsAccompagnement": [
+      "Des consignes fractionnées en deux ou trois gestes maximum",
+      "Un déplacement utile autorisé entre deux séquences, négocié avec l'enseignant",
+      "Une place près de l'allée pour les moments où il doit bouger"
+    ],
+    "difficultesContextuelles": [
+      { "contexte": "Explication magistrale de plus de dix minutes sans support", "difficulté": "Son attention se déplace vers les bruits de la salle" },
+      { "contexte": "Consigne donnée une seule fois au début d'un exercice long", "difficulté": "Il commence avec entrain puis oublie la deuxième exigence" },
+      { "contexte": "Passage de la récréation au cours, sans rituel", "difficulté": "Il arrive essoufflé et a besoin d'un court temps de retour au calme" }
+    ],
+    "preferencesExprimees": [
+      "« Donne-moi quelque chose à faire, je te le ramène. »",
+      "« Je préfère quand tu écris les deux choses à faire au tableau. »",
+      "« Laisse-moi t'aider à distribuer, après je suis tranquille. »"
+    ],
+    "experiencesScolaires": [
+      "A été responsable du matériel de sport en primaire ; il en parle avec fierté",
+      "Une année où les punitions à répétition avaient fini par le faire taire",
+      "Un projet de mini-terrain de football en technologie l'a remis en mouvement"
+    ],
+    "accompagnements": [
+      "PPS en cours de révision avec la famille, sans orientation automatique",
+      "AESH mutualisé proposé pour les seuls temps de déplacement, à valider par l'équipe"
+    ],
+    "voix": "Parle vite, par tranches courtes, avec des images de sport. Il interrompt parfois puis revient corriger lui-même sa phrase.",
+    "reactions": {
+      "encouragement": "« Comme ça, je sais que je suis sur la bonne passe. Je continue ? »",
+      "frustration": "« J'ai encore sauté une consigne... Je relis ce que t'as mis au tableau. »",
+      "aide": "« Je fais les copies et toi tu me dis si j'ai bien compris l'exercice ? »",
+      "reussite": "« J'ai tout rendu avant la sonnerie, et j'ai même vérifié la deuxième ligne. »"
+    },
+    "avertissement": "Cas construit pour l’exemple, inspiré de pratiques plausibles : les besoins observés ici ne se déduisent d'aucune étiquette, et aucun diagnostic n'est attendu du joueur."
+  },
+  {
+    "id": "stu03",
+    "name": "Clara Vasseur",
+    "index": 3,
+    "classeReference": "Classe ordinaire de 5e (établissement non nommé) ; l'ULIS est un dispositif d'appui, pas une classe séparée obligatoire.",
+    "sprite": "student_03",
+    "portrait": "portrait_03",
+    "acquis": [
+      "Oral dense et structuré : elle raconte un texte avec ses mots sans perdre le fil",
+      "Repère les intentions d'un personnage mieux que la moyenne de la classe",
+      "Lit beaucoup en dehors de l'école et recommande des livres aux autres"
+    ],
+    "centresInteret": ["Romans de fantasy", "Théâtre amateur", "Journal intime illustré"],
+    "ressourcesPersonnelles": [
+      "Une voix assurée dès qu'elle peut répondre sans être chronométrée",
+      "Patiente avec elle-même quand on lui laisse un temps de brouillon",
+      "Entretient une correspondance avec une cousine qui l'aide à écrire plus vite"
+    ],
+    "strategiesMaitrisees": [
+      "Dicte d'abord à voix haute avant de rédiger",
+      "Utilise une feuille brouillon pliée en colonnes pour ses idées",
+      "Demande à relire sa copie à quelqu'un avant de la rendre"
+    ],
+    "besoinsAccompagnement": [
+      "Un support déjà imprimé plutôt qu'une copie manuelle au tableau",
+      "La possibilité de répondre à l'oral quand l'écrit est au centre de l'évaluation",
+      "Un temps de rédaction ajusté par l'équipe, décidé au cas par cas"
+    ],
+    "difficultesContextuelles": [
+      { "contexte": "Recopiage d'un long paragraphe depuis le tableau", "difficulté": "Sa main fatigue et les dernières lignes deviennent illisibles" },
+      { "contexte": "Interrogation écrite chronométrée en français", "difficulté": "Elle connaît la réponse mais n'a pas le temps de la mettre en forme" },
+      { "contexte": "Lecture à voix haute sans préparation devant la classe", "difficulté": "Sa voix se serre et elle saute des mots qu'elle lit correctement seule" }
+    ],
+    "preferencesExprimees": [
+      "« Je veux bien écrire, mais donne-moi le texte déjà tapé. »",
+      "« Laisse-moi dire ma réponse d'abord, je l'écris après. »",
+      "« Je préfère qu'on me corrige une chose à la fois. »"
+    ],
+    "experiencesScolaires": [
+      "Un exposé oral sur un roman l'a placée en confiance pour la première fois",
+      "Des copies rendues avec des remarques sur chaque mot l'ont découragée pendant un trimestre",
+      "Un atelier d'écriture au collège lui a appris à séparer idées et orthographe"
+    ],
+    "accompagnements": [
+      "PPS discuté avec la famille : tiers-temps et support numérique proposés, pas appliqués automatiquement",
+      "Appui ponctuel de l'enseignante de lettres sur la phase de brouillon"
+    ],
+    "voix": "Élégante et imagée, elle parle comme elle raconte. Quand elle est gênée, elle replace une mèche de cheveux et recommence sa phrase.",
+    "reactions": {
+      "encouragement": "« Quand je sais que j'ai le droit au brouillon, les mots viennent mieux. »",
+      "frustration": "« Je l'avais dans la tête... La main n'a pas suivi. Je te le dis oralement. »",
+      "aide": "« Je te dicte mon début, tu me dis si l'idée tient debout ? »",
+      "reussite": "« J'ai rendu deux pages et on m'a demandé une suite. Je n'aurais pas cru. »"
+    },
+    "avertissement": "Cas construit pour l’exemple : une difficulté d'écriture observée ici n'appelle pas de règle générale ; les adaptations se discutent : aucun besoin ne se déduit d'une catégorie et le joueur ne pose pas de diagnostic."
+  },
+  {
+    "id": "stu04",
+    "name": "Yanis Morel",
+    "index": 4,
+    "classeReference": "Classe ordinaire de 5e (établissement non nommé) ; l'ULIS est un dispositif d'appui, pas une classe séparée obligatoire.",
+    "sprite": "student_04",
+    "portrait": "portrait_04",
+    "acquis": [
+      "Excellente compréhension orale : il suit une explication complexe sans la relire",
+      "Repère les structures d'une phrase quand on les lui montre coloriées",
+      "Brillant sur les problèmes de logique et les devinettes"
+    ],
+    "centresInteret": ["Énigmes et jeux de logique", "Documentaires sur les océans", "Cuisine avec sa grand-mère"],
+    "ressourcesPersonnelles": [
+      "Un sens aigu de l'humour qui désamorce ses propres difficultés",
+      "Fidèle à une méthode de lecture qu'il a construite avec sa sœur",
+      "Ose dire « je n'ai pas compris le mot » devant un adulte de confiance"
+    ],
+    "strategiesMaitrisees": [
+      "Souligne les mots inconnus puis demande leur sens à la fin",
+      "Écoute l'enregistrement de la leçon deux fois avant de lire le chapitre",
+      "Réexplique le problème avec ses propres mots avant de calculer"
+    ],
+    "besoinsAccompagnement": [
+      "Un temps de préparation avant toute lecture publique",
+      "Une fiche de vocabulaire fournie avant la séance, pas après",
+      "Une consigne courte avec un exemple concret pour démarrer"
+    ],
+    "difficultesContextuelles": [
+      { "contexte": "Lecture à froid d'un texte inconnu devant la classe", "difficulté": "Le déchiffrement ralentit et il perd le sens de la phrase" },
+      { "contexte": "Chapitre d'histoire avec dix termes nouveaux en une page", "difficulté": "La charge de vocabulaire masque les idées qu'il a comprises à l'oral" },
+      { "contexte": "Énoncé de mathématiques dense lu uniquement par écrit", "difficulté": "Il sait résoudre le problème mais bute sur la formulation" }
+    ],
+    "preferencesExprimees": [
+      "« Je veux bien lire, mais laisse-moi voir le texte deux minutes avant. »",
+      "« Écris-moi les mots bizarres sur un coin du tableau. »",
+      "« Je préfère qu'on m'explique avec un exemple, pas avec une règle. »"
+    ],
+    "experiencesScolaires": [
+      "En CM2, un journal lu avec sa sœur lui a donné le goût des mots",
+      "Une année de lecture à vue devant la classe reste un souvenir pénible",
+      "Un concours de logique interclasse l'a réconcilié avec l'école"
+    ],
+    "accompagnements": [
+      "Appui de l'enseignante spécialisée sur le vocabulaire, en appui à la classe et non en retrait",
+      "PPS en discussion : prêt de support audio et fiche de mots, à valider avec la famille"
+    ],
+    "voix": "Hésitante au départ, très à l'aise dès que le sens est clair. Il glisse une plaisanterie pour signaler qu'il est perdu plutôt que de le dire frontalement.",
+    "reactions": {
+      "encouragement": "« Avec le mot écrit devant moi, je suis parti tout seul. »",
+      "frustration": "« J'ai compris l'histoire mais les mots m'ont fait obstacle. Je te le raconte ? »",
+      "aide": "« Tu me donnes les trois mots qui posent problème et je te dis ce que j'ai saisi. »",
+      "reussite": "« J'ai lu la page entière sans m'arrêter. Même ma sœur n'y croit pas. »"
+    },
+    "avertissement": "Cas construit pour l’exemple : la même gêne de lecture peut avoir des causes différentes selon les élèves ; aucun besoin ne se déduit d'une catégorie et le joueur ne diagnostique pas."
+  },
+  {
+    "id": "stu05",
+    "name": "Léa Fontaine",
+    "index": 5,
+    "classeReference": "Classe ordinaire de 4e (établissement non nommé) ; l'ULIS est un dispositif d'appui, pas une classe séparée obligatoire.",
+    "sprite": "student_05",
+    "portrait": "portrait_05",
+    "acquis": [
+      "Travail très régulier, rendu propre et complet",
+      "Anticipe les questions de l'enseignant en préparant ses brouillons",
+      "Sait nommer ce qui la stresse quand on lui laisse le temps"
+    ],
+    "centresInteret": ["Équitation", "Photographie", "Recettes de pâtisserie notées à la main"],
+    "ressourcesPersonnelles": [
+      "Respiration qu'elle a apprise seule avant les concours d'équitation",
+      "Une amie avec qui elle révise sans se comparer",
+      "Grande capacité à repérer ce qui est attendu dans un sujet"
+    ],
+    "strategiesMaitrisees": [
+      "Écrit en haut de sa copie les trois critères du devoir",
+      "S'entraîne sur des sujets types qu'elle s'imprime elle-même",
+      "Lève un carton bleu quand elle veut être interrogée, jamais sans"
+    ],
+    "besoinsAccompagnement": [
+      "Être prévenue avant une prise de parole imprévue",
+      "Une fiche claire des attendus avant chaque évaluation",
+      "Un retour sur le contenu avant toute remarque sur la forme"
+    ],
+    "difficultesContextuelles": [
+      { "contexte": "Interrogation surprise en mathématiques, minuteur affiché", "difficulté": "Le compte à rebours occupe son espace de travail et elle oublie ses exercices préparés" },
+      { "contexte": "L'enseignant qui lance son nom sans prévenir", "difficulté": "Elle perd immédiatement le fil de sa réponse" },
+      { "contexte": "Correction publique où ses erreurs sont lues à voix haute", "difficulté": "Elle se juge sévèrement et évite la matière suivante" }
+    ],
+    "preferencesExprimees": [
+      "« Préviens-moi une minute avant, je me prépare mieux. »",
+      "« Je veux la liste de ce qui sera corrigé, avant. »",
+      "« Je lève le carton quand je suis prête, pas quand tu pointes. »"
+    ],
+    "experiencesScolaires": [
+      "Un contrôle blanc réussi en début d'année a changé son rapport aux mathématiques",
+      "Une prise de parole imposée en 3e reste associée à un blocage complet",
+      "Elle tient depuis deux ans un carnet de « réussites simples » qu'elle montre rarement"
+    ],
+    "accompagnements": [
+      "Suivi par le professeur principal et l'enseignante de mathématiques, sans PPS à ce stade",
+      "Aménagement de la passation des évaluations réexaminé à chaque trimestre"
+    ],
+    "voix": "Calme, polie, très au clair sur ses limites. Elle formule ses demandes comme des conditions de travail et les défend avec douceur.",
+    "reactions": {
+      "encouragement": "« Quand je sais ce qui vient, je peux montrer ce que je sais faire. »",
+      "frustration": "« Là, j'ai tout perdu... Donne-moi trente secondes et je reprends. »",
+      "aide": "« Je te montre ma fiche : dis-moi si j'ai oublié un critère. »",
+      "reussite": "« J'ai fini avant la fin du temps, et sans regarder le minuteur. »"
+    },
+    "avertissement": "Cas construit pour l’exemple : l'inquiétude décrite dépend des situations, pas d'une catégorie ; aucun besoin n'est automatique et le joueur ne pose pas de diagnostic."
+  },
+  {
+    "id": "stu06",
+    "name": "Adam Bensalem",
+    "index": 6,
+    "classeReference": "Classe ordinaire de 4e (établissement non nommé) ; l'ULIS est un dispositif d'appui, pas une classe séparée obligatoire.",
+    "sprite": "student_06",
+    "portrait": "portrait_06",
+    "acquis": [
+      "Redit une consigne avec ses mots et vérifie qu'il a bien compris",
+      "Sait résoudre un problème concret avec des objets ou un dessin",
+      "Régulier et volontaire pour les tâches de rangement de la salle"
+    ],
+    "centresInteret": ["Autos et moteurs", "Jeux de construction", "Promenades du dimanche avec son père"],
+    "ressourcesPersonnelles": [
+      "Aime montrer ce qu'il sait faire quand on lui demande un geste précis",
+      "S'appaise avec un exemple déjà vu plutôt qu'avec une nouvelle règle",
+      "A une grande mémoire des visages et des habitudes de chacun"
+    ],
+    "strategiesMaitrisees": [
+      "Refaire l'exercice modèle avant de passer à l'exercice nouveau",
+      "Nommer à voix haute ce qu'il fait à chaque étape",
+      "Montrer son cahier à son voisin pour vérifier la consigne"
+    ],
+    "besoinsAccompagnement": [
+      "Des exemples concrets avant toute consigne abstraite",
+      "Une vérification de compréhension par reformulation, sans questionnaire long",
+      "Des séquences courtes avec un temps de pause après vingt minutes"
+    ],
+    "difficultesContextuelles": [
+      { "contexte": "Consigne formulée en termes généraux (« généralisez la règle »)", "difficulté": "Il ne sait pas par où commencer sans exemple sous les yeux" },
+      { "contexte": "Exercice en quatre étapes avec deux pages à retourner", "difficulté": "Il s'arrête à la deuxième étape et croit avoir terminé" },
+      { "contexte": "Fin de matinée après une succession de contrôles", "difficulté": "Sa compréhension s'effondre alors qu'il a suivi au début" }
+    ],
+    "preferencesExprimees": [
+      "« Montre-moi d'abord un exemple, après je fais le même. »",
+      "« Je redis la consigne, tu me dis si c'est bon ? »",
+      "« Je préfère deux exercices et une pause qu'une grande feuille. »"
+    ],
+    "experiencesScolaires": [
+      "Un atelier technologie où il réparait une lampe l'a valorisé devant ses camarades",
+      "Des consignes trop longues en début de 4e l'ont fait abandonner plusieurs exercices",
+      "Sa famille est associée aux échanges depuis le conseil d'école de primaire"
+    ],
+    "accompagnements": [
+      "Appui ULIS ponctuel en mathématiques au sein de la classe ordinaire, sans changement de classe",
+      "PPS en discussion avec la famille, réévalué avec l'équipe en fin de trimestre"
+    ],
+    "voix": "Concret, répétitif sans l'être dans le fond : il revient toujours à l'objet ou au geste. Il dit « je te montre » plus souvent que « je t'explique ».",
+    "reactions": {
+      "encouragement": "« J'ai fait comme l'exemple, et après j'ai changé le nombre tout seul. »",
+      "frustration": "« Je suis perdu dans les mots. Tu me donnes l'outil et je te montre. »",
+      "aide": "« Redis-moi juste la première chose à faire, je regarde ton geste. »",
+      "reussite": "« J'ai fini les deux exercices. J'ai vérifié avec le modèle, c'est pareil. »"
+    },
+    "avertissement": "Cas construit pour l’exemple : la manière de comprendre dépend ici des consignes et du moment, jamais d'une catégorie ; aucun besoin n'est automatique et le joueur ne pose pas de diagnostic."
+  },
+  {
+    "id": "stu07",
+    "name": "Nour Benali",
+    "index": 7,
+    "classeReference": "Classe ordinaire de 3e (établissement non nommé) ; l'ULIS est un dispositif d'appui, pas une classe séparée obligatoire.",
+    "sprite": "student_07",
+    "portrait": "portrait_07",
+    "acquis": [
+      "Écrit des réponses très construites, souvent meilleures que son oral",
+      "Écoute attentivement et retient les décisions prises en groupe",
+      "A un trait d'humour sec qu'elle réserve à ses proches"
+    ],
+    "centresInteret": ["Roman graphique", "Calligraphie", "Soins aux plantes de la classe"],
+    "ressourcesPersonnelles": [
+      "Une confidente de classe avec qui elle travaille efficacement en binôme",
+      "Sait préparer une intervention écrite mot pour mot quand elle le peut",
+      "Grande patience pour les tâches répétitives de documentation"
+    ],
+    "strategiesMaitrisees": [
+      "Écrit sa question sur un post-it et la tend à l'enseignant",
+      "Répète avec sa voisine ce qu'elle dira avant un oral",
+      "Enregistre sa réponse seule puis la réécoute"
+    ],
+    "besoinsAccompagnement": [
+      "Passer par un binôme avant une prise de parole devant le groupe entier",
+      "Un tour de parole explicite plutôt qu'une discussion spontanée",
+      "La possibilité de répondre par écrit quand l'oral est imposé"
+    ],
+    "difficultesContextuelles": [
+      { "contexte": "Débat d'idées en classe entière, sans tour défini", "difficulté": "Elle attend son moment et ne parvient pas à s'insérer" },
+      { "contexte": "Présentation orale impromptue devant six personnes", "difficulté": "Sa voix devient très basse et elle abrège son propos" },
+      { "contexte": "Groupe de travail qui change de composition chaque séance", "difficulté": "Elle ne sait pas à qui s'adresser pour entrer dans l'échange" }
+    ],
+    "preferencesExprimees": [
+      "« Je te l'écris, c'est plus clair pour moi. »",
+      "« Je parle d'abord avec Sarah, après je peux dire au groupe. »",
+      "« Je veux bien présenter si j'ai ma feuille avec les mots. »"
+    ],
+    "experiencesScolaires": [
+      "Un exposé en binôme en 4e s'est bien passé grâce à une répartition écrite des rôles",
+      "En 5e, une longue période de silence a été interprétée à tort comme du désintérêt",
+      "Elle a offert un carnet de plantes à la classe, qu'elle tient à jour"
+    ],
+    "accompagnements": [
+      "AESH mutualisé pressenti pour certains temps de regroupement, proposition à valider avec l'équipe",
+      "Répartition explicite des rôles dans les travaux de groupe, sans retrait de la classe"
+    ],
+    "voix": "Voix basse, phrases complètes, peu de gestes. Quand elle écrit, son ton devient plus assuré et souvent plus drôle.",
+    "reactions": {
+      "encouragement": "« Avec ma feuille, j'ai réussi à dire les trois idées. »",
+      "frustration": "« Je l'avais noté... Le groupe a changé de sujet avant que je parle. »",
+      "aide": "« Je t'écris ma question. Tu peux la lire pour moi au moment du débat ? »",
+      "reussite": "« Sarah et moi avons présenté à deux. J'ai lu ma partie jusqu'au bout. »"
+    },
+    "avertissement": "Cas construit pour l’exemple : son silence en groupe ne dit rien d'un besoin universel ; c'est la situation qui est décrite : aucun besoin ne se déduit d'une catégorie, et le joueur ne pose pas de diagnostic."
+  },
+  {
+    "id": "stu08",
+    "name": "Théo Lemaire",
+    "index": 8,
+    "classeReference": "Classe ordinaire de 3e (établissement non nommé) ; l'ULIS est un dispositif d'appui, pas une classe séparée obligatoire.",
+    "sprite": "student_08",
+    "portrait": "portrait_08",
+    "acquis": [
+      "Raisonne avec précision sur les mécanismes et les chaînes de causes",
+      "Utilise très bien l'ordinateur et les outils de schéma",
+      "Explique patiemment à un camarade comment il organise son travail"
+    ],
+    "centresInteret": ["Vélos et réglages mécaniques", "Cartes et itinéraires", "Musique jouée en trio"],
+    "ressourcesPersonnelles": [
+      "Calme et méthodique, il teste une solution avant d'en changer",
+      "Accepte de montrer son clavier aux autres sans complexe",
+      "Sait annoncer quand sa main fatigue"
+    ],
+    "strategiesMaitrisees": [
+      "Prend ses notes directement au clavier avec un plan numéroté",
+      "Photographie le tableau et agrandit ensuite sur sa tablette",
+      "Demande un partenaire pour la manipulation quand c'est possible"
+    ],
+    "besoinsAccompagnement": [
+      "Un accès au clavier pour les productions longues",
+      "Des supports numériques envoyés avant la séance",
+      "Un binôme pour les manipulations fines lors des travaux pratiques"
+    ],
+    "difficultesContextuelles": [
+      { "contexte": "Prise de notes manuscrite continue pendant une heure", "difficulté": "La fatigue de la main rend la fin de page illisible" },
+      { "contexte": "Travail pratique demandant de petits gestes de précision", "difficulté": "Le geste est juste dans l'idée mais le matériel résiste" },
+      { "contexte": "Copie d'un schéma du tableau vers le cahier", "difficulté": "Le recopiage prend plus de temps que la compréhension du schéma" }
+    ],
+    "preferencesExprimees": [
+      "« Je tape plus vite que j'écris, laisse-moi le faire. »",
+      "« Envoie-moi le document avant, je prépare mes repères dessus. »",
+      "« Je peux tenir la règle et Lucas fait le découpage, ça marche mieux. »"
+    ],
+    "experiencesScolaires": [
+      "Un projet de carte des itinéraires à vélo a valorisé son travail de numérotation",
+      "Des copies longues en 4e l'ont conduit à négliger le fond pour finir à temps",
+      "Le prêt d'un clavier a été décidé après un essai en classe, pas d'office"
+    ],
+    "accompagnements": [
+      "PPS prévoyant le matériel adapté après essai et avis de l'équipe",
+      "Appui ULIS technologique ponctuel en appui à la classe ordinaire, pas de classe séparée"
+    ],
+    "voix": "Posé, technique, il parle en chaînes logiques et vérifie ses affirmations. Il précise volontiers quel outil lui convient.",
+    "reactions": {
+      "encouragement": "« Le plan numéroté m'a fait gagner du temps pour réfléchir. »",
+      "frustration": "« J'ai compris le mécanisme, mais ma main n'a pas suivi le geste. »",
+      "aide": "« Je prépare le schéma sur l'ordinateur et tu me dis ce qui manque ? »",
+      "reussite": "« J'ai rendu la carte complète et le texte est lisible d'un bout à l'autre. »"
+    },
+    "avertissement": "Cas construit pour l’exemple : l'outil utile dépend de la tâche et du moment, pas d'une catégorie ; aucun besoin n'est posé d'avance par le joueur."
+  },
+  {
+    "id": "stu09",
+    "name": "Sofia Marchetti",
+    "index": 9,
+    "classeReference": "Classe ordinaire de 4e (établissement non nommé) ; l'ULIS est un dispositif d'appui, pas une classe séparée obligatoire.",
+    "sprite": "student_09",
+    "portrait": "portrait_09",
+    "acquis": [
+      "Lit sur les lèvres avec une grande précision quand on lui fait face",
+      "Repère immédiatement les incohérences dans un document écrit",
+      "Fait le lien entre les consignes de plusieurs matières"
+    ],
+    "centresInteret": ["Danse", "Langues et accents", "Photographie de rue"],
+    "ressourcesPersonnelles": [
+      "Demande la répétition sans hésiter quand elle n'a pas saisi",
+      "Très attentive aux expressions du visage",
+      "Aime travailler avec une personne qui reformule plutôt que qui répète plus fort"
+    ],
+    "strategiesMaitrisees": [
+      "Place son bureau face à l'enseignant au début du cours",
+      "Demande un récapitulatif écrit à la fin de la séance",
+      "Vérifie les sous-titres avant de regarder une vidéo"
+    ],
+    "besoinsAccompagnement": [
+      "Que l'enseignant soit de face quand il parle",
+      "Des vidéos sous-titrées et un récapitulatif écrit",
+      "Un tour de parole unique dans les discussions de groupe"
+    ],
+    "difficultesContextuelles": [
+      { "contexte": "Enseignant qui écrit au tableau en parlant dos à la classe", "difficulté": "Elle capte le texte mais perd l'explication orale" },
+      { "contexte": "Vidéo sans sous-titres en fin de séance", "difficulté": "L'information lui parvient seulement par les images" },
+      { "contexte": "Discussion de groupe avec chevauchement des voix", "difficulté": "Elle ne sait pas à qui répondre et finit par se taire" }
+    ],
+    "preferencesExprimees": [
+      "« Regarde-moi quand tu expliques, je lis mieux comme ça. »",
+      "« Tu peux me passer le résumé écrit après ? »",
+      "« Un seul à la fois dans le groupe, sinon je décroche. »"
+    ],
+    "experiencesScolaires": [
+      "Un projet de reportagephoto mené avec une camarade a mis sa précision d'observation en avant",
+      "Une année où les vidéos sans sous-titres l'avaient mise à l'écart",
+      "Sa famille a demandé un essai d'aide avant toute demande écrite"
+    ],
+    "accompagnements": [
+      "AESH individuel proposé pour quelques matières seulement, à réévaluer après un trimestre",
+      "Pas de PPS à ce stade : les aménagements sont testés puis discutés avec l'élève"
+    ],
+    "voix": "Claire, directe, elle interrompt pour demander une reformulation, jamais pour contester. Elle dit ce qui l'aide avec beaucoup de naturel.",
+    "reactions": {
+      "encouragement": "« Comme tu étais face à moi, j'ai tout suivi du premier coup. »",
+      "frustration": "« J'ai vu le schéma mais j'ai perdu tes mots. Tourne-toi, je reprends. »",
+      "aide": "« Je te lis ce que j'ai noté : dis-moi si j'ai manqué une consigne. »",
+      "reussite": "« J'ai présenté avec le résumé écrit et tout le monde a suivi. »"
+    },
+    "avertissement": "Cas construit pour l’exemple : l'accès à l'information dépend ici du dispositif, pas d'une catégorie figée ; le joueur ne déduit pas de besoin automatique."
+  },
+  {
+    "id": "stu10",
+    "name": "Gabriel Rousseau",
+    "index": 10,
+    "classeReference": "Classe ordinaire de 5e (établissement non nommé) ; l'ULIS est un dispositif d'appui, pas une classe séparée obligatoire.",
+    "sprite": "student_10",
+    "portrait": "portrait_10",
+    "acquis": [
+      "En histoire, construit des réponses argumentées et bien datées",
+      "Sait expliquer une erreur quand on la lui montre sans jugement",
+      "Très à l'aise à l'oral pour raconter un événement"
+    ],
+    "centresInteret": ["Histoire locale", "BD historiques", "Jeux de stratégie"],
+    "ressourcesPersonnelles": [
+      "Une ténacité réelle quand la première étape est petite",
+      "Tient un carnet de réussites qu'il a commencé après une conversation avec le PP",
+      "A un frère aîné qui l'aide à relativiser les notes"
+    ],
+    "strategiesMaitrisees": [
+      "Commence par l'exercice le plus court pour se lancer",
+      "Cache sa copie avec une feuille pendant la correction collective",
+      "Relit uniquement la première ligne avant de demander de l'aide"
+    ],
+    "besoinsAccompagnement": [
+      "Un point de départ minuscule et clair plutôt qu'une feuille entière",
+      "Un retour privé sur les erreurs, avant tout passage au tableau",
+      "Des repères de progression qu'il choisit lui-même"
+    ],
+    "difficultesContextuelles": [
+      { "contexte": "Distribution d'une feuille de six exercices en mathématiques", "difficulté": "Il reste sans rien écrire plusieurs minutes" },
+      { "contexte": "Comparaison des notes entre camarades", "difficulté": "Il se juge incapable et refuse de reprendre" },
+      { "contexte": "Correction collective où sa copie est montrée", "difficulté": "Il se fige et n'écoute plus l'explication" }
+    ],
+    "preferencesExprimees": [
+      "« Donne-moi juste le premier, je verrai après. »",
+      "« Je préfère que tu me le dise à moi, pas devant les autres. »",
+      "« Je veux cocher mes étapes moi-même sur ma feuille. »"
+    ],
+    "experiencesScolaires": [
+      "Trois contrôles manqués de suite en début de 5e ont changé son rapport aux mathématiques",
+      "Un devoir d'histoire noté au-dessus de la moyenne a été un tournant",
+      "Il a demandé lui-même un entretien avec le professeur principal en novembre"
+    ],
+    "accompagnements": [
+      "Suivi du professeur principal et appui ponctuel d'un enseignant spécialisé",
+      "Aucune orientation automatique vers l'ULIS : l'appui est discuté selon les matières"
+    ],
+    "voix": "Ironique sur lui-même, honnête, parfois très court. Il dit « je crois que je peux » plutôt que « je vais y arriver ».",
+    "reactions": {
+      "encouragement": "« Le premier exercice était petit, mais j'ai continué après. »",
+      "frustration": "« Je sais que je sais faire... là je suis bloqué avant de commencer. »",
+      "aide": "« Je te montre ma copie, mais reste à côté de moi, pas devant la classe. »",
+      "reussite": "« J'ai fait les quatre. J'ai coché chaque ligne, tu vois ? »"
+    },
+    "avertissement": "Cas construit pour l’exemple : le découragement décrit suit des expériences précises, non une catégorie ; le joueur ne diagnostique pas et n'impose pas de besoin."
+  },
+  {
+    "id": "stu11",
+    "name": "Aya Touré",
+    "index": 11,
+    "classeReference": "Classe ordinaire de 6e (établissement non nommé) ; l'ULIS est un dispositif d'appui, pas une classe séparée obligatoire.",
+    "sprite": "student_11",
+    "portrait": "portrait_11",
+    "acquis": [
+      "Raisonnement logique solide, surtout sur les suites et les classements",
+      "Comprend vite quand on montre un objet ou un geste",
+      "Sert parfois d'intermédiaire entre un nouvel élève et le reste de la classe"
+    ],
+    "centresInteret": ["Casse-têtes", "Couture et motifs", "Discussions avec sa cousine à l'étranger"],
+    "ressourcesPersonnelles": [
+      "Curiosité permanente pour les mots nouveaux",
+      "N'hésite pas à dessiner ce qu'elle ne sait pas encore dire",
+      "A une grande mémoire des images et des dispositions"
+    ],
+    "strategiesMaitrisees": [
+      "Fait un glossaire personnel avec le mot, un dessin et un exemple",
+      "Demande à sa voisine de reformuler la consigne lentement",
+      "Vérifie sa compréhension en montrant l'objet concerné"
+    ],
+    "besoinsAccompagnement": [
+      "Un vocabulaire visible avant la séance, avec des images",
+      "Des consignes lentement décomposées et une pause de réflexion",
+      "Un binôme stable pour les instructions complexes"
+    ],
+    "difficultesContextuelles": [
+      { "contexte": "Consigne orale rapide avec des expressions imagées", "difficulté": "Elle saisit les mots mais pas l'expression dans son ensemble" },
+      { "contexte": "Sujet d'histoire dense avec beaucoup de vocabulaire abstrait", "difficulté": "Le sens littéral des termes l'éloigne de l'idée attendue" },
+      { "contexte": "Travail de groupe très bavard", "difficulté": "Elle a besoin de plus de temps pour formuler sa contribution" }
+    ],
+    "preferencesExprimees": [
+      "« Tu peux dessiner le mot au tableau ? »",
+      "« Je comprends mieux si tu montres avec la main. »",
+      "« Je veux être avec Lina pour cet exercice, après je dirai au groupe. »"
+    ],
+    "experiencesScolaires": [
+      "Arrivée en cours d'année, elle a d'abord été très silencieuse",
+      "Un classeur de mots illustrés l'a aidée à entrer dans les consignes",
+      "Un classement de boutons en mathématiques l'a fait remarquer positivement"
+    ],
+    "accompagnements": [
+      "Appui linguistique au sein de la classe ordinaire, sans retrait systématique",
+      "Échanges réguliers avec la famille sur les mots utilisés à la maison"
+    ],
+    "voix": "Phrases courtes, souvent accompagnées d'un geste ou d'un dessin. Elle cherche le mot avec application et aime qu'on attende la fin de sa phrase.",
+    "reactions": {
+      "encouragement": "« Avec le dessin, j'ai compris tout de suite ce que tu voulais dire. »",
+      "frustration": "« Je n'ai pas compris l'expression... Tu peux la dire autrement ? »",
+      "aide": "« Je te montre mon glossaire : tu me dis si mon exemple est juste ? »",
+      "reussite": "« J'ai classé les boutons et j'ai expliqué ma règle à Lina. »"
+    },
+    "avertissement": "Cas construit pour l’exemple : la barrière se situe dans la formulation de la consigne, pas dans l'élève ; aucun besoin n'est déduit d'une catégorie par le joueur."
+  },
+  {
+    "id": "stu12",
+    "name": "Hugo Perrin",
+    "index": 12,
+    "classeReference": "Classe ordinaire de 4e (établissement non nommé) ; l'ULIS est un dispositif d'appui, pas une classe séparée obligatoire.",
+    "sprite": "student_12",
+    "portrait": "portrait_12",
+    "acquis": [
+      "Connaît par cœur les horaires et les itinéraires de l'établissement",
+      "Fait des relevés précis sur les horaires des trains",
+      "S'occupe du tableau de la classe avec un soin scrupuleux"
+    ],
+    "centresInteret": ["Horaires ferroviaires", "Cartes de métro", "Collecte de boîtes de conserve"],
+    "ressourcesPersonnelles": [
+      "Se sent rassuré par un emploi du temps qu'il peut consulter",
+      "Est très sincère dans ses demandes de reporter un changement",
+      "A une mémoire exceptionnelle des détails de planning"
+    ],
+    "strategiesMaitrisees": [
+      "Raye chaque passage d'étape sur son emploi du temps papier",
+      "Garde un carnet « changements » où il note les imprévus",
+      "Demande à sortir deux minutes dans le couloir calme avant une annonce"
+    ],
+    "besoinsAccompagnement": [
+      "Un préavis avant toute modification de l'emploi du temps",
+      "Un accès simple à un coin moins éclairé et moins bruyant",
+      "Une consigne écrite quand le rituel habituel est interrompu"
+    ],
+    "difficultesContextuelles": [
+      { "contexte": "Professeur absent remplacé au dernier moment", "difficulté": "Il refuse de commencer tant qu'il n'a pas compris le nouveau déroulé" },
+      { "contexte": "Cantine très éclairée et bruyante", "difficulté": "Il mange très vite et ne parle plus du repas" },
+      { "contexte": "Travail pratique où la consigne change en cours de route", "difficulté": "Il continue à appliquer la première consigne" }
+    ],
+    "preferencesExprimees": [
+      "« Je veux être prévenu avant que ça change. »",
+      "« Je garde mon carnet des changements avec moi. »",
+      "« Je préfère la place près de la porte, là où la lumière est moins forte. »"
+    ],
+    "experiencesScolaires": [
+      "Un tableau horaire installé en 6e a nettement amélioré ses entrées en classe",
+      "Une succession d'imprévus en 5e a entraîné des refus de travailler",
+      "Sa collection de horaires est exposée chaque année dans la bibliothèque"
+    ],
+    "accompagnements": [
+      "PPS en élaboration avec la famille, centré sur les annonces de changement",
+      "Appui ULIS sous forme de conseils à l'équipe, sans classe séparée"
+    ],
+    "voix": "Très exact, il énumère les étapes et les horaires. Quand quelque chose le dépasse, il répète la même phrase jusqu'à obtenir une réponse précise.",
+    "reactions": {
+      "encouragement": "« Tu m'as dit l'heure du changement. Alors là, je peux y aller. »",
+      "frustration": "« Ce n'était pas au programme... J'ai besoin de mon carnet. »",
+      "aide": "« Écris-moi la nouvelle étape, je la colle à côté de l'ancienne. »",
+      "reussite": "« J'ai suivi les trois changements. J'ai tout noté dans mon carnet. »"
+    },
+    "avertissement": "Cas construit pour l’exemple : le besoin de prévisibilité est lié à des moments identifiés, pas à une catégorie ; le joueur n'a pas à déduire d'adaptation automatique."
+  },
+  {
+    "id": "stu13",
+    "name": "Manon Leroy",
+    "index": 13,
+    "classeReference": "Classe ordinaire de 5e (établissement non nommé) ; l'ULIS est un dispositif d'appui, pas une classe séparée obligatoire.",
+    "sprite": "student_13",
+    "portrait": "portrait_13",
+    "acquis": [
+      "Participe avec enthousiasme et relance les discussions qui s'éteignent",
+      "Aide les élèves qui n'osent pas prendre la parole",
+      "Retient vite les consignes quand elles sont données par écrit"
+    ],
+    "centresInteret": ["Théâtre d'improvisation", "Chorale", "Organisation de sorties"],
+    "ressourcesPersonnelles": [
+      "Énergie communicative qui entraîne le groupe",
+      "Sait s'excuser et réparer après une interruption",
+      "Aime recevoir un rôle précis dans un projet"
+    ],
+    "strategiesMaitrisees": [
+      "Note son idée sur un papier avant de la dire",
+      "Utilise un jeton posé au centre de la table pour son tour",
+      "Demande « tu me dis quand c'est mon tour ? » à un camarade"
+    ],
+    "besoinsAccompagnement": [
+      "Un tour de parole matérialisé dans les échanges de groupe",
+      "Des retours en privé plutôt qu'en public",
+      "Des écrits courts avec un cadre visible"
+    ],
+    "difficultesContextuelles": [
+      { "contexte": "Discussion ouverte sans modération explicite", "difficulté": "Elle coupe la parole et ne s'en rend pas compte sur le moment" },
+      { "contexte": "Remarque sur son travail dite devant la classe", "difficulté": "Elle l'entend comme un jugement sur elle et se tait ensuite" },
+      { "contexte": "Production écrite longue sans plan", "difficulté": "Elle remplit trois lignes puis s'arrête, faute de structure" }
+    ],
+    "preferencesExprimees": [
+      "« Donne-moi un rôle, je m'en occupe. »",
+      "« Je préfère qu'on me le dise après, rien qu'à moi. »",
+      "« Je lève mon jeton, comme ça tu sais que c'est mon tour. »"
+    ],
+    "experiencesScolaires": [
+      "Un stage de théâtre lui a appris à attendre le milieu de la réplique",
+      "Une remarque publique en 4e a entraîné deux mois de silence",
+      "Elle a organisé une sortie au musée avec trois camarades"
+    ],
+    "accompagnements": [
+      "Médiation par le professeur principal pour les retours en privé",
+      "Pas de PPS à ce stade : les outils de parole sont testés en classe"
+    ],
+    "voix": "Vive, généreuse, avec des élans qu'elle freine ensuite elle-même. Elle dit souvent « attends, je note avant de parler ».",
+    "reactions": {
+      "encouragement": "« Le jeton m'a aidée à attendre, et mon idée est restée dans le groupe. »",
+      "frustration": "« J'ai encore parlé avant mon tour... Je le remets au centre, on reprend ? »",
+      "aide": "« Je te donne mon plan, tu me dis où mettre ma deuxième idée ? »",
+      "reussite": "« J'ai attendu trois tours et j'ai présenté mon idée jusqu'au bout. »"
+    },
+    "avertissement": "Cas construit pour l’exemple : l'élan et son coût dépendent du cadre du groupe ; aucun tempérament ne présume d'un besoin : la situation prime sur la catégorie et le joueur ne pose pas de diagnostic."
+  },
+  {
+    "id": "stu14",
+    "name": "Élias Nakamura",
+    "index": 14,
+    "classeReference": "Classe ordinaire de 3e (établissement non nommé) ; l'ULIS est un dispositif d'appui, pas une classe séparée obligatoire.",
+    "sprite": "student_14",
+    "portrait": "portrait_14",
+    "acquis": [
+      "Compréhension orale fine et restitution fidèle des explications",
+      "Construit des graphiques clairs quand il peut les agrandir",
+      "Pose des questions très précises sur la structure d'un document"
+    ],
+    "centresInteret": ["Musique classique", "Astronomie d'amateurs", "Cuisine japonaise"],
+    "ressourcesPersonnelles": [
+      "Sait dire exactement quel format de document lui convient",
+      "Grande assurance en oral, plus qu'en lecture de ses propres notes",
+      "Patience pour écouter une description détaillée"
+    ],
+    "strategiesMaitrisees": [
+      "Utilise une loupe numérique sur sa tablette",
+      "Demande à l'enseignant de décrire ce qu'il écrit au tableau",
+      "Demande les documents en format numérique agrandi"
+    ],
+    "besoinsAccompagnement": [
+      "Des documents agrandis ou numériques avant la séance",
+      "Une description orale des éléments du tableau",
+      "Une place qui lui permette d'approcher sans gêner les autres"
+    ],
+    "difficultesContextuelles": [
+      { "contexte": "Document imprimé en petit caractère distribué en cours", "difficulté": "Il ne parvient pas à lire les légendes, alors qu'il comprend le sujet" },
+      { "contexte": "Schéma au tableau sans description orale", "difficulté": "Les flèches et les légendes restent inaccessibles" },
+      { "contexte": "Déplacement dans un couloir encombré", "difficulté": "Il hésite à avancer et arrive en retard" }
+    ],
+    "preferencesExprimees": [
+      "« Envoie-moi le PDF, je l'agrandis moi-même. »",
+      "« Décris-moi la flèche, je te dis si j'ai bien suivi. »",
+      "« Je m'assois devant, mais pas au premier rang pour le tableau. »"
+    ],
+    "experiencesScolaires": [
+      "Un professeur qui dictait ses schémas a été un appui majeur en 4e",
+      "Des photocopies trop serrées l'ont empêché de participer à un débat",
+      "Il a présenté une carte du ciel agrandie lors d'une journée des sciences"
+    ],
+    "accompagnements": [
+      "PPS prévoyant les formats adaptés après essai concret en classe",
+      "AESH proposé pour les déplacements, à valider avec l'équipe et la famille"
+    ],
+    "voix": "Précis, courtois, très explicite sur les conditions d'accès. Il formule ses demandes comme des données techniques, sans détour.",
+    "reactions": {
+      "encouragement": "« Le document agrandi m'a permis de lire les légendes comme tout le monde. »",
+      "frustration": "« Je n'ai pas accès à la flèche. Décris-la-moi, je suis le raisonnement. »",
+      "aide": "« Je te dicte ce que j'ai compris du schéma, tu corriges la description ? »",
+      "reussite": "« J'ai commenté le graphique sans demander d'aide. J'avais tout préparé en grand. »"
+    },
+    "avertissement": "Cas construit pour l’exemple : l'accessibilité est une propriété du support et du moment, pas une catégorie d'élève ; le joueur ne pose pas de diagnostic."
+  },
+  {
+    "id": "stu15",
+    "name": "Jade Mercier",
+    "index": 15,
+    "classeReference": "Classe ordinaire de 6e (établissement non nommé) ; l'ULIS est un dispositif d'appui, pas une classe séparée obligatoire.",
+    "sprite": "student_15",
+    "portrait": "portrait_15",
+    "acquis": [
+      "Sensible aux nuances, elle trouve des images très justes dans ses textes courts",
+      "Relit attentivement et repère les incohérences de son propre travail",
+      "Aide les autres à choisir un titre pour leur production"
+    ],
+    "centresInteret": ["Poésie courte", "Herbier et identification des plantes", "Dessin au fusain"],
+    "ressourcesPersonnelles": [
+      "Persévère quand on lui donne une contrainte formelle précise",
+      "A confiance en son œil pour les images, moins pour les phrases",
+      "Accepte les essais réussis mieux que les éloges généraux"
+    ],
+    "strategiesMaitrisees": [
+      "Dessine son plan avant d'écrire la première phrase",
+      "Écrit une version« brouillon » qu'elle autorise à être imparfaite",
+      "Demande une seule consigne de réécriture à la fois"
+    ],
+    "besoinsAccompagnement": [
+      "Un cadre explicite pour la première phrase",
+      "Une distinction claire entre brouillon et copie finale",
+      "Un retour unique et ciblé plutôt que plusieurs remarques"
+    ],
+    "difficultesContextuelles": [
+      { "contexte": "Consigne ouverte : « écrivez ce que vous voulez »", "difficulté": "Elle reste devant la page blanche et efface avant d'avoir écrit" },
+      { "contexte": "Correction portant sur cinq points à la fois", "difficulté": "Elle ne sait pas laquelle reprendre et renonce" },
+      { "contexte": "Lecture de son texte à voix haute", "difficulté": "Elle escamote la fin dès qu'elle s'entend" }
+    ],
+    "preferencesExprimees": [
+      "« Dis-moi juste par quoi commencer. »",
+      "« Je veux écrire brouillon en haut, pour ne pas me sentir jugée. »",
+      "« Corrige-moi une seule chose, je m'en occupe après. »"
+    ],
+    "experiencesScolaires": [
+      "Un atelier d'herbier avec légendes courtes a été sa première réussite écrite",
+      "Une copie couverte de traits rouges l'a fait déchirer sa feuille",
+      "Elle a offert un poème à la bibliothèque, sans vouloir qu'on le lise à voix haute"
+    ],
+    "accompagnements": [
+      "Appui de l'enseignante de français sur la phase de mise en route",
+      "Pas de PPS à ce stade : les aménagements sont testés puis évalués avec l'élève"
+    ],
+    "voix": "Douce, hésitante, avec des images inattendues. Elle pose ses questions en les formulant comme des hypothèses : « peut-être que... ».",
+    "reactions": {
+      "encouragement": "« Quand tu m'as donné le premier mot, la suite est venue. »",
+      "frustration": "« J'ai tout effacé... Je reprends le dessin, après je réessaie. »",
+      "aide": "« Tu me donnes une seule chose à changer ? Je m'en occupe tout de suite. »",
+      "reussite": "« J'ai laissé le brouillon et j'ai écrit la version finale dessous. »"
+    },
+    "avertissement": "Cas construit pour l’exemple : le blocage est lié à une consigne et à un moment, non à une catégorie ; aucun besoin n'est déduit automatiquement par le joueur."
+  },
+  {
+    "id": "stu16",
+    "name": "Samir Haddad",
+    "index": 16,
+    "classeReference": "Classe ordinaire de 4e (établissement non nommé) ; l'ULIS est un dispositif d'appui, pas une classe séparée obligatoire.",
+    "sprite": "student_16",
+    "portrait": "portrait_16",
+    "acquis": [
+      "Très bon à l'oral, il résume une séance en quelques phrases exactes",
+      "Repère vite quand une information manque dans un document",
+      "S'entend bien avec les élèves plus jeunes lors des tutorats"
+    ],
+    "centresInteret": ["Podcasts d'histoire", "Skate-board", "Réparations de petits appareils"],
+    "ressourcesPersonnelles": [
+      "Bon humour et franchise sur ses oublis",
+      "A construit sa propre liste de vérification avec sa sœur",
+      "Se mobilise quand une tâche a un destinataire réel"
+    ],
+    "strategiesMaitrisees": [
+      "Photographie le tableau à la fin de chaque séance",
+      "Coche sa liste avant de fermer son cartable",
+      "Demande à son voisin : « tu me redis le numéro de l'exercice ? »"
+    ],
+    "besoinsAccompagnement": [
+      "Une liste de vérification accessible dans le cartable",
+      "Une consigne résumée à la fin de cours, pas seulement au début",
+      "Un rappel par un camarade plutôt qu'une reprise publique"
+    ],
+    "difficultesContextuelles": [
+      { "contexte": "Consigne à trois étapes énoncée une seule fois", "difficulté": "Il retient la première et la troisième, perd la du milieu" },
+      { "contexte": "Fin de séance avec devoir à noter", "difficulté": "Il note l'exercice mais oublie la page" },
+      { "contexte": "Changement de salle entre deux cours", "difficulté": "Il arrive avec le mauvais cahier" }
+    ],
+    "preferencesExprimees": [
+      "« Je photographie le tableau, comme ça je suis tranquille. »",
+      "« Je coche ma liste devant toi, tu me dis si j'oublie quelque chose. »",
+      "« Rappelle-moi le numéro, pas tout l'exercice. »"
+    ],
+    "experiencesScolaires": [
+      "Un tutorat de 6e lui a donné un rôle où sa mémoire orale était utile",
+      "Des devoirs oubliés en 5e ont été compris comme de la négligence",
+      "Sa sœur l'a aidé à fabriquer une liste qu'il a accepté d'utiliser"
+    ],
+    "accompagnements": [
+      "Outil de vérification co-construit avec l'élève et le professeur principal",
+      "Pas d'AESH à ce stade : l'appui est d'abord organisationnel et discuté"
+    ],
+    "voix": "Chaleureux, rapide, il s'interrompt pour plaisanter puis revient à sa question. Il dit volontiers « j'ai oublié, mais j'ai ma liste ».",
+    "reactions": {
+      "encouragement": "« J'ai coché toute ma liste. Tu vois, je n'ai rien laissé. »",
+      "frustration": "« Encore le numéro de la page... Je photographie, je te montre après. »",
+      "aide": "« Je te dicte ce que j'ai noté, tu me dis ce qui manque avant que je parte. »",
+      "reussite": "« J'ai apporté le bon cahier aujourd'hui. J'ai vérifié deux fois. »"
+    },
+    "avertissement": "Cas construit pour l’exemple : les oublis sont reliés à des moments de charge, pas à une catégorie ; aucun besoin n'est supposé d'avance par le joueur."
+  },
+  {
+    "id": "stu17",
+    "name": "Camille Dubois",
+    "index": 17,
+    "classeReference": "Classe ordinaire de 3e (établissement non nommé) ; l'ULIS est un dispositif d'appui, pas une classe séparée obligatoire.",
+    "sprite": "student_17",
+    "portrait": "portrait_17",
+    "acquis": [
+      "Classifie les informations avec une rigueur remarquable",
+      "Mémorise les noms scientifiques et les relations entre espèces",
+      "Propose des tableaux qui clarifient le travail du groupe"
+    ],
+    "centresInteret": ["Biologie marine", "Fichiers et bases de données", "Aquarium de la classe"],
+    "ressourcesPersonnelles": [
+      "Très à l'aise avec les règles explicites et les critères écrits",
+      "Fidèle à une routine qu'il a lui-même documentée",
+      "Apprécie qu'on lui demande son avis technique"
+    ],
+    "strategiesMaitrisees": [
+      "Convertit chaque consigne en tableau de critères",
+      "Demande la signification exacte des mots à double sens",
+      "Prévient quand le bruit de la salle devient difficile"
+    ],
+    "besoinsAccompagnement": [
+      "Des règles de groupe écrites plutôt que sous-entendues",
+      "Un préavis avant les manipulations en laboratoire",
+      "Une zone de travail plus calme pour les périodes de concentration"
+    ],
+    "difficultesContextuelles": [
+      { "contexte": "Groupe qui négocie oralement les rôles sans les écrire", "difficulté": "Il ne sait pas ce qu'on attend de lui et refait le travail d'un autre" },
+      { "contexte": "Remarque ironique adressée à la classe", "difficulté": "Il la prend au premier degré et perd le fil de la séance" },
+      { "contexte": "Travaux pratiques avec manipulations simultanées et bruit", "difficulté": "Il se protège les oreilles et interrompt la manipulation" }
+    ],
+    "preferencesExprimees": [
+      "« Écris les rôles sur la feuille, je les suis. »",
+      "« Quand tu dis ça, tu veux dire le contraire ou pas ? »",
+      "« Je peux faire le tableau des résultats et préparer le matériel avant. »"
+    ],
+    "experiencesScolaires": [
+      "Un tableau de classification affiché en 4e a servi de référence à toute la classe",
+      "Un malentendu sur une plaisanterie a eu des conséquences pendant plusieurs semaines",
+      "Il tient seul l'aquarium de la classe depuis deux ans"
+    ],
+    "accompagnements": [
+      "PPS en cours avec la famille, centré sur les règles explicites et les espaces calmes",
+      "Appui ULIS ponctuel sur les projets, sans classe séparée ni retrait systématique"
+    ],
+    "voix": "Literal et factuel, il vérifie le sens des mots. Il propose souvent une structure de travail plutôt qu'une plainte.",
+    "reactions": {
+      "encouragement": "« Le tableau des rôles était clair. J'ai su exactement ce que j'avais à faire. »",
+      "frustration": "« Je n'ai pas compris si c'était sérieux. Écris-moi ce que tu veux dire. »",
+      "aide": "« Je prépare la grille de résultats. Tu me dis quelles colonnes garder ? »",
+      "reussite": "« J'ai classé les vingt espèces et j'ai expliqué mes critères au groupe. »"
+    },
+    "avertissement": "Cas construit pour l’exemple : la manière de traiter les règles dépend du cadre proposé, pas d'une catégorie ; le joueur ne diagnostique pas et n'impose rien."
+  },
+  {
+    "id": "stu18",
+    "name": "Rachel Amzallag",
+    "index": 18,
+    "classeReference": "Classe ordinaire de 5e (établissement non nommé) ; l'ULIS est un dispositif d'appui, pas une classe séparée obligatoire.",
+    "sprite": "student_18",
+    "portrait": "portrait_18",
+    "acquis": [
+      "Comprend le sens d'un texte très finement quand elle le lit seule",
+      "A un humour piquant qui met les autres à l'aise",
+      "Écrit des commentaires courts et justes sur les lectures du groupe"
+    ],
+    "centresInteret": ["Théâtre et improvisation", "BD et scénarios", "Jeux de mots"],
+    "ressourcesPersonnelles": [
+      "Ose raconter qu'elle a eu peur de lire, ce qui libère la parole des autres",
+      "Travaille mieux après une répétition à deux",
+      "Sait distinguer le fond d'une erreur de lecture"
+    ],
+    "strategiesMaitrisees": [
+      "Choisit son passage et le surligne la veille",
+      "Lit d'abord avec une partenaire avant le reste du groupe",
+      "Demande une remarque sur le sens avant une remarque sur la prononciation"
+    ],
+    "besoinsAccompagnement": [
+      "Choisir le passage à lire plutôt que de subir un tirage au sort",
+      "Une répétition possible avec un pair",
+      "Une correction qui porte d'abord sur le contenu"
+    ],
+    "difficultesContextuelles": [
+      { "contexte": "Lecture à vue avec chronomètre devant la classe", "difficulté": "Les mots se brouillent et elle invente une fin pour sortir plus vite" },
+      { "contexte": "Correction des erreurs de lecture en public", "difficulté": " Elle répond par une plaisanterie puis ne relève plus la main" },
+      { "contexte": "Texte long distribué sans temps de parcours", "difficulté": "Elle n'a pas le loisir de repérer ses repères avant de lire" }
+    ],
+    "preferencesExprimees": [
+      "« Je choisis mon passage, et je le prépare avec Anaïs. »",
+      "« Corrige-moi le sens d'abord, les sons après. »",
+      "« Je plaisante, mais j'ai vraiment besoin de deux minutes. »"
+    ],
+    "experiencesScolaires": [
+      "Une lecture chronométrée en 4e a laissé un souvenir très net",
+      "Un atelier d'écriture de scénarios lui a redonné envie de texte",
+      "Une répétition en duo avant un oral a changé son rapport à la lecture"
+    ],
+    "accompagnements": [
+      "Aménagements de lecture testés en classe, réévalués avec l'enseignante de français",
+      "Pas de PPS à ce stade ; la famille est informée des essais"
+    ],
+    "voix": "Vive, ironique, très fine. Elle annonce elle-même sa gêne par une boutade, ce qui ne l'empêche pas de demander ce dont elle a besoin.",
+    "reactions": {
+      "encouragement": "« Avec Anaïs, j'ai lu mon passage jusqu'à la dernière ligne. »",
+      "frustration": "« J'ai blagué parce que le minuteur tournait... Je reprends, mais sans chrono. »",
+      "aide": "« Je te montre mes repères : tu me dis si j'ai bien compris la scène ? »",
+      "reussite": "« J'ai lu, j'ai marqué une pause au bon endroit, et j'ai rigolé après. »"
+    },
+    "avertissement": "Cas construit pour l’exemple : la gêne dépend du format de lecture proposé, pas d'une catégorie ; le joueur ne formule aucun diagnostic."
+  },
+  {
+    "id": "stu19",
+    "name": "Louis Garnier",
+    "index": 19,
+    "classeReference": "Classe ordinaire de 6e (établissement non nommé) ; l'ULIS est un dispositif d'appui, pas une classe séparée obligatoire.",
+    "sprite": "student_19",
+    "portrait": "portrait_19",
+    "acquis": [
+      "Fait des schémas très parlants quand on lui laisse le crayon",
+      "Comprend vite une consigne accompagnée d'un geste",
+      "Capte l'attention du groupe par ses questions spontanées"
+    ],
+    "centresInteret": ["Bandes dessinées", "Skate-board", "Montage de petits circuits"],
+    "ressourcesPersonnelles": [
+      "Bouge beaucoup mais revient toujours à la tâche avec un support graphique",
+      "Fanfaron modeste : il montre ce qu'il a fait puis demande ce qu'il peut améliorer",
+      "S'entend bien avec les élèves qui aiment construire"
+    ],
+    "strategiesMaitrisees": [
+      "Dessine l'étape suivante dans la marge avant de l'écrire",
+      "Se lève pour aller poser sa question au tableau",
+      "Demande à tenir un rôle de « responsable du schéma »"
+    ],
+    "besoinsAccompagnement": [
+      "Une possibilité de se lever ou de travailler debout sur certaines séquences",
+      "Des matériels déjà prêts pour les activités de découpage et collage",
+      "Une tâche de schématisation reconnue comme un vrai rôle"
+    ],
+    "difficultesContextuelles": [
+      { "contexte": "Séance d'explication de plus de quinze minutes, assis", "difficulté": "Ses dessins envahissent la copie et il ne retient plus la consigne" },
+      { "contexte": "Travail pratique avec découpage et collage fins", "difficulté": "Il abîme le support et s'énerve contre lui-même" },
+      { "contexte": "Copie d'une phrase longue du tableau", "difficulté": "Il saute des mots et accélère jusqu'à rendre une écriture illisible" }
+    ],
+    "preferencesExprimees": [
+      "« Je peux me lever pour dessiner l'étape suivante ? »",
+      "« Donne-moi le matériel coupé, je m'occupe du schéma. »",
+      "« Je préfère répondre avec un dessin, après j'écris au-dessous. »"
+    ],
+    "experiencesScolaires": [
+      "Un projet de bande dessinée scientifique a été son meilleur moment de 6e",
+      "Des « fautes de conduite » notées pour des gestes utiles ont été discutées avec le PP",
+      "Il a construit un petit circuit avec un camarade de technologie"
+    ],
+    "accompagnements": [
+      "Rôle de schématiseur formalisé dans certains travaux, sans retrait de la classe",
+      "Échanges avec le professeur principal sur les gestes autorisés en séance"
+    ],
+    "voix": "Joueuse, rapide, pleine d'idées. Il interrompt, dessine, puis relit sa phrase pour la rendre plus claire.",
+    "reactions": {
+      "encouragement": "« Quand je dessine l'étape d'abord, j'arrive à écrire après. »",
+      "frustration": "« J'ai coupé de travers... Je garde le morceau et je refais le schéma. »",
+      "aide": "« Je te montre mon circuit : tu me dis ce qui ne marche pas ? »",
+      "reussite": "« J'ai fait le schéma et la légende. Et je suis resté assis jusqu'au bout. »"
+    },
+    "avertissement": "Cas construit pour l’exemple : le mouvement et le dessin sont des ressources dans certains contextes, pas une catégorie ; aucun besoin n'est déduit d'avance."
+  },
+  {
+    "id": "stu20",
+    "name": "Nadia Chérif",
+    "index": 20,
+    "classeReference": "Classe ordinaire de 4e (établissement non nommé) ; l'ULIS est un dispositif d'appui, pas une classe séparée obligatoire.",
+    "sprite": "student_20",
+    "portrait": "portrait_20",
+    "acquis": [
+      "Oral fluide et convaincant, elle entraîne facilement un débat",
+      "Aide spontanément un camarade à formuler son idée",
+      "Connaît très bien les règles de grammaire quand elle les voit sur un exemple"
+    ],
+    "centresInteret": ["Débat et éloquence", "Lettres à des correspondants", "Mode et histoire des vêtements"],
+    "ressourcesPersonnelles": [
+      "Voix assurée et grand sens de la répartie",
+      "Accepte de dicter son texte avant de l'écrire",
+      "S'appuie sur un outil de dictée qu'elle a choisi"
+    ],
+    "strategiesMaitrisees": [
+      "Dicte son texte puis le relit sur écran",
+      "Numérote ses idées avec des mots-clés avant de rédiger",
+      "Demande une correction portant sur un seul point de langue"
+    ],
+    "besoinsAccompagnement": [
+      "Un outil de dictée autorisé pour les productions longues",
+      "Une grille de plan avant la rédaction",
+      "Un retour langagier ciblé, une règle à la fois"
+    ],
+    "difficultesContextuelles": [
+      { "contexte": "Production écrite de plus d'une page à la main", "difficulté": "Les phrases s'embrouillent et elle perd le fil de son argument" },
+      { "contexte": "Correction où chaque faute est signalée", "difficulté": "Elle ne sait plus reprendre et remet tout en cause" },
+      { "contexte": "Consigne de rédaction sans modèle", "difficulté": "Son oral brillant ne trouve pas de forme écrite" }
+    ],
+    "preferencesExprimees": [
+      "« Je te dicte mon idée, tu me dis si elle tient ? »",
+      "« Je veux ma grille de mots-clés avant d'écrire. »",
+      "« Corrige-moi une règle, pas toute la page. »"
+    ],
+    "experiencesScolaires": [
+      "Un débat interclasse l'a placée en confiance durable",
+      "Des copies entièrement barrées l'ont fait douter de sa capacité à écrire",
+      "L'outil de dictée a été adopté après plusieurs essais, dont un sans succès"
+    ],
+    "accompagnements": [
+      "PPS discuté avec la famille : outil de dictée et grille de plan, réévalués après essai",
+      "Pas d'orientation ULIS automatique ; l'appui reste dans la classe ordinaire"
+    ],
+    "voix": "Éclatante et généreuse, elle parle avec les mains. Quand elle bute à l'écrit, elle le dit avec autant d'aisance que lorsqu'elle plaide une idée.",
+    "reactions": {
+      "encouragement": "« Ma grille m'a tenue jusqu'à la conclusion. Je n'ai pas perdu le fil. »",
+      "frustration": "« J'avais une bonne idée, elle s'est dispersée dans les phrases. Je te la redicte. »",
+      "aide": "« Je te lis mon plan en trois mots, tu me dis où placer l'exemple ? »",
+      "reussite": "« J'ai rendu une page entière, et on a discuté mon argument en classe. »"
+    },
+    "avertissement": "Cas construit pour l’exemple : l'écart entre l'oral et l'écrit dépend des outils proposés, pas d'une catégorie ; le joueur ne diagnostique pas."
+  }
+]

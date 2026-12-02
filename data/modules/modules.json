@@ -1,0 +1,470 @@
+{
+  "version": 1,
+  "modules": [
+    {
+      "id": "neu1",
+      "numero": 1,
+      "titre": "Attention : sélectionner, maintenir, vérifier",
+      "resume": "L'attention n'est pas un interrupteur : elle se prépare, se dirige, se maintient et se vérifie.",
+      "explication": [
+        "L'attention désigne plusieurs opérations utiles : choisir un élément plutôt qu'un autre, le garder en tête assez longtemps et revenir au but quand on a été distrait. Ce n'est ni une note ni une qualité morale : une même personne peut être très attentive dans un contexte et dispersée dans un autre.",
+        "Le cerveau reçoit beaucoup plus d'informations qu'il ne peut en traiter. Il sélectionne donc une partie du flux selon le but en cours, l'habitude et ce qui fait saillie (un bruit, un mouvement, une consigne récente). Réduire les éléments concurrents ne dispense pas l'élève d'être attentif : cela rend le but plus lisible.",
+        "On confond souvent regard et traitement. Un élève qui regarde le tableau peut penser à autre chose ; un élève qui regarde ailleurs peut écouter et mémoriser. En classe, on observe donc des comportements, puis on formule une hypothèse que l'on vérifie avec l'élève, plutôt que de conclure immédiatement à un manque d'attention.",
+        "L'attention est liée à la charge cognitive et à l'état émotionnel : une consigne trop longue ou une inquiétude peuvent rendre le maintien plus difficile. Les repères visuels, les pauses et les reformulations sont des aides possibles, à essayer puis à évaluer cas par cas. Ces effets restent des hypothèses pédagogiques, pas des mesures de l'activité cérébrale."
+      ],
+      "schema": {
+        "legende": "Schéma simplifié : un but en haut, puis une flèche vers la sélection d'un repère, le maintien, puis un retour au but après une distraction. Les cases sont des étapes hypothétiques, pas des zones cérébrales.",
+        "etapes": [
+          "But annoncé : « Nous cherchons les deux informations utiles dans ce texte. »",
+          "Repères disponibles : titre, mots-clés, couleur, espace dégagé.",
+          "Sélection : l'élève choisit un repère et commence l'action.",
+          "Maintien : la consigne reste visible pendant l'action.",
+          "Distraction possible → signal convenu → retour au but sans blâme.",
+          "Vérification : l'élève montre ou nomme ce qu'il a retenu."
+        ],
+        "balises": [
+          "Regard dirigé différent d'une attention confirmée : demander une reformulation brève.",
+          "Un signe d'agitation est une information, pas un diagnostic.",
+          "Le but reste affiché : on ne demande pas à l'élève de le deviner.",
+          "Aucun indicateur ne porte sur une mesure cérébrale."
+        ]
+      },
+      "exempleScolaire": "Cas construit pour l’exemple : en CM2, une consigne comporte deux actions (surligner le verbe, puis écrire une phrase). Un élève commence par la seconde action. L'enseignant ne conclut pas à un manque d'attention : il sépare les deux étapes sur un support visible, demande à l'élève de montrer la première, puis observe s'il reprend la consigne. Il note que le retour au but a été plus rapide lors d'un deuxième essai, sans en faire une mesure générale.",
+      "ideeRecue": {
+        "affirmation": "« Un élève attentif doit regarder l'enseignant sans bouger pendant toute la leçon. »",
+        "correction": "L'orientation du regard est un signe possible, pas une preuve. L'attention se vérifie plutôt par ce que l'élève peut retourner : une reformulation, un geste, une réponse. Certains élèves écoutent mieux en manipulant ou en détournant momentanément le regard."
+      },
+      "strategie": {
+        "titre": "Rendre le but visible et le retour discret",
+        "gestes": [
+          "Énoncer un but court avant l'activité et l'écrire au même endroit que les étapes.",
+          "Retirer ou masquer ce qui n'est pas utile à la tâche en cours.",
+          "Découper la consigne en deux ou trois étapes numérotées.",
+          "Convenir d'un signal non verbal pour inviter à revenir au but.",
+          "Demander une reformulation courte : « Quelle est la première chose à faire ? »"
+        ],
+        "vigilance": "Ne pas confondre une aide avec une dispense : on retire progressivement le support si l'élève s'en passe. Ne pas utiliser le signal comme une sanction. Ne pas supposer que la stratégie fonctionnera pareillement pour tous : l'observation et l'échange avec l'élève priment."
+      },
+      "activite": {
+        "consigne": "Cas construit pour l’exemple : pendant une consigne à trois étapes, un élève regarde par la fenêtre puis se remet au travail. Quelles deux hypothèses peut-on raisonnablement vérifier avant de conclure ?",
+        "type": "multi-choix",
+        "choices": [
+          { "id": "a1", "label": "La consigne est peut-être trop longue à maintenir en mémoire.", "correct": true, "feedback": "Oui : c'est une hypothèse vérifiable en segmentant la consigne et en observant la reprise." },
+          { "id": "a2", "label": "L'élève traite peut-être l'information en détournant le regard.", "correct": true, "feedback": "Oui : on peut lui demander une reformulation plutôt que de juger sur le seul regard." },
+          { "id": "a3", "label": "Il ne fait aucun effort d'attention, cela se voit.", "correct": false, "feedback": "Le comportement seul ne permet pas de conclure à l'absence d'effort : il manque un retour de l'élève." },
+          { "id": "a4", "label": "Il faut immédiatement lui demander de regarder fixement le tableau.", "correct": false, "feedback": "Imposer l'immobilité peut nuire à certains élèves et ne vérifie pas la compréhension." }
+        ],
+        "explication": "On distingue ce qui est observé (un regard vers la fenêtre) de l'hypothèse (charge de la consigne, mode de traitement). On teste ensuite une ou deux pistes avec l'élève, puis on réévalue la situation."
+      },
+      "referenceIds": ["ref-fredricks2004", "ref-sweller2011", "ref-cast2024", "ref-csen-meta", "ref-eef-send"],
+      "duree": "5 min"
+    },
+    {
+      "id": "neu2",
+      "numero": 2,
+      "titre": "Mémoire de travail et charge cognitive",
+      "resume": "Garder plusieurs informations en tête coûte cher : le milieu peut aider en rendant les étapes visibles.",
+      "explication": [
+        "La mémoire de travail permet de retenir et de manipuler une petite quantité d'informations pendant quelques instants : par exemple retenir le début d'une phrase tout en cherchant la fin d'un calcul. Elle est utile à tous les élèves et elle fluctue avec la fatigue, le stress et la façon dont la tâche est présentée.",
+        "La charge cognitive désigne l'effort demandé par une tâche. Une partie est liée au contenu lui-même ; une autre vient de la présentation (chercher une information éloignée, jongler avec trop d'étapes, lire une consigne confuse). Cette dernière partie peut souvent être réduite sans abaisser l'exigence de l'objectif.",
+        "Réduire la charge ne signifie pas rendre la tâche facile : on enlève ce qui est inutile pour laisser de la place à la compréhension. Un schéma près de l'énoncé, une liste d'étapes ou un geste à manipuler servent de « support externe » : l'élève n'a plus à tout retenir en même temps.",
+        "On ne déduit pas une capacité de mémoire d'une seule erreur ni d'une catégorie diagnostique. On observe plutôt quand la difficulté apparaît (par exemple au moment de la troisième consigne), puis on essaie un aménagement et on regarde s'il aide. Les effets attendus sont des hypothèses de simulation, jamais des mesures cérébrales."
+      ],
+      "schema": {
+        "legende": "Schéma simplifié : une flèche entrante « informations », une boîte « maintenir », une boîte « manipuler », une flèche sortante « production ». Un support externe est dessiné à côté de la boîte « maintenir », avec une flèche qui lui apporte les étapes.",
+        "etapes": [
+          "Informations entrantes : énoncé oral, texte, schéma, matériel.",
+          "Sélection : garder les éléments utiles à l'objectif.",
+          "Maintien : quelques éléments sont conservés en tête.",
+          "Manipulation : comparer, calculer, réorganiser.",
+          "Support externe : étapes écrites ou manipulables pour décharger le maintien.",
+          "Production : réponse, geste ou explication courte."
+        ],
+        "balises": [
+          "Charge liée au contenu ≠ charge liée à la présentation.",
+          "Une erreur après trois consignes est un indice, pas une conclusion.",
+          "Le support externe est un outil temporaire, à retirer quand il n'est plus utile.",
+          "On n'évalue pas une « capacité cérébrale » : on observe la réalisation de la tâche."
+        ]
+      },
+      "exempleScolaire": "Cas construit pour l’exemple : en sixième, un exercice de sciences demande de repérer trois informations dans un paragraphe, puis de les reporter dans un tableau situé en bas de page. Plusieurs élèves perdent le fil entre la lecture et le report. L'enseignant déplace le tableau à côté du texte et numérote les trois repères ; il observe ensuite que les élèves relisent moins souvent la consigne. Il s'agit d'un essai pédagogique, pas d'une preuve générale.",
+      "ideeRecue": {
+        "affirmation": "« Il faut entraîner la mémoire en donnant toutes les consignes d'un seul coup, sans aide, pour la rendre plus forte. »",
+        "correction": "Donner beaucoup à retenir d'un coup augmente souvent la charge inutile et peut nuire à la compréhension. Les supports externes (liste, schéma, étiquettes) permettent de se concentrer sur l'objectif. On peut ensuite les réduire progressivement si l'élève s'en passe."
+      },
+      "strategie": {
+        "titre": "Externaliser les étapes avant de demander la production",
+        "gestes": [
+          "Écrire les étapes au même endroit que la consigne, dans l'ordre.",
+          "Placer le matériel nécessaire à portée de main et près de l'énoncé.",
+          "Laisser l'élève déplacer des étiquettes ou cocher une case à chaque étape.",
+          "Vérifier la compréhension d'une étape avant de passer à la suivante.",
+          "Prévoir un retrait progressif du support après plusieurs réussites observées."
+        ],
+        "vigilance": "Trop découper peut faire perdre le sens d'ensemble : garder une vue d'ensemble visible. Ne pas retirer le support trop vite ni le maintenir par défaut. Adapter les aides à la tâche et à l'élève, sans les déduire d'un diagnostic."
+      },
+      "activite": {
+        "consigne": "Cas construit pour l’exemple : un élève réussit la première étape d'un exercice, puis oublie la troisième. Quelles deux réponses sont les plus utiles à essayer d'abord ?",
+        "type": "multi-choix",
+        "choices": [
+          { "id": "b1", "label": "Afficher les trois étapes sur un support visible près de l'énoncé.", "correct": true, "feedback": "Oui : le support externe réduit ce qu'il faut retenir en même temps." },
+          { "id": "b2", "label": "Faire manipuler les étapes dans l'ordre avant de commencer.", "correct": true, "feedback": "Oui : le geste et le déplacement servent de repère concret." },
+          { "id": "b3", "label": "Répéter toutes les consignes oralement, de plus en plus vite.", "correct": false, "feedback": "La répétition rapide ajoute une charge et ne rend pas les étapes plus accessibles." },
+          { "id": "b4", "label": "Supprimer tout support visuel pour « entraîner » la mémoire.", "correct": false, "feedback": "Sans repère, on risque d'observer une difficulté de tâche plutôt qu'une difficulté de compréhension." }
+        ],
+        "explication": "On peut faire l'hypothèse d'une charge liée à la présentation et la tester en externalisant les étapes. On observe ensuite si l'élève reprend plus facilement le fil, puis on décide de garder ou de retirer l'aide."
+      },
+      "referenceIds": ["ref-sweller2011", "ref-diamond2013", "ref-csen-meta", "ref-cast2024", "ref-eef-send"],
+      "duree": "5 min"
+    },
+    {
+      "id": "neu3",
+      "numero": 3,
+      "titre": "Motivation : autonomie, compétence, appartenance",
+      "resume": "La motivation se comprend ici comme des besoins psychologiques à soutenir, distincts d'un modèle neurobiologique de la récompense.",
+      "explication": [
+        "Ce module parle de motivation au sens de la théorie de l'autodétermination : trois besoins psychologiques sont régulièrement mobilisés — se sentir un peu auteur de son action (autonomie), se sentir capable de progresser (compétence) et se sentir relié aux autres (appartenance). Ce n'est pas un modèle neurobiologique : on ne parle ici ni de taux ni de circuit cérébral, mais de conditions vécues par l'élève.",
+        "L'autonomie ne veut pas dire faire seul ou faire ce que l'on veut sans cadre. Elle peut être soutenue par un choix délimité, une explication du pourquoi de la tâche et la possibilité de proposer une méthode. Le cadre reste la responsabilité de l'adulte : les objectifs et les limites sont clairs, la marge de manœuvre est réelle.",
+        "Le sentiment de compétence naît surtout d'étapes réussies et d'un retour qui dit ce qui a fonctionné. Ce n'est pas une réussite sans effort ni une louange générale. L'appartenance concerne la qualité de la relation : être considéré, pouvoir demander de l'aide et ne pas être réduit à une difficulté.",
+        "Ces trois besoins ne se déduisent pas d'un diagnostic ni d'une observation unique. On peut observer ce qui semble soutenir l'engagement d'un élève, en discuter avec lui et essayer un aménagement. Les récompenses externes ne sont pas interdites, mais leur effet dépend de la façon dont elles sont présentées : contrôlante ou informative."
+      ],
+      "schema": {
+        "legende": "Schéma simplifié : trois entrées (autonomie, compétence, appartenance) convergent vers « conditions vécues », puis vers « engagement possible », puis vers « observation et retour ». Les flèches sont des hypothèses, pas des causalités démontrées pour un élève donné.",
+        "etapes": [
+          "Cadre clair : objectif, limites, temps disponible.",
+          "Autonomie : un choix réel mais délimité est proposé.",
+          "Compétence : une étape accessible et un retour précis sont prévus.",
+          "Appartenance : l'élève peut demander de l'aide sans se sentir jugé.",
+          "Engagement possible : entrée dans la tâche, persistance, initiative.",
+          "Retour : observation, échange, réévaluation de l'aménagement."
+        ],
+        "balises": [
+          "Autonomie dans un cadre, et non absence de cadre.",
+          "Compétence ≠ facilité permanente ; la difficulté peut rester présente.",
+          "Appartenance ≠ divertissement : il s'agit de considération relationnelle.",
+          "Ce schéma est distinct d'un modèle de récompense neurobiologique."
+        ]
+      },
+      "exempleScolaire": "Cas construit pour l’exemple : en cinquième, un professeur propose de restituer une lecture soit par un schéma annoté, soit par un court enregistrement oral. L'objectif et les critères restent identiques pour tous. Un élève choisit le schéma, demande une précision sur un critère, puis termine l'activité. L'enseignant note ce choix comme une hypothèse utile pour la prochaine séance, sans en déduire un besoin permanent.",
+      "ideeRecue": {
+        "affirmation": "« Pour motiver, il faut laisser l'élève choisir tout ce qu'il veut, sans objectif imposé. »",
+        "correction": "Un choix totalement ouvert peut être déstabilisant et ne garantit pas l'apprentissage. Une marge de choix dans un cadre clair soutient mieux l'autonomie. Le besoin de compétence a aussi besoin d'étapes et de retours précis."
+      },
+      "strategie": {
+        "titre": "Un choix délimité dans un cadre explicite",
+        "gestes": [
+          "Énoncer l'objectif commun et les critères avant toute proposition de choix.",
+          "Proposer deux ou trois options raisonnables, pas une infinité.",
+          "Demander à l'élève de dire brièvement pourquoi il choisit une option.",
+          "Prévoir une étape réussissable et un retour descriptif sur cette étape.",
+          "Se rendre disponible pour une demande d'aide sans l'interpréter comme un échec."
+        ],
+        "vigilance": "Éviter le faux choix (une seule option réellement acceptable). Ne pas multiplier les options au point d'alourdir la décision. Ne pas conclure d'un choix ponctuel à une préférence stable, et ne pas déduire de besoins d'une catégorie diagnostique."
+      },
+      "activite": {
+        "consigne": "Cas construit pour l’exemple : un élève s'engage davantage quand il peut choisir la forme de sa restitution, mais il ne sait pas ce qu'on attend. Quelles deux actions soutiennent le mieux l'autonomie et la compétence ?",
+        "type": "multi-choix",
+        "choices": [
+          { "id": "c1", "label": "Expliquer l'objectif et les critères, puis proposer deux formes de restitution.", "correct": true, "feedback": "Oui : le cadre reste clair et la marge de choix est réelle." },
+          { "id": "c2", "label": "Prévoir une première étape réussissable et un retour qui nomme la démarche utilisée.", "correct": true, "feedback": "Oui : le retour précis donne une information de compétence, pas un simple jugement." },
+          { "id": "c3", "label": "Laisser l'élève décider seul de l'objectif, du temps et des critères.", "correct": false, "feedback": "Un cadre totalement absent peut être déstabilisant ; l'autonomie ne se réduit pas à l'absence de limites." },
+          { "id": "c4", "label": "Promettre un objet pour chaque bonne réponse afin de garantir l'engagement.", "correct": false, "feedback": "Une incitation systématique peut déplacer l'attention vers l'objet et rendre le retour moins informatif." }
+        ],
+        "explication": "On distingue le besoin psychologique d'autonomie d'un simple « faire ce qu'on veut », et le besoin de compétence d'une réussite sans exigence. Les deux actions retenues sont réversibles et à réévaluer avec l'élève."
+      },
+      "referenceIds": ["ref-ryan2020", "ref-howard2021", "ref-bureau2022", "ref-fredricks2004", "ref-deci1999"],
+      "duree": "5 min"
+    },
+    {
+      "id": "neu4",
+      "numero": 4,
+      "titre": "Dopamine et récompense : anticiper, apprendre, ajuster",
+      "resume": "La dopamine participe à des signaux d'anticipation et d'apprentissage ; elle n'est pas la molécule du plaisir et ne se contrôle pas depuis la classe.",
+      "explication": [
+        "La dopamine est un messager chimique impliqué, entre autres, dans l'anticipation d'une récompense, la motivation à agir et l'apprentissage par erreur de prédiction. Quand un résultat est meilleur ou moins bon que prévu, les systèmes concernés ajustent les attentes. Ces connaissances viennent de travaux de recherche en neurosciences ; elles décrivent des mécanismes généraux, pas un état que l'on pourrait lire chez un élève.",
+        "La formule « molécule du plaisir » est trompeuse : le plaisir met en jeu plusieurs systèmes et la dopamine intervient aussi lorsque l'on attend une récompense ou que l'on apprend d'une erreur. Une récompense inattendue peut modifier l'attente suivante ; une récompense répétée et prévisible peut perdre une partie de son effet. Ce sont des descriptions de mécanismes, pas des recettes de classe.",
+        "En pédagogie, on n'agit pas sur une concentration cérébrale : on agit sur l'environnement — clarté du but, prévisibilité du retour, information donnée après l'action, marge d'autonomie. Une rétroaction qui précise ce qui a fonctionné aide l'élève à ajuster sa méthode. Une récompense présentée comme contrôle peut déplacer l'attention vers la récompense plutôt que vers la tâche.",
+        "Les effets d'un renforcement dépendent de la tâche, de la personne et du contexte. Certains renforcements externes sont utiles, d'autres moins ; il faut observer et réévaluer. Aucun indicateur de simulation ne porte sur une mesure interne ou sur une grandeur cérébrale : seuls des comportements et des productions observables sont suivis."
+      ],
+      "schema": {
+        "legende": "Schéma simplifié d'apprentissage par prédiction : indice → attente → action → résultat → écart attendu/obtenu → ajustement. Le schéma décrit une fonction générale, pas un circuit que l'enseignant pourrait activer à volonté.",
+        "etapes": [
+          "Indice dans l'environnement : consigne, repère, retour attendu.",
+          "Attente : l'élève anticipe vaguement ce qui va se passer.",
+          "Action : l'élève essaie une démarche.",
+          "Résultat : réussite, erreur, retour de l'adulte.",
+          "Écart entre attendu et obtenu : information utile pour ajuster.",
+          "Ajustement : changer de méthode ou confirmer la méthode utilisée."
+        ],
+        "balises": [
+          "Anticipation ≠ plaisir : la dopamine n'est pas « la molécule du plaisir ».",
+          "Une stratégie pédagogique ne mesure ni ne contrôle une concentration cérébrale.",
+          "Prévisible ≠ automatique : un même retour n'a pas le même effet pour tous.",
+          "Les effets sur l'engagement sont des hypothèses à observer, pas des mesures."
+        ]
+      },
+      "exempleScolaire": "Cas construit pour l’exemple : après un exercice, un enseignant dit à un élève : « Tu as séparé les deux étapes avant de calculer ; cela t'a permis de retrouver la deuxième donnée. » La consigne suivante garde le même principe et l'élève peut réutiliser sa démarche. L'enseignant observe s'il la réutilise, sans chercher à savoir ce qui se passe dans son cerveau et sans promettre de récompense à chaque réponse.",
+      "ideeRecue": {
+        "affirmation": "« La dopamine est l'hormone du plaisir : il suffit d'une bonne stratégie pour en modifier la concentration chez un élève. »",
+        "correction": "La dopamine est impliquée dans l'anticipation, la motivation et l'apprentissage par prédiction, mais le plaisir ne se résume pas à elle. Surtout, un enseignant ne mesure pas et ne contrôle pas une concentration cérébrale en classe : il peut seulement aménager des conditions et observer leurs effets supposés."
+      },
+      "strategie": {
+        "titre": "Un retour prévisible et informatif, sans promesse systématique",
+        "gestes": [
+          "Dire ce qui est attendu avant l'activité et tenir cet engagement.",
+          "Après l'action, nommer précisément la démarche qui a fonctionné.",
+          "Laisser un court temps pour que l'élève reformule ou essaie à nouveau.",
+          "Éviter d'annoncer une récompense pour chaque réponse correcte.",
+          "Observer si la démarche réapparaît quand le retour devient moins fréquent."
+        ],
+        "vigilance": "Ne pas présenter une récompense comme une mesure ou un contrôle du cerveau. Ne jamais conditionner un besoin fondamental, une adaptation obligatoire ou un moyen de communication. Ne pas récompenser la suppression d'une autorégulation inoffensive. Ne pas généraliser un effet observé chez un élève à tous."
+      },
+      "activite": {
+        "consigne": "Cas construit pour l’exemple : un élève reçoit des félicitations différentes à chaque exercice. Laquelle de ces interprétations est la plus prudente ?",
+        "type": "choix",
+        "choices": [
+          { "id": "d1", "label": "On peut aménager des retours clairs et observer s'ils aident l'élève à ajuster sa démarche.", "correct": true, "feedback": "Oui : c'est une hypothèse pédagogique vérifiable par l'observation, sans prétendre mesurer le cerveau." },
+          { "id": "d2", "label": "Cela prouve que la dopamine a augmenté et que la méthode est validée biologiquement.", "correct": false, "feedback": "Aucune mesure cérébrale n'est faite ici : on ne peut pas conclure à une variation biologique." },
+          { "id": "d3", "label": "La dopamine est produite uniquement quand l'élève éprouve du plaisir.", "correct": false, "feedback": "La dopamine intervient aussi dans l'anticipation et l'apprentissage par erreur de prédiction." },
+          { "id": "d4", "label": "Il faut augmenter la fréquence des félicitations pour être sûr que l'effet dure.", "correct": false, "feedback": "Une présence systématique peut rendre le retour attendu comme une obligation ; l'effet doit être observé, pas supposé." }
+        ],
+        "explication": "On sépare le mécanisme général décrit par la recherche, l'aménagement concret et l'hypothèse d'effet. La seule conclusion acceptable ici porte sur l'observation de la démarche de l'élève, pas sur une mesure neurologique."
+      },
+      "referenceIds": ["ref-schultz1997", "ref-deci1999", "ref-cerasoli2014", "ref-ryan2020", "ref-howard2021"],
+      "duree": "5 min"
+    },
+    {
+      "id": "neu5",
+      "numero": 5,
+      "titre": "Émotions et stress : ni tout interdire, ni tout subir",
+      "resume": "Une émotion donne une information sur la situation vécue ; toute activation n'est pas nuisible, mais son intensité et sa durée comptent.",
+      "explication": [
+        "Une émotion n'est pas un bruit à éteindre : elle signale quelque chose pour la personne qui la ressent. Une certaine activation peut aider à se mobiliser avant une tâche ; une activation très forte ou prolongée peut au contraire rendre la réflexion et la mémorisation plus difficiles. Tout stress n'est donc pas automatiquement nuisible, et pourtant il ne faut pas le banaliser.",
+        "Ce qui compte, c'est l'intensité, la durée et le sens que l'élève donne à la situation. Le même contrôle peut être vécu comme un défi par l'un et comme une menace par l'autre. On ne peut pas le déduire du visage ou du silence : la durée d'un regard, une posture, un ton sont des indices à discuter, pas des preuves.",
+        "Une posture d'accueil ne consiste pas à laisser l'élève sans repère ni à le forcer à tout raconter. Elle consiste à sécuriser le cadre, à nommer ce qui est observé sans jugement et à proposer une action simple : respirer, commencer par une petite étape, demander de l'aide. La verbalisation reste une possibilité, pas une obligation.",
+        "Les effets de ces gestes sont des hypothèses à tester avec l'élève et à réévaluer. Un signe d'inconfort répété peut justifier une concertation avec les collègues et la famille, sans jamais transformer une observation en diagnostic. L'objectif reste l'accès à l'apprentissage, pas l'absence de toute émotion."
+      ],
+      "schema": {
+        "legende": "Schéma simplifié : événement → lecture personnelle de la situation → réaction (corps, attention, action) → retour de l'environnement. Une boucle « relecture » permet de modifier la lecture initiale.",
+        "etapes": [
+          "Événement : consigne, évaluation, interaction, bruit.",
+          "Lecture de la situation : défi, menace, indifférence selon l'histoire de l'élève.",
+          "Réaction possible : activation, agitation, repli, silence, question.",
+          "Retour de l'environnement : cadre clair, disponibilité, pression, aide.",
+          "Réévaluation : l'élève et l'adulte réexaminent ensemble ce qui s'est passé.",
+          "Ajustement : petite étape, pause, changement de modalité de réponse."
+        ],
+        "balises": [
+          "Activation modérée et activation intense ne produisent pas les mêmes effets.",
+          "Un visage fermé n'autorise pas un diagnostic.",
+          "On propose une verbalisation, on ne l'impose pas.",
+          "La sécurité du cadre ne signifie pas l'absence d'exigence."
+        ]
+      },
+      "exempleScolaire": "Cas construit pour l’exemple : avant un oral, un élève dit « j'ai peur de me tromper » et serre son stylo. L'enseignant ne répond ni « ce n'est rien » ni « il faut te calmer tout de suite ». Il rappelle le déroulé, propose de commencer par une phrase préparée et reste disponible après la première phrase. Il observe ensuite que l'élève a pris appui sur le déroulé, sans en conclure que le stress a disparu.",
+      "ideeRecue": {
+        "affirmation": "« Tout stress est mauvais : il faut supprimer toute émotion avant de travailler. »",
+        "correction": "Une activation modérée peut aider à entrer dans la tâche ; c'est son intensité et sa durée qui posent problème. L'objectif n'est pas de vider la classe d'émotions, mais de rendre la situation lisible et l'accompagnement disponible quand la charge devient trop forte."
+      },
+      "strategie": {
+        "titre": "Sécuriser le cadre sans surprotéger",
+        "gestes": [
+          "Rappeler le déroulé et ce qui est attendu avant une tâche sensible.",
+          "Décrire l'observation sans interprétation : « Je vois que tu serres ton stylo. »",
+          "Proposer une première étape courte plutôt qu'une longue consigne.",
+          "Laisser le choix de répondre à l'oral, par écrit ou par un geste.",
+          "Redire après l'activité ce qui a permis de continuer."
+        ],
+        "vigilance": "Ne pas imposer un silence ou une immobilité totale comme unique réponse à l'agitation. Ne pas forcer le récit intime. Ne pas déduire un besoin d'une catégorie diagnostique et ne pas se contenter d'une observation unique."
+      },
+      "activite": {
+        "consigne": "Cas construit pour l’exemple : un élève devient silencieux juste avant une évaluation. Quelles deux réactions sont prudentes et utiles ?",
+        "type": "multi-choix",
+        "choices": [
+          { "id": "e1", "label": "Rappeler le déroulé de l'évaluation et rester disponible pour une question.", "correct": true, "feedback": "Oui : le cadre redevient prévisible sans retirer l'exigence." },
+          { "id": "e2", "label": "Considérer ce silence comme une information possible à explorer avec l'élève.", "correct": true, "feedback": "Oui : l'indice peut être discuté, il ne constitue pas une conclusion." },
+          { "id": "e3", "label": "Conclure immédiatement à un trouble et appliquer un protocole unique.", "correct": false, "feedback": "Une réaction ponctuelle ne suffit pas ; les besoins s'évaluent avec l'élève et les collègues." },
+          { "id": "e4", "label": "Imposer le silence absolu et interdire tout mouvement jusqu'à la fin.", "correct": false, "feedback": "Cela peut ajouter une contrainte inutile et ne traite pas la cause possible de l'inconfort." }
+        ],
+        "explication": "On garde l'exigence tout en rendant la situation prévisible, et on traite le silence comme un indice à comprendre. Les deux gestes proposés sont réversibles et soumis à observation."
+      },
+      "referenceIds": ["ref-fredricks2004", "ref-ryan2020", "ref-cast2024", "ref-eef-send", "ref-csen-meta"],
+      "duree": "5 min"
+    },
+    {
+      "id": "neu6",
+      "numero": 6,
+      "titre": "Fonctions exécutives : inhibition, mémoire, flexibilité, planification",
+      "resume": "Les fonctions exécutives aident à poursuivre un but ; elles se soutiennent par des repères et s'évaluent dans la tâche, pas par un étiquetage.",
+      "explication": [
+        "Les fonctions exécutives regroupent des opérations qui aident à agir vers un but : retenir une consigne (mémoire de travail), ne pas céder à une réponse automatique (inhibition), changer de méthode quand cela ne marche pas (flexibilité). La planification et l'autorégulation sont des habiletés proches, mobilisées quand on organise les étapes et quand on ajuste son action.",
+        "Elles ne fonctionnent pas comme un interrupteur permanent : leur efficacité varie selon la charge de la tâche, la fatigue, le contexte et l'intérêt. Un élève peut très bien s'organiser dans un atelier pratique et perdre le fil devant une consigne longue. C'est une performance observée dans une situation donnée, pas un trait de caractère.",
+        "On peut les soutenir sans changer l'objectif : rendre le but visible, découper les étapes, prévoir un point de vérification à mi-parcours, utiliser un minuteur ou une liste cochable. Ces repères externes réduisent ce qu'il faut maintenir en tête et rendent le retour sur l'action plus concret.",
+        "Une difficulté de planification n'appelle pas automatiquement un diagnostic ni une étiquette. On observe quand l'action se bloque, on propose une aide, puis on vérifie si elle a été utile. L'autorégulation n'est pas l'obéissance : elle vise une participation active de l'élève à la gestion de son action."
+      ],
+      "schema": {
+        "legende": "Schéma simplifié en boucle : but → plan → action avec inhibition des réponses automatiques → maintien de la consigne → point de vérification → flexibilité si nécessaire → retour au but.",
+        "etapes": [
+          "But : phrase courte affichée.",
+          "Plan : étapes numérotées et matériel prévu.",
+          "Inhibition : repérer une réponse automatique et faire une pause.",
+          "Maintien : garder l'étape en cours avec un repère visible.",
+          "Vérification à mi-parcours : est-on toujours sur l'objectif ?",
+          "Flexibilité : garder, adapter ou remplacer la méthode.",
+          "Retour : nommer ce qui a permis de continuer."
+        ],
+        "balises": [
+          "Autorégulation différente d'obéissance : l'élève participe à l'ajustement.",
+          "Inhibition ≠ « ne pas bouger » : il s'agit de ne pas céder à une réponse automatique.",
+          "Une difficulté ponctuelle n'est pas un diagnostic.",
+          "Les aides externes sont des échafaudages, pas des permanences automatiques."
+        ]
+      },
+      "exempleScolaire": "Cas construit pour l’exemple : lors d'un travail en groupes, une élève commence à ranger son matériel dès la deuxième étape. L'enseignant ne parle pas de manque de volonté : il demande au groupe de cocher les étapes déjà faites et désigne un « point étapes » à mi-parcours. À l'étape suivante, l'élève relit la liste et reprend sa place dans la tâche. L'épisode est noté comme un essai à réévaluer.",
+      "ideeRecue": {
+        "affirmation": "« Un élève qui n'arrive pas à changer de méthode manque simplement de volonté. »",
+        "correction": "La flexibilité est une opération exécutive qui peut être soutenue par des repères et un temps de réévaluation. Il faut d'abord observer à quel moment le blocage survient et proposer un essai, plutôt que d'interpréter le comportement en termes moraux."
+      },
+      "strategie": {
+        "titre": "Un point étapes à mi-parcours",
+        "gestes": [
+          "Afficher le but et trois étapes maximum dans un premier temps.",
+          "Donner une liste cochable ou des étiquettes à déplacer.",
+          "Annoncer un moment précis de vérification : « On s'arrête à la deuxième étape. »",
+          "Demander : « Qu'est-ce qui fonctionne ? Qu'est-ce qu'on garde ? »",
+          "Noter la méthode retenue pour la réutiliser lors d'une tâche proche."
+        ],
+        "vigilance": "Ne pas transformer la liste en contrôle surveillant. Ne pas supprimer tous les repères au motif que l'élève « doit s'y habituer ». Ne pas confondre un besoin d'organisation avec une catégorie diagnostique : l'observation et l'échange avec l'élève décident des adaptations."
+      },
+      "activite": {
+        "consigne": "Cas construit pour l’exemple : un élève perd le fil d'une tâche en trois étapes. Quelle est l'aide la plus directement utile à essayer ?",
+        "type": "choix",
+        "choices": [
+          { "id": "f1", "label": "Une liste d'étapes visible avec une case à cocher à chaque étape.", "correct": true, "feedback": "Oui : l'étape en cours reste disponible, ce qui réduit ce qu'il faut retenir en tête." },
+          { "id": "f2", "label": "Retirer tous les repères pour obliger l'élève à s'organiser seul.", "correct": false, "feedback": "Sans repère, on risque d'observer une perte de la consigne plutôt qu'une incapacité à s'organiser." },
+          { "id": "f3", "label": "Une longue explication orale unique, donnée avant de commencer.", "correct": false, "feedback": "Une consigne longue à retenir d'un coup ajoute une charge de mémoire de travail." },
+          { "id": "f4", "label": "Une réprimande dès la première hésitation.", "correct": false, "feedback": "Le jugement n'apporte pas d'information sur l'étape à reprendre." }
+        ],
+        "explication": "Les fonctions exécutives se soutiennent par des repères externes et des points de vérification. On teste l'aide, puis on regarde si elle permet de reprendre l'activité avant de la retirer."
+      },
+      "referenceIds": ["ref-diamond2013", "ref-sweller2011", "ref-csen-meta", "ref-eef-meta", "ref-eef-send"],
+      "duree": "5 min"
+    },
+    {
+      "id": "neu7",
+      "numero": 7,
+      "titre": "Sentiment d'efficacité personnelle",
+      "resume": "Croire que l'on peut réussir une tâche précise s'appuie sur des expériences de réussite identifiables, pas sur des louanges générales.",
+      "explication": [
+        "Le sentiment d'efficacité personnelle désigne la conviction, pour une personne, qu'elle peut réaliser une tâche donnée. Il est lié à une situation précise : on peut se sentir capable en lecture et beaucoup moins en expression écrite. Ce n'est pas la même chose que l'estime de soi globale ou que la note obtenue.",
+        "La source la plus solide est l'expérience de réussite dans une tâche, surtout quand l'élève peut identifier la démarche qui a aidé. Voir un camarade proche utiliser une méthode, recevoir un retour précis et interpréter ses propres sensations comme des signes gérables sont d'autres sources possibles. Ces idées servent de repères pour l'accompagnement, pas de formule automatique.",
+        "Un retour efficace nomme l'action : « Tu as vérifié la consigne avant de répondre. » Une louange globale du type « tu es brillant » donne moins d'information sur ce qu'il faut refaire. Proposer une tâche un peu plus difficile après une réussite observée peut consolider le sentiment de compétence, à condition de rester accessible.",
+        "On ne déduit pas ce sentiment d'un sourire, d'un silence ou d'une étiquette. On peut demander à l'élève ce qu'il pense être capable de faire, puis confronter cela à ce qui est observé. Les effets annoncés sont des hypothèses de travail : on les vérifie dans la durée avec l'élève."
+      ],
+      "schema": {
+        "legende": "Schéma simplifié en spirale : tâche délimitée → démarche utilisée → réussite observée → retour qui nomme la démarche → nouvelle tâche légèrement plus exigeante. La spirale indique une progression possible, pas une garantie.",
+        "etapes": [
+          "Tâche délimitée : objectif et critères explicites.",
+          "Démarche : l'élève essaie une méthode connue.",
+          "Réussite ou échec partiel : résultat observable.",
+          "Attribution guidée : « Qu'est-ce qui a aidé ? »",
+          "Retour descriptif sur la démarche, pas sur la personne.",
+          "Nouvelle tentative légèrement plus exigeante."
+        ],
+        "balises": [
+          "Compétence attendue pour une tâche précise, pas estime globale.",
+          "Une louange générale informe moins qu'un retour descriptif.",
+          "La difficulté peut rester présente si elle reste accessible.",
+          "On ne mesure pas une grandeur interne : on observe des productions."
+        ]
+      },
+      "exempleScolaire": "Cas construit pour l’exemple : après avoir réussi à retrouver une donnée dans un énoncé, un élève est invité à dire ce qu'il a fait : « J'ai entouré le nombre et je suis revenu à la question. » Quelques jours plus tard, l'enseignant propose un énoncé proche avec une donnée supplémentaire. L'élève réutilise l'entouragement et le dit spontanément. L'enseignant garde cela comme une hypothèse de progression, pas comme une certitude définitive.",
+      "ideeRecue": {
+        "affirmation": "« Il faut féliciter l'élève en permanence pour augmenter sa confiance. »",
+        "correction": "Des louanges générales et systématiques donnent peu d'information sur ce qui a fonctionné. Un retour descriptif, une réussite identifiée et une nouvelle tentative ajustée soutiennent mieux le sentiment d'efficacité pour une tâche précise."
+      },
+      "strategie": {
+        "titre": "Ancrer la réussite dans une démarche nommée",
+        "gestes": [
+          "Délimiter la tâche et dire ce qui sera considéré comme réussi.",
+          "Après une réussite, demander : « Qu'as-tu fait pour y arriver ? »",
+          "Reformuler avec les mots de l'élève et les écrire près de la production.",
+          "Proposer ensuite une tâche proche, avec une seule difficulté supplémentaire.",
+          "Observer si la démarche réapparaît dans une autre tâche."
+        ],
+        "vigilance": "Ne pas féliciter en permanence ni éviter toute difficulté. Ne pas attribuer la réussite à un don supposé ou à la seule chance. Ne pas comparer les élèves entre eux : la progression est suivie par rapport à la tâche précédente de la même personne."
+      },
+      "activite": {
+        "consigne": "Cas construit pour l’exemple : un élève réussit un exercice après avoir surligné les données. Quel retour est le plus susceptible de l'aider pour la prochaine tâche ?",
+        "type": "multi-choix",
+        "choices": [
+          { "id": "g1", "label": "Lui demander de nommer la démarche utilisée et la noter près de sa production.", "correct": true, "feedback": "Oui : l'élève peut identifier ce qui a fonctionné et le réutiliser." },
+          { "id": "g2", "label": "Proposer un exercice proche avec une difficulté supplémentaire et accessible.", "correct": true, "feedback": "Oui : une progression limitée permet de tester la démarche dans une situation nouvelle." },
+          { "id": "g3", "label": "Dire seulement « Bravo, tu es très fort ! » sans préciser l'action.", "correct": false, "feedback": "Une louange globale ne dit pas quelle démarche refaire." },
+          { "id": "g4", "label": "Éviter toute nouvelle difficulté pour ne pas risquer une déception.", "correct": false, "feedback": "Une absence totale de défi ne permet pas de vérifier si la démarche est réutilisable." }
+        ],
+        "explication": "La confiance en sa capacité se construit dans une tâche précise : identifier la démarche puis la réemployer. On observe la réutilisation plutôt que de supposer un effet automatique."
+      },
+      "referenceIds": ["ref-bandura1997", "ref-csen-meta", "ref-ryan2020", "ref-eef-meta", "ref-howard2021"],
+      "duree": "5 min"
+    },
+    {
+      "id": "neu8",
+      "numero": 8,
+      "titre": "Métacognition : observer et ajuster sa propre méthode",
+      "resume": "La métacognition consiste à prévoir, surveiller puis ajuster son travail ; elle peut s'exercer sans long discours verbal.",
+      "explication": [
+        "La métacognition signifie « penser sa pensée » : avant une tâche, on peut anticiper sa difficulté ; pendant, on repère si la méthode fonctionne ; après, on compare le résultat à la prévision. C'est une habitude de régulation, pas un savoir déclaratif que l'élève devrait réciter.",
+        "Elle se travaille avec des outils simples : une échelle visuelle de difficulté, une case à cocher « je sais / je ne sais pas encore », une flèche « je change de méthode », un geste convenu. Ces supports sont particulièrement utiles quand la verbalisation est difficile : montrer, pointer ou dessiner peut remplacer une phrase complète.",
+        "Il faut distinguer « je ne sais pas expliquer avec des mots » et « je ne comprends pas la tâche ». Un élève peut très bien réguler son action avec des images ou des gestes et être empêché par une consigne qui exige une explication orale. Proposer plusieurs modalités de réponse rend la métacognition accessible sans la rendre obligatoirement verbale.",
+        "Les programmes de métacognition montrent des effets encourageants dans certaines conditions, mais ils dépendent de la mise en œuvre et des publics. On observe donc ce qui se passe réellement dans la classe, avec l'élève, plutôt que d'appliquer un protocole unique. Aucune conclusion ne se tire d'une seule réponse ni d'une catégorie diagnostique."
+      ],
+      "schema": {
+        "legende": "Schéma simplifié en trois temps : avant (je prédis) → pendant (je repère) → après (je compare) → flèche de retour vers « je choisis un ajustement ». Des pictogrammes peuvent remplacer les mots à chaque étape.",
+        "etapes": [
+          "Avant : je pointe une difficulté attendue (facile / moyen / difficile).",
+          "Pendant : je coche un repère « je suis sur la bonne piste ».",
+          "Signal : je montre une carte « ça bloque » si nécessaire.",
+          "Après : je compare ma prévision et le résultat obtenu.",
+          "Choix : je garde ou je change ma méthode parmi deux options.",
+          "Retour : je note l'outil qui m'a aidé à décider."
+        ],
+        "balises": [
+          "Pointer ou dessiner peut remplacer une phrase complète.",
+          "Ne pas confondre difficulté à verbaliser et absence de régulation.",
+          "La verbalisation est proposée, jamais exigée comme préalable.",
+          "Un ajustement est une hypothèse à essayer, pas une règle universelle."
+        ]
+      },
+      "exempleScolaire": "Cas construit pour l’exemple : avant un exercice, un élève pointe la case « moyen » sur une échelle visuelle. Pendant l'activité, il pose une carte « ça bloque » à côté de son cahier. L'enseignant lui montre deux cartes-methodes ; l'élève en choisit une du doigt et reprend. Après l'exercice, il compare son choix initial et le résultat en déplaçant un jeton sur l'échelle. Aucune phrase longue n'a été exigée.",
+      "ideeRecue": {
+        "affirmation": "« Pour être métacognitif, il faut expliquer avec des mots comment on a raisonné. »",
+        "correction": "La régulation peut se faire par des gestes, des pointages, des images ou des cases à cocher. Exiger une verbalisation longue peut exclure des élèves qui régulent très bien leur travail autrement. On propose des outils variés et on observe leur usage réel."
+      },
+      "strategie": {
+        "titre": "Bandeau avant / pendant / après avec réponses non verbales",
+        "gestes": [
+          "Préparer une échelle visuelle à trois niveaux et des cartes « je suis sur la piste » / « ça bloque ».",
+          "Montrer les trois temps de la séance sur un bandeau commun.",
+          "Avant l'activité, inviter l'élève à pointer une prévision.",
+          "Pendant, signaler un point de repère sans interrompre le travail.",
+          "Après, proposer deux ajustements possibles à choisir du doigt."
+        ],
+        "vigilance": "Ne pas transformer l'outil en interrogatoire ni en score. Ne pas imposer la parole comme unique preuve de compréhension. Ne pas garder le dispositif par défaut : vérifier s'il aide réellement l'élève et l'adapter à la tâche."
+      },
+      "activite": {
+        "consigne": "Cas construit pour l’exemple : un élève a du mal à expliquer oralement sa méthode, mais il sait repérer quand il bloque. Quelles deux propositions rendent l'activité accessible ?",
+        "type": "multi-choix",
+        "choices": [
+          { "id": "h1", "label": "Utiliser une échelle visuelle et un choix par pointage avant et après l'activité.", "correct": true, "feedback": "Oui : le pointage donne une information exploitable sans exiger une phrase." },
+          { "id": "h2", "label": "Faire comparer la difficulté prévue et le résultat obtenu, avec une carte à déplacer.", "correct": true, "feedback": "Oui : la comparaison est le cœur de la régulation, même sans verbalisation." },
+          { "id": "h3", "label": "Exiger une phrase complète avant chaque nouvelle tentative.", "correct": false, "feedback": "L'obligation de verbaliser peut empêcher l'élève de montrer ce qu'il sait faire." },
+          { "id": "h4", "label": "Donner la correction avant l'essai pour éviter toute erreur.", "correct": false, "feedback": "Sans essai, il n'y a rien à surveiller ni à comparer." }
+        ],
+        "explication": "La métacognition peut être rendue visible par des supports non verbaux. On distingue la difficulté de verbalisation de l'absence de régulation, puis on vérifie si l'outil aide réellement l'élève."
+      },
+      "referenceIds": ["ref-eef-meta", "ref-csen-meta", "ref-cast2024", "ref-diamond2013", "ref-eef-send"],
+      "duree": "5 min"
+    }
+  ]
+}

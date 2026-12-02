@@ -1,0 +1,92 @@
+[
+  {
+    "id": "neuromyth-01",
+    "affirmation": "« Nous n'utilisons que 10 % de notre cerveau. »",
+    "verdict": "neuromythe",
+    "erreurRaisonnement": "Le chiffre donne l'illusion d'une mesure alors qu'aucune unité ni méthode n'est précisée : que signifie « utiliser » un neurone, pendant combien de temps, et comparé à quel état ? La proposition transforme une image séduisante en fait scientifique sans définition opérationnelle.",
+    "connaissanceEtayee": "Le cerveau est un organisme coûteux qui est activé de manière sélective selon les tâches, mais rien n'indique qu'une grande part serait définitivement inutilisée. Les techniques d'observation montrent des réorganisations et des spécialisations relatives, pas un quota de 10 %. Ce qui est discuté, c'est la répartition des ressources selon l'activité, pas l'existence d'un « reste » à libérer.",
+    "consequencesClasse": "Une telle affirmation peut pousser à chercher des méthodes « qui débloquent le reste du cerveau » ou à juger un élève selon une capacité supposée inexploitée. Elle détourne l'attention des leviers observables : consignes claires, répétition espacée, retours précis, accès aux aides. Aucune décision pédagogique ne devrait reposer sur ce chiffre.",
+    "articleRefute": "Un texte qui annonce « 10 % du cerveau utilisés, voici comment libérer le reste » doit être lu avec prudence : il devrait préciser sa définition de « utiliser » et présenter des données comparatives vérifiables. Vérifier dans `references.json` si le texte intégral des références citées est accessible ; signaler explicitement les références dont l'accès est partiel.",
+    "referenceIds": ["ref-csen-meta", "ref-wisniewski2020", "ref-diamond2013"]
+  },
+  {
+    "id": "neuromyth-02",
+    "affirmation": "« On apprend uniquement par la vue ou par l'audition. »",
+    "verdict": "a_nuancer",
+    "erreurRaisonnement": "La confusion vient d'un glissement entre deux idées distinctes : (1) les canaux sensoriels sont importants pour accéder à l'information, (2) chaque élève aurait un « style » d'apprentissage fixe auquel il faudrait adapter tout l'enseignement. La seconde n'est pas démontrée par la première.",
+    "connaissanceEtayee": "La vue et l'audition sont des voies d'accès réelles, et l'accessibilité peut être améliorée par des supports adaptés (texte, image, son, manipulation). En revanche, classer les élèves en « visuels » ou « auditifs » et leur réserver un seul format ne repose pas sur des preuves solides. La multimodalité et la redondance utile aident souvent à la compréhension, sans créer des catégories figées.",
+    "consequencesClasse": "Étiqueter un élève « visuel » peut conduire à lui retirer des explications orales ou à négliger d'autres modalités, alors que la tâche peut exiger plusieurs canaux. À l'inverse, ignorer un besoin d'accès sensoriel explicite peut exclure un élève. La bonne pratique est de proposer plusieurs voies et de demander ce qui aide réellement, sans déduire un style d'une préférence observée une fois.",
+    "articleRefute": "Un article qui affirme « enseignez selon le style sensoriel de chaque élève » mérite une lecture critique : il doit distinguer accessibilité du contenu et croyance en des styles stables, et montrer des effets sur des apprentissages mesurés. Vérifier l'accès au texte intégral dans `references.json` et signaler explicitement les références non consultables intégralement.",
+    "referenceIds": ["ref-cast2024", "ref-csen-meta", "ref-sweller2011"]
+  },
+  {
+    "id": "neuromyth-03",
+    "affirmation": "« Le cerveau gauche est logique et le cerveau droit est créatif : chaque élève est d'un côté. »",
+    "verdict": "neuromythe",
+    "erreurRaisonnement": "Le raisonnement transforme des différences relatives de traitement (par exemple langage ou traitement spatial) en deux personnalités cérébrales exclusives. Il ajoute ensuite une étape non justifiée : en déduire un type d'élève et une méthode unique adaptée à ce type.",
+    "connaissanceEtayee": "Certaines fonctions sont plus latéralisées que d'autres, mais les tâches scolaires complexes mobilisent des réseaux étendus qui coopèrent entre les deux hémisphères. La créativité comme la logique ne se localisent pas dans un seul « côté ». Les images cérébrales ne permettent pas non plus de classer un élève en « gauche » ou « droit » sur cette base.",
+    "consequencesClasse": "Un tel classement peut orienter les élèves vers des activités réduites (« toi, tu es créatif, tu n'as pas besoin de raisonnement ») et figer les attentes. Il dispense aussi l'enseignant d'observer ce que l'élève fait réellement. On préférera des objectifs explicites et des tâches variées, avec des retours sur la démarche.",
+    "articleRefute": "Un texte qui présente « l'élève droit créatif contre l'élève gauche logique » comme un résultat de neurosciences doit être examiné pour la solidité de ses inférences : une latéralisation relative ne prouve pas une bipolarité des personnes. Vérifier dans `references.json` l'accès au texte intégral des références et le signaler s'il est partiel.",
+    "referenceIds": ["ref-csen-meta", "ref-wisniewski2020", "ref-diamond2013"]
+  },
+  {
+    "id": "neuromyth-04",
+    "affirmation": "« La dopamine est uniquement la molécule du plaisir. »",
+    "verdict": "neuromythe",
+    "erreurRaisonnement": "Le raisonnement réduit un messager chimique à une seule expérience subjective, puis en déduit une recette : il suffirait de « produire du plaisir » pour apprendre. Il confond aussi une fonction générale décrite par la recherche avec ce que l'on pourrait observer ou contrôler dans une classe.",
+    "connaissanceEtayee": "La dopamine est impliquée dans l'anticipation d'une récompense, la motivation à agir et l'apprentissage par erreur de prédiction : un écart entre ce qui était attendu et ce qui est obtenu contribue à ajuster les attentes. Le plaisir met en jeu plusieurs systèmes ; la dopamine n'en est pas le synonyme. Ces mécanismes généraux ne donnent accès à aucune mesure individuelle en situation scolaire.",
+    "consequencesClasse": "Cette croyance conduit à multiplier les « récompenses plaisir » et à croire qu'une stratégie agit directement sur le cerveau de l'élève. Elle peut rendre le retour dépendant du divertissement et conduire à des affirmations non vérifiables sur l'état cérébral. On agira plutôt sur la clarté du but, la prévisibilité du retour et l'information donnée après l'action, en observant des comportements.",
+    "articleRefute": "Un article qui titre « la dopamine, hormone du plaisir » simplifie à l'excès : il devrait préciser quelles fonctions sont documentées (anticipation, prédiction, renforcement) et éviter toute conclusion sur un contrôle volontaire de ce messager. Vérifier l'accès au texte intégral dans `references.json` et signaler explicitement les références non consultables intégralement.",
+    "referenceIds": ["ref-schultz1997", "ref-csen-meta", "ref-ryan2020", "ref-deci1999"]
+  },
+  {
+    "id": "neuromyth-05",
+    "affirmation": "« Toute récompense améliore durablement la motivation. »",
+    "verdict": "neuromythe",
+    "erreurRaisonnement": "Le mot « toute » efface les conditions : nature de la récompense, caractère attendu ou inattendu, lien avec la tâche, perception de contrôle, durée de l'observation. Une conclusion globale est tirée d'effets qui varient selon les situations et les personnes.",
+    "connaissanceEtayee": "Les travaux sur les renforcements montrent des effets contrastés : un retour informatif peut aider, tandis qu'une incitation matérielle très contrôlante peut déplacer l'attention vers la récompense. Les méta-analyses ne disent pas que les récompenses sont toujours nuisibles ni toujours utiles : elles soulignent l'importance du type de tâche et de la forme du renforcement. La motivation au sens de l'autodétermination (autonomie, compétence, appartenance) et les renforcements externes sont des niveaux d'analyse distincts.",
+    "consequencesClasse": "Une récompense systématique peut rendre l'élève dépendant de la présence de l'adulte ou de l'objet, et rendre plus difficile l'observation de ce qui se passe sans incitation. À l'inverse, bannir tous les renforcements externes par principe prive certains élèves d'un appui utile. Il faut essayer, observer après retrait, réévaluer et individualiser.",
+    "articleRefute": "Un texte qui affirme « récompensez chaque bonne réponse pour motiver durablement » doit être confronté aux études sur les effets des incitations et à leurs limites : population, type de tâche, durée du suivi. Vérifier dans `references.json` le caractère accessible du texte intégral et signaler explicitement les références non consultables intégralement.",
+    "referenceIds": ["ref-deci1999", "ref-cerasoli2014", "ref-ryan2020", "ref-howard2021"]
+  },
+  {
+    "id": "neuromyth-06",
+    "affirmation": "« Une image cérébrale suffit à démontrer qu'une méthode fonctionne. »",
+    "verdict": "a_nuancer",
+    "erreurRaisonnement": "Le raisonnement confond une mesure biochimique ou d'activité avec une preuve d'efficacité pédagogique. Il saute de « on voit une activation » à « cette méthode doit être adoptée », sans comparer les apprentissages, ni considérer la fiabilité de l'imagerie ou la généralisation à d'autres élèves.",
+    "connaissanceEtayee": "L'imagerie cérébrale apporte des informations sur des corrélats de certaines opérations, mais elle ne mesure pas directement la qualité d'un apprentissage. Une méthode se juge aussi, et d'abord, sur des effets observables : compréhension, production, transfert, persistance dans le temps, vécu de l'élève. Les données d'imagerie sont des éléments parmi d'autres, à interpreter avec prudence et en fonction de leur méthodologie.",
+    "consequencesClasse": "Une « preuve en image » peut impressionner et faire adopter une méthode non évaluée dans la classe concernée. Elle peut aussi conduire à parler aux élèves de leur cerveau comme d'un objet mesurable, ce qui n'aide pas à l'accompagnement. La décision doit revenir à une combinaison d'observations, de retours des élèves et de données de recherche accessibles.",
+    "articleRefute": "Un article qui présente une carte cérébrale comme « la preuve scientifique » d'une méthode mérite une lecture prudente : demander ce qui a été comparé, quels effets pédagogiques ont été mesurés et quelles sont les limites de l'échantillon. Vérifier l'accès au texte intégral dans `references.json` et signaler explicitement les références dont l'accès est partiel.",
+    "referenceIds": ["ref-csen-meta", "ref-wisniewski2020", "ref-eef-meta", "ref-schultz1997"]
+  },
+  {
+    "id": "neuromyth-07",
+    "affirmation": "« Un élève immobile est nécessairement attentif. »",
+    "verdict": "neuromythe",
+    "erreurRaisonnement": "Le raisonnement prend un signe visible (l'immobilité) pour une preuve d'un état interne (l'attention). Il ignore les autres explications possibles : consigne comprise, fatigue, conformité, besoin de contrôle du mouvement, ou traitement mental sans manifestation extérieure.",
+    "connaissanceEtayee": "L'engagement comportemental, émotionnel et cognitif sont des dimensions distinctes : être silencieux ne garantit pas la compréhension, et bouger n'implique pas une absence d'écoute. Pour vérifier l'attention, on utilise des retours : reformulation, question courte, production, geste convenu. Les besoins de mouvement ou de communication ne se déduisent pas d'une apparence.",
+    "consequencesClasse": "Imposer l'immobilité peut être vécu comme une contrainte inutile et masquer les difficultés de compréhension derrière une apparence de conformité. Il peut aussi pénaliser des élèves qui régulent leur activation en bougeant. On observera ce que l'élèverestitue ou produit, et on proposera des modalités de réponse variées.",
+    "articleRefute": "Un article qui utilise « l'agitation » comme indicateur unique de l'inattention devrait être discuté : il doit définir ce qu'il mesure et éviter de transformer une apparence en diagnostic. Vérifier dans `references.json` l'accès au texte intégral des références et le signaler s'il est partiel.",
+    "referenceIds": ["ref-fredricks2004", "ref-cast2024", "ref-eef-send"]
+  },
+  {
+    "id": "neuromyth-08",
+    "affirmation": "« Un diagnostic suffit à déterminer les adaptations à mettre en œuvre. »",
+    "verdict": "neuromythe",
+    "erreurRaisonnement": "Le raisonnement affine une catégorie en prescription individuelle : il suppose que tous les élèves concernés par la même étiquette ont les mêmes besoins. Il confond l'aide apportée par un diagnostic à la compréhension d'une situation avec une décision d'aménagement toute faite.",
+    "connaissanceEtayee": "Les besoins s'évaluent dans des situations concrètes : quels obstacles sont observés, quelles aides sont déjà maîtrisées, que dit l'élève, que constatent les collègues et la famille ? La recherche et les recommandations professionnelles insistent sur l'individualisation et sur la nécessité de réévaluer les aménagements, plutôt que d'appliquer une liste automatique issue d'une catégorie.",
+    "consequencesClasse": "Une adaptation décidée uniquement à partir d'une étiquette peut être inutile, voire excluante : par exemple un outil imposé alors que l'élève a une autre stratégie efficace. Elle peut aussi dispenser l'équipe d'observer et de se concerter. La bonne démarche est d'essayer, recueillir des retours et ajuster avec l'élève.",
+    "articleRefute": "Un texte qui présente un « protocole unique » pour tous les élèves portant le même diagnostic devrait être lu avec prudence : il lui manque une évaluation des situations et des effets réels. Vérifier l'accès au texte intégral dans `references.json` et signaler explicitement les références non consultables intégralement.",
+    "referenceIds": ["ref-eef-send", "ref-cast2024", "ref-csen-meta", "ref-eef-meta"]
+  },
+  {
+    "id": "neuromyth-09",
+    "affirmation": "« Le numérique motive nécessairement tous les élèves. »",
+    "verdict": "neuromythe",
+    "erreurRaisonnement": "Le raisonnement transforme une association parfois observée (écran, nouveauté, intérêt) en règle universelle. Il ignore que la motivation dépend du sens de la tâche, du niveau de contrôle perçu, des compétences disponibles et du contexte, et non du seul support.",
+    "connaissanceEtayee": "Les outils numériques peuvent ouvrir des modalités d'expression, de la manipulation ou de la collaboration, ce qui peut être utile à condition d'être accessible et intégré à un objectif clair. Ils peuvent aussi ajouter une charge (interface, navigation, distractions) et ne remplacent ni un but explicite ni un retour pédagogique. L'accessibilité et la variété des modalités comptent plus que le support lui-même.",
+    "consequencesClasse": "Un usage systématique du numérique « pour motiver » peut masquer une consigne peu claire, exposer certains élèves à des obstacles supplémentaires et rendre l'activité dépendante du dispositif. On choisira l'outil en fonction de la tâche et des besoins exprimés, avec une alternative non numérique quand elle est utile, puis on observera les effets réels.",
+    "articleRefute": "Un article qui conclut « le numérique augmente la motivation des élèves » sans préciser la tâche, les modalités d'usage et les limites de l'échantillon doit être lu avec prudence. Vérifier dans `references.json` si le texte intégral des références est accessible et signaler explicitement les références dont l'accès est partiel.",
+    "referenceIds": ["ref-cast2024", "ref-ryan2020", "ref-eef-send", "ref-wisniewski2020"]
+  }
+]

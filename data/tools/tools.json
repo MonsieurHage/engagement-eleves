@@ -1,0 +1,631 @@
+{
+  "version": 1,
+  "outils": [
+    {
+      "id": "tool01",
+      "titre": "Fiche d'observation de l'engagement",
+      "categorie": "Observation",
+      "description": "Grille pour recueillir des faits observables sur les dimensions comportementale, émotionnelle, cognitive et d'initiative, sans confondre engagement et conformité.",
+      "usage": "Utiliser pendant ou juste après une activité. Les lignes complétées sont des exemples construits pour l’exemple : elles illustrent une démarche, pas un témoignage réel. Les hypothèses doivent être vérifiées par d'autres sources.",
+      "sections": [
+        {
+          "titre": "Contexte de l'observation",
+          "description": "Situer l'observation pour pouvoir la relire plus tard sans la transformer en jugement global.",
+          "champs": [
+            { "id": "tool01-date", "label": "Date et moment", "indication": "Indiquer le jour et le moment précis de l'observation.", "exemple": "12 janvier, début de la séance de mathématiques", "type": "date" },
+            { "id": "tool01-activite", "label": "Activité proposée", "indication": "Décrire la tâche demandée en une phrase.", "exemple": "Résoudre trois exercices de proportionnalité sur feuille", "type": "texte" },
+            { "id": "tool01-source", "label": "Source du fait", "indication": "Préciser observation, production, dialogue ou environnement.", "exemple": "observation pendant le travail individuel", "type": "texte" }
+          ]
+        },
+        {
+          "titre": "Faits par dimension",
+          "description": "Noter ce qui est vu ou entendu, puis évaluer la force de l'hypothèse d'engagement sur une échelle de simulation.",
+          "champs": [
+            { "id": "tool01-comportement", "label": "Comportement observable", "indication": "Décrire une action précise, sans interprétation.", "exemple": "Ouvre le cahier et lit la consigne sans attendre le rappel", "type": "texte" },
+            { "id": "tool01-emotion", "label": "Signe d'intérêt ou de gêne", "indication": "Noter un propos ou une réaction observable liée à la tâche.", "exemple": "Dit « ça, je veux bien essayer » en regardant l'exercice 2", "type": "texte" },
+            { "id": "tool01-cognitif", "label": "Investissement cognitif", "indication": "Noter une trace de compréhension, de stratégie ou d'erreur informative.", "exemple": "Souligne les mots « pour 100 » avant de calculer", "type": "texte" },
+            { "id": "tool01-niveau", "label": "Niveau de confiance dans l'hypothèse", "indication": "Utiliser l'échelle de 1 à 5 de l'outil de suivi.", "exemple": "3 — hypothesis à confirmer par la production écrite", "type": "echelle" }
+          ]
+        },
+        {
+          "titre": "Interprétation prudente",
+          "description": "Formuler une hypothèse révisable et une action possible.",
+          "champs": [
+            { "id": "tool01-hypothese", "label": "Hypothèse à vérifier", "indication": "Relier les faits sans conclure à un besoin permanent.", "exemple": "La consigne écrite seule pourrait être insuffisante pour cette tâche", "type": "texte" },
+            { "id": "tool01-action", "label": "Suite envisagée", "indication": "Décrire une action courte et son point de vérification.", "exemple": "Demander à l'élève de reformuler le but, puis observer si le calcul démarre", "type": "texte" }
+          ]
+        }
+      ],
+      "modeleRempli": {
+        "titre": "Exemple complété — observation de début de séance (cas construit pour l’exemple)",
+        "lignes": [
+          "Date et moment : 12 janvier, 9 h 15, début de mathématiques.",
+          "Activité : trois exercices de proportionnalité, consigne écrite au tableau.",
+          "Source : observation directe pendant le travail individuel.",
+          "Comportement : l'élève ouvre son cahier et commence l'exercice 1 sans rappel.",
+          "Émotion : l'élève dit « celui-là je veux bien essayer » en pointant l'exercice 2.",
+          "Cognitif : il souligne « pour 100 » mais écrit une opération sans explication.",
+          "Niveau de confiance : 3 — hypothèse à confirmer par la production.",
+          "Hypothèse : la compréhension du but semble partielle malgré un démarrage rapide.",
+          "Suite : demander une reformulation orale du but, puis observer le calcul de l'exercice 2."
+        ]
+      },
+      "referenceIds": ["ref-fredricks2004", "ref-reeve2025", "ref-wong2024", "ref-csen-meta"]
+    },
+    {
+      "id": "tool02",
+      "titre": "Grille d'identification des obstacles",
+      "categorie": "Diagnostic pédagogique prudent",
+      "description": "Aide à repérer des obstacles à l'engagement dans la tâche, l'environnement, les interactions ou les ressources, sans en déduire automatiquement un besoin lié à un diagnostic.",
+      "usage": "Remplir à partir de faits recueillis par plusieurs sources. Les exemples sont construits pour l’exemple et doivent être discutés avec l'équipe et l'élève.",
+      "sections": [
+        {
+          "titre": "Obstacle observé",
+          "description": "Décrire le blocage tel qu'il se manifeste, pas une cause supposée.",
+          "champs": [
+            { "id": "tool02-fait", "label": "Fait précis", "indication": "Décrire ce qui s'est passé, avec le contexte.", "exemple": "L'élève relit trois fois la même ligne et pose le crayon", "type": "texte" },
+            { "id": "tool02-domaine", "label": "Domaine probable", "indication": "Choisir tâche, environnement, interaction ou ressource interne.", "exemple": "tâche — consigne trop dense", "type": "texte" },
+            { "id": "tool02-date", "label": "Date", "indication": "Dater le fait observé.", "exemple": "12 janvier", "type": "date" }
+          ]
+        },
+        {
+          "titre": "Vérification et piste",
+          "description": "Formuler une hypothèse et une manière de la tester à court terme.",
+          "champs": [
+            { "id": "tool02-hypothese", "label": "Hypothèse", "indication": "Utiliser un langage possible, non définitif.", "exemple": "La longueur de la consigne pourrait empêcher le démarrage", "type": "texte" },
+            { "id": "tool02-test", "label": "Test court", "indication": "Prévoir une modification limitée et un observable.", "exemple": "Découper la consigne en deux étapes et observer le démarrage dans les deux minutes", "type": "texte" },
+            { "id": "tool02-resultat", "label": "Résultat du test", "indication": "Noter ce qui change ou ne change pas.", "exemple": "Démarre après la première étape ; reste bloqué à la seconde", "type": "texte" }
+          ]
+        }
+      ],
+      "modeleRempli": {
+        "titre": "Exemple complété — obstacle à la consigne (cas construit pour l’exemple)",
+        "lignes": [
+          "Fait précis : l'élève relit trois fois la même ligne puis pose son crayon.",
+          "Domaine probable : tâche — consigne trop dense.",
+          "Date : 12 janvier.",
+          "Hypothèse : la longueur de la consigne pourrait empêcher le démarrage.",
+          "Test court : découper la consigne en deux étapes et observer le démarrage dans les deux minutes.",
+          "Résultat du test : l'élève démarre après la première étape et reste bloqué à la seconde.",
+          "Décision provisoire : garder le découpage et vérifier la compréhension de la seconde étape.",
+          "Point de vigilance : ne pas en déduire un besoin permanent ; observer lors d'une autre séance."
+        ]
+      },
+      "referenceIds": ["ref-sweller2011", "ref-diamond2013", "ref-eef-send", "ref-cast2024"]
+    },
+    {
+      "id": "tool03",
+      "titre": "Checklist de début d'activité",
+      "categorie": "Routines de séance",
+      "description": "Liste courte pour préparer le démarrage : but, prérequis, matériel, consigne et vérification de compréhension.",
+      "usage": "Cocher avant de lancer l'activité. Ne pas transformer la checklist en rituel rigide : les exemples remplis sont construits pour l’exemple.",
+      "sections": [
+        {
+          "titre": "Avant de lancer",
+          "description": "Vérifier les conditions matérielles et cognitives minimales.",
+          "champs": [
+            { "id": "tool03-but", "label": "But d'apprentissage affiché", "indication": "Écrire le but dans un langage compréhensible par l'élève.", "exemple": "Je sais reconnaître deux grandeurs proportionnelles", "type": "texte" },
+            { "id": "tool03-prerequis", "label": "Prérequis vérifié", "indication": "Cocher si le prérequis a été vérifié récemment.", "exemple": "calcul d'un pourcentage simple vérifié la veille", "type": "case" },
+            { "id": "tool03-materiel", "label": "Matériel disponible", "indication": "Cocher si chaque élève dispose du matériel annoncé.", "exemple": "feuille, crayon, règle et tableau de proportionnalité distribués", "type": "case" }
+          ]
+        },
+        {
+          "titre": "Lancement",
+          "description": "Sécuriser la consigne et le premier geste.",
+          "champs": [
+            { "id": "tool03-segment", "label": "Consigne segmentée", "indication": "Découper en étapes visibles.", "exemple": "1. Lire les deux grandeurs ; 2. Écrire le rapport ; 3. Calculer", "type": "texte" },
+            { "id": "tool03-reformulation", "label": "Reformulation demandée", "indication": "Cocher si un élève ou la classe reformule le but.", "exemple": "un élève reformule : « je cherche combien pour 100 »", "type": "case" },
+            { "id": "tool03-premier-geste", "label": "Premier geste attendu", "indication": "Préciser l'action qui montre le démarrage.", "exemple": "surligner les mots « pour 100 » dans l'énoncé", "type": "texte" }
+          ]
+        }
+      ],
+      "modeleRempli": {
+        "titre": "Exemple complété — début de séance mathématiques (cas construit pour l’exemple)",
+        "lignes": [
+          "But affiché : je sais reconnaître deux grandeurs proportionnelles.",
+          "Prérequis vérifié : oui, calcul d'un pourcentage simple vérifié la veille.",
+          "Matériel disponible : oui, feuille, crayon, règle et tableau distribués.",
+          "Consigne segmentée : 1. Lire les deux grandeurs ; 2. Écrire le rapport ; 3. Calculer.",
+          "Reformulation demandée : oui, un élève dit « je cherche combien pour 100 ».",
+          "Premier geste attendu : surligner les mots « pour 100 » dans l'énoncé.",
+          "Rappel après cinq minutes : observer sans interrompre si le surlignage a eu lieu."
+        ]
+      },
+      "referenceIds": ["ref-sweller2011", "ref-csen-meta", "ref-csen-gestes", "ref-fredricks2004"]
+    },
+    {
+      "id": "tool04",
+      "titre": "Modèle de consigne segmentée",
+      "categorie": "Consignes et étayage",
+      "description": "Modèle pour rédiger une consigne courte, ordonnée et vérifiable, avec un but explicite et des aides annoncées.",
+      "usage": "Écrire ou adapter une consigne existante. Les lignes complétées sont des exemples construits pour l’exemple à adapter à la discipline et au niveau.",
+      "sections": [
+        {
+          "titre": "Structure de la consigne",
+          "description": "Rédiger le but, les étapes et le critère de réussite.",
+          "champs": [
+            { "id": "tool04-but", "label": "But", "indication": "Commencer par un verbe d'apprentissage.", "exemple": "Repérer trois indices dans un texte", "type": "texte" },
+            { "id": "tool04-etapes", "label": "Étapes numérotées", "indication": "Limiter à trois ou quatre étapes visibles.", "exemple": "1. Lire le paragraphe ; 2. Souligner les indices ; 3. Écrire une phrase de synthèse", "type": "texte" },
+            { "id": "tool04-critere", "label": "Critère de réussite", "indication": "Dire ce qui permet de savoir que la tâche est terminée.", "exemple": "Trois indices soulignés et une phrase qui les relie", "type": "texte" }
+          ]
+        },
+        {
+          "titre": "Aides et vérification",
+          "description": "Prévoir une aide sans faire à la place de l'élève.",
+          "champs": [
+            { "id": "tool04-aide", "label": "Aide disponible", "indication": "Nommer l'aide et le moment où elle est utilisable.", "exemple": "fiche des connecteurs disponible après la première lecture", "type": "texte" },
+            { "id": "tool04-verification", "label": "Vérification", "indication": "Préciser comment l'élève peut vérifier seul son travail.", "exemple": "comparer les indices soulignés avec la liste du bord de page", "type": "texte" },
+            { "id": "tool04-duree", "label": "Durée estimée", "indication": "Indiquer une durée réaliste et révisable.", "exemple": "8 minutes", "type": "texte" }
+          ]
+        }
+      ],
+      "modeleRempli": {
+        "titre": "Exemple complété — consigne de compréhension (cas construit pour l’exemple)",
+        "lignes": [
+          "But : repérer trois indices qui montrent qu'un personnage change d'avis.",
+          "Étape 1 : lire le paragraphe en silence.",
+          "Étape 2 : souligner les mots qui montrent le changement.",
+          "Étape 3 : écrire une phrase qui relie les trois indices.",
+          "Critère de réussite : trois indices soulignés et une phrase de synthèse lisible.",
+          "Aide disponible : fiche des connecteurs après la première lecture.",
+          "Vérification : comparer les indices soulignés avec la liste du bord de page.",
+          "Durée estimée : 8 minutes."
+        ]
+      },
+      "referenceIds": ["ref-sweller2011", "ref-csen-gestes", "ref-eef-meta", "ref-fredricks2004"]
+    },
+    {
+      "id": "tool05",
+      "titre": "Fiche de planification",
+      "categorie": "Autorégulation",
+      "description": "Fiche courte pour aider l'élève à anticiper les étapes, le temps et les critères d'une tâche.",
+      "usage": "Utiliser avant une tâche longue ou complexe. Les réponses modèles sont construites pour l’exemple et servent d'exemple de formulation, pas de réponse attendue.",
+      "sections": [
+        {
+          "titre": "Objectif et étapes",
+          "description": "Traduire la consigne en un plan personnel.",
+          "champs": [
+            { "id": "tool05-objectif", "label": "Mon objectif pour cette tâche", "indication": "Reformuler le but avec ses propres mots.", "exemple": "Expliquer pourquoi deux cartes représentent la même situation", "type": "texte" },
+            { "id": "tool05-etapes", "label": "Mes étapes", "indication": "Écrire deux à quatre étapes dans l'ordre.", "exemple": "1. Lire les cartes ; 2. Repérer les nombres ; 3. Écrire l'explication", "type": "texte" },
+            { "id": "tool05-temps", "label": "Temps prévu", "indication": "Estimer une durée par étape.", "exemple": "2 minutes, 4 minutes, 5 minutes", "type": "texte" }
+          ]
+        },
+        {
+          "titre": "Critères et aides",
+          "description": "Définir ce qui montrera la réussite et les aides autorisées.",
+          "champs": [
+            { "id": "tool05-critere", "label": "Ce qui montrera que j'ai réussi", "indication": "Donner un critère observable.", "exemple": "Une phrase avec « parce que » et deux nombres exacts", "type": "texte" },
+            { "id": "tool05-aide", "label": "Aide que je peux utiliser", "indication": "Choisir une aide parmi celles proposées par l'enseignant.", "exemple": "la fiche méthode posée sur la table", "type": "texte" },
+            { "id": "tool05-date", "label": "Date de planification", "indication": "Dater la fiche.", "exemple": "12 janvier", "type": "date" }
+          ]
+        }
+      ],
+      "modeleRempli": {
+        "titre": "Exemple complété — plan d'un exercice de proportionnalité (cas construit pour l’exemple)",
+        "lignes": [
+          "Date : 12 janvier.",
+          "Mon objectif : expliquer pourquoi deux cartes représentent la même situation.",
+          "Étape 1 : lire les deux cartes (2 minutes).",
+          "Étape 2 : repérer les nombres et écrire les rapports (4 minutes).",
+          "Étape 3 : écrire une phrase avec « parce que » (5 minutes).",
+          "Ce qui montrera que j'ai réussi : une phrase lisible avec deux nombres exacts et le mot « parce que ».",
+          "Aide possible : la fiche méthode posée sur la table après la deuxième étape.",
+          "Vérification prévue : relire la phrase et entourer le mot « parce que »."
+        ]
+      },
+      "referenceIds": ["ref-eef-meta", "ref-csen-meta", "ref-diamond2013", "ref-bandura1997"]
+    },
+    {
+      "id": "tool06",
+      "titre": "Emploi du temps visuel",
+      "categorie": "Repères temporels",
+      "description": "Modèle d'emploi du temps visuel pour rendre la suite des activités, les pauses et les transitions plus prévisibles.",
+      "usage": "Remplir avec des pictogrammes ou des mots courts. L'exemple est construit pour l’exemple ; il doit être adapté à l'âge et aux habitudes de la classe.",
+      "sections": [
+        {
+          "titre": "Séquence de la journée",
+          "description": "Représenter les moments dans l'ordre, avec une durée approximative.",
+          "champs": [
+            { "id": "tool06-matin", "label": "Matin", "indication": "Indiquer les activités du matin dans l'ordre.", "exemple": "Accueil → lecture → récréation → mathématiques", "type": "texte" },
+            { "id": "tool06-apresmidi", "label": "Après-midi", "indication": "Indiquer les activités de l'après-midi dans l'ordre.", "exemple": "Histoire → atelier → goûter → sport", "type": "texte" },
+            { "id": "tool06-duree", "label": "Durée indicative", "indication": "Ajouter une durée pour les activités longues.", "exemple": "lecture : 20 minutes ; atelier : 35 minutes", "type": "texte" }
+          ]
+        },
+        {
+          "titre": "Transitions et imprévus",
+          "description": "Prévoir des repères pour les changements et les exceptions.",
+          "champs": [
+            { "id": "tool06-transition", "label": "Transition annoncée", "indication": "Préciser le signal utilisé avant un changement.", "exemple": "un timer visuel et la phrase « encore deux minutes »", "type": "texte" },
+            { "id": "tool06-imprevu", "label": "Case imprévu", "indication": "Prévoir une case modifiable.", "exemple": "case « changement » avec un velcro amovible", "type": "texte" },
+            { "id": "tool06-date", "label": "Date d'affichage", "indication": "Dater la version affichée.", "exemple": "12 janvier", "type": "date" }
+          ]
+        }
+      ],
+      "modeleRempli": {
+        "titre": "Exemple complété — journée type (cas construit pour l’exemple)",
+        "lignes": [
+          "Date d'affichage : 12 janvier.",
+          "Matin : accueil 10 minutes → lecture 20 minutes → récréation → mathématiques 30 minutes.",
+          "Après-midi : histoire 25 minutes → atelier 35 minutes → goûter → sport 40 minutes.",
+          "Transition annoncée : timer visuel et phrase « encore deux minutes » avant chaque changement.",
+          "Case imprévu : une case « changement » amovible est prévue après l'atelier.",
+          "Vérification de fin de journée : l'élève a coché les activités terminées avec l'aide de l'adulte."
+        ]
+      },
+      "referenceIds": ["ref-diamond2013", "ref-cast2024", "ref-eef-send", "ref-sweller2011"]
+    },
+    {
+      "id": "tool07",
+      "titre": "Fiche d'autoévaluation",
+      "categorie": "Métacognition",
+      "description": "Fiche pour faire expliciter avant, pendant et après ce que l'élève comprend, tente et ajuste.",
+      "usage": "Utiliser en fin d'activité ou à étapes clés. Les réponses complétées sont construites pour l’exemple ; elles ne sont pas des jugements sur un élève réel.",
+      "sections": [
+        {
+          "titre": "Avant et pendant",
+          "description": "Activer la planification et le suivi.",
+          "champs": [
+            { "id": "tool07-avant", "label": "Avant : ce que je sais faire", "indication": "Nommer une ressource ou une stratégie déjà maîtrisée.", "exemple": "Je sais déjà souligner les mots importants", "type": "texte" },
+            { "id": "tool07-difficulte", "label": "Difficulté prévue", "indication": "Évaluer la difficulté avant de commencer.", "exemple": "3 sur 5", "type": "echelle" },
+            { "id": "tool07-pendant", "label": "Pendant : ce que j'ai vérifié", "indication": "Décrire un contrôle effectué.", "exemple": "J'ai vérifié si ma phrase répondait bien à la question", "type": "texte" }
+          ]
+        },
+        {
+          "titre": "Après",
+          "description": "Faire verbaliser ce qui a fonctionné et ce qui reste à essayer.",
+          "champs": [
+            { "id": "tool07-reussi", "label": "Ce qui m'a aidé", "indication": "Nommer une aide ou une stratégie précise.", "exemple": "la fiche des connecteurs m'a aidé à relier les idées", "type": "texte" },
+            { "id": "tool07-bloque", "label": "Ce qui m'a bloqué", "indication": "Décrire un obstacle sans se juger.", "exemple": "Je me suis arrêté à la deuxième consigne", "type": "texte" },
+            { "id": "tool07-prochaine", "label": "Prochaine stratégie à essayer", "indication": "Formuler une tentative concrète.", "exemple": "Demander à reformuler la deuxième étape avant de commencer", "type": "texte" }
+          ]
+        }
+      ],
+      "modeleRempli": {
+        "titre": "Exemple complété — autoévaluation après compréhension de texte (cas construit pour l’exemple)",
+        "lignes": [
+          "Avant : je sais déjà souligner les mots importants.",
+          "Difficulté prévue : 3 sur 5.",
+          "Pendant : j'ai vérifié si ma phrase répondait bien à la question.",
+          "Ce qui m'a aidé : la fiche des connecteurs m'a aidé à relier les idées.",
+          "Ce qui m'a bloqué : je me suis arrêté à la deuxième consigne.",
+          "Prochaine stratégie : demander à reformuler la deuxième étape avant de commencer.",
+          "Ce que je veux dire à l'enseignant : la consigne était claire pour la première étape, pas pour la seconde."
+        ]
+      },
+      "referenceIds": ["ref-csen-meta", "ref-eef-meta", "ref-wisniewski2020", "ref-bandura1997"]
+    },
+    {
+      "id": "tool08",
+      "titre": "Échelle de difficulté perçue",
+      "categorie": "Régulation émotionnelle et cognitive",
+      "description": "Échelle à cinq crans pour recueillir la difficulté perçue, l'effort estimé et la confiance dans la réussite, sans en faire une mesure neuropsychologique.",
+      "usage": "Faire coter puis expliquer le chiffre. Les exemples sont construits pour l’exemple ; une cote élevée n'implique pas automatiquement un aménagement.",
+      "sections": [
+        {
+          "titre": "Cotation",
+          "description": "Utiliser les mêmes repères d'une séance à l'autre.",
+          "champs": [
+            { "id": "tool08-difficulte", "label": "Difficulté de la tâche", "indication": "Coter de 1 (très facile) à 5 (très difficile).", "exemple": "4", "type": "echelle" },
+            { "id": "tool08-effort", "label": "Effort que je pense fournir", "indication": "Coter de 1 (petit effort) à 5 (grand effort).", "exemple": "3", "type": "echelle" },
+            { "id": "tool08-confiance", "label": "Confiance dans la réussite", "indication": "Coter de 1 (peu sûr) à 5 (très sûr).", "exemple": "2", "type": "echelle" }
+          ]
+        },
+        {
+          "titre": "Explication et ajustement",
+          "description": "Relier la cote à une raison et à une action possible.",
+          "champs": [
+            { "id": "tool08-raison", "label": "Pourquoi cette cote ?", "indication": "Demander une raison liée à la tâche, au temps ou aux aides.", "exemple": "Je ne sais pas par où commencer la deuxième étape", "type": "texte" },
+            { "id": "tool08-ajustement", "label": "Ce qui aiderait sans donner la réponse", "indication": "Proposer un repère ou une étape supplémentaire.", "exemple": "un exemple de première ligne complétée au tableau", "type": "texte" },
+            { "id": "tool08-date", "label": "Date", "indication": "Dater la cotation.", "exemple": "12 janvier", "type": "date" }
+          ]
+        }
+      ],
+      "modeleRempli": {
+        "titre": "Exemple complété — difficulté avant un exercice (cas construit pour l’exemple)",
+        "lignes": [
+          "Date : 12 janvier.",
+          "Difficulté de la tâche : 4 sur 5.",
+          "Effort estimé : 3 sur 5.",
+          "Confiance dans la réussite : 2 sur 5.",
+          "Raison : je ne sais pas par où commencer la deuxième étape.",
+          "Ajustement choisi : un exemple de première ligne complétée au tableau.",
+          "Après l'ajustement : difficulté 3 sur 5, confiance 3 sur 5 ; l'élève commence sans aide supplémentaire."
+        ]
+      },
+      "referenceIds": ["ref-bandura1997", "ref-csen-meta", "ref-sweller2011", "ref-eef-meta"]
+    },
+    {
+      "id": "tool09",
+      "titre": "Fiche de demande d'aide",
+      "categorie": "Communication des besoins",
+      "description": "Fiche pour aider un élève à préciser ce qu'il a déjà essayé et le type d'aide souhaité, plutôt que de formuler une demande globale.",
+      "usage": "Utiliser lorsqu'un élève hésite à demander ou après une tentative infructueuse. Les exemples sont construits pour l’exemple.",
+      "sections": [
+        {
+          "titre": "Ce que j'ai essayé",
+          "description": "Faire apparaître les tentatives avant l'aide.",
+          "champs": [
+            { "id": "tool09-essai", "label": "J'ai essayé de…", "indication": "Décrire une action déjà tentée.", "exemple": "relire la consigne et refaire le calcul une deuxième fois", "type": "texte" },
+            { "id": "tool09-blocage", "label": "Je suis bloqué à…", "indication": "Préciser l'étape ou le point précis.", "exemple": "la deuxième ligne du tableau", "type": "texte" },
+            { "id": "tool09-date", "label": "Date", "indication": "Dater la demande.", "exemple": "12 janvier", "type": "date" }
+          ]
+        },
+        {
+          "titre": "Aide souhaitée",
+          "description": "Choisir le niveau d'aide et vérifier qu'il reste dans la zone de responsabilité de l'élève.",
+          "champs": [
+            { "id": "tool09-type", "label": "Type d'aide", "indication": "Cocher : repère, question, exemple ou matériel.", "exemple": "question qui m'aide à recommencer", "type": "case" },
+            { "id": "tool09-formulation", "label": "Ma phrase de demande", "indication": "Écrire une phrase directe et polie.", "exemple": "Pouvez-vous me poser une question sur la deuxième ligne ?", "type": "texte" },
+            { "id": "tool09-suite", "label": "Ce que je ferai après", "indication": "Décrire la suite immédiate.", "exemple": "je réécris la ligne puis je vous montre", "type": "texte" }
+          ]
+        }
+      ],
+      "modeleRempli": {
+        "titre": "Exemple complété — demande pendant un exercice (cas construit pour l’exemple)",
+        "lignes": [
+          "Date : 12 janvier.",
+          "J'ai essayé de relire la consigne et de refaire le calcul une deuxième fois.",
+          "Je suis bloqué à la deuxième ligne du tableau.",
+          "Type d'aide choisi : une question qui m'aide à recommencer.",
+          "Ma phrase : « Pouvez-vous me poser une question sur la deuxième ligne ? »",
+          "Ce que je ferai après : je réécris la ligne puis je montre mon travail.",
+          "Réponse professionnelle notée : la question a été posée, la réponse n'a pas été donnée."
+        ]
+      },
+      "referenceIds": ["ref-wisniewski2020", "ref-ryan2020", "ref-cast2024", "ref-csen-gestes"]
+    },
+    {
+      "id": "tool10",
+      "titre": "Fiche de choix d'activité",
+      "categorie": "Autonomie et engagement",
+      "description": "Fiche pour encadrer un choix réel entre plusieurs activités équivalentes, avec des critères explicites et une décision révisable.",
+      "usage": "Utiliser lorsque plusieurs activités permettent le même but d'apprentissage. Les exemples sont construits pour l’exemple et ne désignent pas un élève réel.",
+      "sections": [
+        {
+          "titre": "Options proposées",
+          "description": "Présenter des options comparables et accessibles.",
+          "champs": [
+            { "id": "tool10-optiona", "label": "Option A", "indication": "Décrire l'option et sa contrainte principale.", "exemple": "écrire trois phrases : contrainte de rédaction", "type": "texte" },
+            { "id": "tool10-optionb", "label": "Option B", "indication": "Décrire une option équivalente.", "exemple": "enregistrer trente secondes d'explication orale", "type": "texte" },
+            { "id": "tool10-optionc", "label": "Option C", "indication": "Décrire une troisième option si elle est disponible.", "exemple": "dessiner un schéma légendé avec trois mots-clés", "type": "texte" }
+          ]
+        },
+        {
+          "titre": "Décision",
+          "description": "Faire expliciter le choix et son lien avec le but.",
+          "champs": [
+            { "id": "tool10-critere", "label": "Critère commun", "indication": "Rappeler ce que toutes les options doivent respecter.", "exemple": "montrer la même idée avec trois informations exactes", "type": "texte" },
+            { "id": "tool10-choix", "label": "Mon choix", "indication": "Cocher une option.", "exemple": "option B — enregistrement oral", "type": "case" },
+            { "id": "tool10-raison", "label": "Ma raison", "indication": "Relier le choix au but, pas seulement à la préférence.", "exemple": "je retiens mieux quand je explique à voix haute", "type": "texte" }
+          ]
+        }
+      ],
+      "modeleRempli": {
+        "titre": "Exemple complété — choisir une production (cas construit pour l’exemple)",
+        "lignes": [
+          "Critère commun : montrer la même idée avec trois informations exactes.",
+          "Option A : écrire trois phrases — contrainte de rédaction.",
+          "Option B : enregistrer trente secondes d'explication orale.",
+          "Option C : dessiner un schéma légendé avec trois mots-clés.",
+          "Mon choix : option B.",
+          "Ma raison : je retiens mieux quand je explique à voix haute.",
+          "Révision prévue : réécouter l'enregistrement et vérifier les trois informations."
+        ]
+      },
+      "referenceIds": ["ref-ryan2020", "ref-bureau2022", "ref-cast2024", "ref-howard2021"]
+    },
+    {
+      "id": "tool11",
+      "titre": "Outil de suivi des progrès",
+      "categorie": "Suivi formatif",
+      "description": "Grille pour suivre les dix indicateurs de simulation à partir d'observables concrets, en rappelant qu'il ne s'agit pas de mesures psychologiques ou cérébrales.",
+      "usage": "Remplir à intervalles réguliers avec des faits, pas avec des notes globales. Les valeurs sont des hypothèses de simulation.",
+      "sections": [
+        {
+          "titre": "Indicateur observé",
+          "description": "Choisir un indicateur et décrire un fait correspondant.",
+          "champs": [
+            { "id": "tool11-indicateur", "label": "Indicateur", "indication": "Choisir parmi les dix identifiants du suivi.", "exemple": "demandeAide", "type": "texte" },
+            { "id": "tool11-fait", "label": "Observable", "indication": "Décrire ce qui a été vu ou entendu.", "exemple": "a formulé une demande précise après une erreur", "type": "texte" },
+            { "id": "tool11-date", "label": "Date", "indication": "Dater l'observation.", "exemple": "12 janvier", "type": "date" }
+          ]
+        },
+        {
+          "titre": "Variation simulée",
+          "description": "Utiliser l'échelle de simulation et prévoir une vérification.",
+          "champs": [
+            { "id": "tool11-valeur", "label": "Variation simulée", "indication": "Coter de -2 à +2 ; ce n'est pas une mesure.", "exemple": "+1 — hypothèse de simulation", "type": "echelle" },
+            { "id": "tool11-commentaire", "label": "Commentaire", "indication": "Expliquer pourquoi la variation est proposée.", "exemple": "la demande a été plus précise que la semaine dernière", "type": "texte" },
+            { "id": "tool11-verification", "label": "Prochaine vérification", "indication": "Préciser quand et comment vérifier à nouveau.", "exemple": "observation lors de l'atelier du 19 janvier", "type": "texte" }
+          ]
+        }
+      ],
+      "modeleRempli": {
+        "titre": "Exemple complété — suivi sur une semaine (cas construit pour l’exemple)",
+        "lignes": [
+          "Date : 12 janvier.",
+          "Indicateur : demandeAide.",
+          "Observable : l'élève a formulé une demande précise après une erreur.",
+          "Variation simulée : +1 — hypothèse de simulation, pas une mesure.",
+          "Commentaire : la demande a été plus précise que la semaine dernière.",
+          "Prochaine vérification : observation lors de l'atelier du 19 janvier.",
+          "Lecture prudente : une variation positive sur un indicateur ne prouve pas une amélioration globale."
+        ]
+      },
+      "referenceIds": ["ref-fredricks2004", "ref-reeve2025", "ref-wong2024", "ref-eef-meta"]
+    },
+    {
+      "id": "tool12",
+      "titre": "Grille de concertation entre professionnels",
+      "categorie": "Travail d'équipe",
+      "description": "Grille pour organiser un échange entre enseignant, enseignant spécialisé, AESH, famille et professionnels médico-sociaux autour de faits partagés.",
+      "usage": "Utiliser avant une réunion de suivi ou une synthèse. Les exemples sont construits pour l’exemple ; aucun besoin n'est déduit d'une catégorie diagnostique.",
+      "sections": [
+        {
+          "titre": "Participants et faits",
+          "description": "Identifier qui apporte quelle information.",
+          "champs": [
+            { "id": "tool12-participants", "label": "Participants", "indication": "Indiquer les rôles présents.", "exemple": "enseignante, professeure ressource, AESH, famille", "type": "texte" },
+            { "id": "tool12-faits", "label": "Faits partagés", "indication": "Noter des observations concordantes ou divergentes.", "exemple": "démarrage rapide en mathématiques, difficulté à reformuler en français", "type": "texte" },
+            { "id": "tool12-date", "label": "Date de concertation", "indication": "Dater la rencontre.", "exemple": "15 janvier", "type": "date" }
+          ]
+        },
+        {
+          "titre": "Décision et suivi",
+          "description": "Distinguer la décision, son responsable et son point de vérification.",
+          "champs": [
+            { "id": "tool12-decision", "label": "Décision commune", "indication": "Écrire une action précise et limitée dans le temps.", "exemple": "tester une consigne segmentée en mathématiques pendant deux séances", "type": "texte" },
+            { "id": "tool12-responsable", "label": "Personne responsable du suivi", "indication": "Nommer un rôle, pas une personne générique.", "exemple": "enseignante de mathématiques", "type": "texte" },
+            { "id": "tool12-verification", "label": "Point de vérification", "indication": "Préciser la date et l'observable.", "exemple": "22 janvier : observer le démarrage et la reformulation du but", "type": "texte" }
+          ]
+        }
+      ],
+      "modeleRempli": {
+        "titre": "Exemple complété — concertation de suivi (cas construit pour l’exemple)",
+        "lignes": [
+          "Date de concertation : 15 janvier.",
+          "Participants : enseignante de mathématiques, professeure ressource, AESH, famille.",
+          "Faits partagés : démarrage rapide en mathématiques ; difficulté à reformuler la consigne en français.",
+          "Hypothèse commune : la clarté de la consigne peut varier selon la discipline.",
+          "Décision : tester une consigne segmentée en mathématiques pendant deux séances.",
+          "Personne responsable du suivi : enseignante de mathématiques.",
+          "Point de vérification : 22 janvier, observer le démarrage et la reformulation du but.",
+          "Vigilance : aucun besoin n'est déduit du diagnostic ; la famille a apporté un point de vue distinct."
+        ]
+      },
+      "referenceIds": ["ref-eef-send", "ref-pps", "ref-code-education", "ref-decret2017", "ref-circulaire2021"]
+    },
+    {
+      "id": "tool13",
+      "titre": "Fiche d'analyse des renforcements",
+      "categorie": "Motivation et rétroaction",
+      "description": "Fiche pour analyser un renforcement avant et après usage : contingence, effet observé, risque de déplacement de l'intérêt et cohérence avec le but.",
+      "usage": "Utiliser pour décider d'un renforcement, jamais pour appliquer une règle universelle. Les contradictions Deci 1999 / Cerasoli 2014 sont explicitement prises en compte.",
+      "sections": [
+        {
+          "titre": "Renforcement envisagé",
+          "description": "Décrire précisément ce qui est donné, à qui et selon quelle contingence.",
+          "champs": [
+            { "id": "tool13-modalite", "label": "Modalité", "indication": "Préciser le type de renforcement.", "exemple": "retour descriptif sur une stratégie utilisée", "type": "texte" },
+            { "id": "tool13-contingence", "label": "Contingence", "indication": "Dire ce qui déclenche le renforcement.", "exemple": "après une tentative de vérification, pas après une bonne note", "type": "texte" },
+            { "id": "tool13-but", "label": "But visé", "indication": "Relier le renforcement au but d'apprentissage.", "exemple": "rendre visible la stratégie de vérification", "type": "texte" }
+          ]
+        },
+        {
+          "titre": "Effets et risques",
+          "description": "Anticiper les effets possibles et prévoir un point de vérification.",
+          "champs": [
+            { "id": "tool13-effet", "label": "Effet observé", "indication": "Noter une réaction précise après le renforcement.", "exemple": "l'élève réutilise la stratégie à l'exercice suivant", "type": "texte" },
+            { "id": "tool13-risque", "label": "Risque possible", "indication": "Identifier un déplacement d'attention ou une comparaison durable.", "exemple": "l'élève demande ce qu'il gagne avant de commencer", "type": "texte" },
+            { "id": "tool13-arret", "label": "Critère d'arrêt ou de changement", "indication": "Décider à l'avance quand modifier la modalité.", "exemple": "si la question sur le gain revient trois fois, remplacer par un retour informatif", "type": "texte" }
+          ]
+        }
+      ],
+      "modeleRempli": {
+        "titre": "Exemple complété — retour descriptif (cas construit pour l’exemple)",
+        "lignes": [
+          "Modalité : retour descriptif sur une stratégie utilisée.",
+          "Contingence : après une tentative de vérification, pas après une bonne note.",
+          "But visé : rendre visible la stratégie de vérification.",
+          "Effet observé : l'élève réutilise la stratégie à l'exercice suivant.",
+          "Risque possible : l'élève demande ce qu'il gagne avant de commencer.",
+          "Critère d'arrêt : si la question sur le gain revient trois fois, remplacer par un retour informatif.",
+          "Conclusion prudente : le retour a soutenu la stratégie dans cette séance ; aucune conclusion générale sur la motivation."
+        ]
+      },
+      "referenceIds": ["ref-deci1999", "ref-cerasoli2014", "ref-ryan2020", "ref-wisniewski2020", "ref-howard2021"]
+    },
+    {
+      "id": "tool14",
+      "titre": "Plan d'action individuel",
+      "categorie": "Planification individualisée",
+      "description": "Modèle de plan d'action court reliant un objectif, des aménagements testés, des indicateurs de suivi et une date de réévaluation.",
+      "usage": "Remplir avec l'élève et l'équipe concernée. Les exemples sont construits pour l’exemple et ne doivent pas être lus comme un PPS réel.",
+      "sections": [
+        {
+          "titre": "Objectif et aménagements",
+          "description": "Définir un objectif limité et des aménagements révisables.",
+          "champs": [
+            { "id": "tool14-objectif", "label": "Objectif de la période", "indication": "Formuler un objectif observable sur deux à quatre semaines.", "exemple": "reformuler le but d'une consigne avant de commencer", "type": "texte" },
+            { "id": "tool14-amenagements", "label": "Aménagements testés", "indication": "Décrire ce qui change concrètement.", "exemple": "consigne en trois étapes et exemple de première ligne affiché", "type": "texte" },
+            { "id": "tool14-responsables", "label": "Responsables", "indication": "Indiquer les rôles impliqués.", "exemple": "enseignante, élève, professeure ressource", "type": "texte" }
+          ]
+        },
+        {
+          "titre": "Indicateurs et réévaluation",
+          "description": "Préciser comment décider si l'action est maintenue, ajustée ou arrêtée.",
+          "champs": [
+            { "id": "tool14-indicateurs", "label": "Indicateurs choisis", "indication": "Choisir parmi les dix indicateurs de simulation.", "exemple": "comprehensionBut et entreeTache", "type": "texte" },
+            { "id": "tool14-preuve", "label": "Preuve à recueillir", "indication": "Décrire un observable, pas une impression.", "exemple": "reformulation orale correcte dans trois séances sur quatre", "type": "texte" },
+            { "id": "tool14-reevaluation", "label": "Date de réévaluation", "indication": "Fixer une date et une décision à prendre.", "exemple": "6 février : maintenir, ajuster ou arrêter", "type": "date" }
+          ]
+        }
+      ],
+      "modeleRempli": {
+        "titre": "Exemple complété — plan sur trois semaines (cas construit pour l’exemple)",
+        "lignes": [
+          "Objectif : reformuler le but d'une consigne avant de commencer.",
+          "Aménagements testés : consigne en trois étapes et exemple de première ligne affiché.",
+          "Responsables : enseignante, élève, professeure ressource.",
+          "Indicateurs choisis : comprehensionBut et entreeTache.",
+          "Preuve à recueillir : reformulation orale correcte dans trois séances sur quatre.",
+          "Date de réévaluation : 6 février — décider de maintenir, ajuster ou arrêter.",
+          "Décision en cas d'effet nul : observer la formulation de la consigne et demander le point de vue de l'élève avant de changer d'aménagement."
+        ]
+      },
+      "referenceIds": ["ref-eef-send", "ref-pps", "ref-eef-meta", "ref-fredricks2004", "ref-code-education"]
+    },
+    {
+      "id": "tool15",
+      "titre": "Grille d'accessibilité d'une activité pédagogique",
+      "categorie": "Conception universelle",
+      "description": "Grille pour examiner une activité sous l'angle de l'accès à l'information, de l'engagement, de l'expression et de l'environnement.",
+      "usage": "Utiliser en préparation de séance. Les lignes complétées sont des exemples construits pour l’exemple ; l'objectif reste un but d'apprentissage commun et exigeant.",
+      "sections": [
+        {
+          "titre": "Accès et représentation",
+          "description": "Vérifier comment l'information est perçue et comprise.",
+          "champs": [
+            { "id": "tool15-support", "label": "Support utilisé", "indication": "Indiquer le format et ses alternatives.", "exemple": "texte imprimé, police agrandie et version audio disponible", "type": "texte" },
+            { "id": "tool15-vocabulaire", "label": "Vocabulaire explicité", "indication": "Cocher si les termes essentiels sont définis.", "exemple": "trois mots-clés définis en marge", "type": "case" },
+            { "id": "tool15-buts", "label": "But visible", "indication": "Vérifier que le but est énoncé avant la tâche.", "exemple": "but affiché au tableau et répété sur la feuille", "type": "texte" }
+          ]
+        },
+        {
+          "titre": "Engagement et expression",
+          "description": "Vérifier les options de participation et de production.",
+          "champs": [
+            { "id": "tool15-choix", "label": "Options de participation", "indication": "Indiquer les façons de participer prévues.", "exemple": "individuel, puis paire, puis mutualisation orale", "type": "texte" },
+            { "id": "tool15-expression", "label": "Formes de production", "indication": "Indiquer les modes de réponse acceptés.", "exemple": "écrit, schéma légendé ou enregistrement court", "type": "texte" },
+            { "id": "tool15-aides", "label": "Aides sans dispense du but", "indication": "Décrire une aide qui laisse la tâche intacte.", "exemple": "fiche méthode consultable avant la production", "type": "texte" }
+          ]
+        },
+        {
+          "titre": "Environnement et vérification",
+          "description": "Contrôler les conditions matérielles et la décision finale.",
+          "champs": [
+            { "id": "tool15-environnement", "label": "Environnement", "indication": "Noter un élément matériel ou sensoriel ajusté.", "exemple": "place près du tableau et bruit réduit pendant la consigne", "type": "texte" },
+            { "id": "tool15-verification", "label": "Vérification avec les élèves", "indication": "Prévoir un retour d'usage.", "exemple": "demander à deux élèves ce qui a été clair et ce qui a bloqué", "type": "texte" },
+            { "id": "tool15-date", "label": "Date de la vérification", "indication": "Dater la grille remplie.", "exemple": "12 janvier", "type": "date" }
+          ]
+        }
+      ],
+      "modeleRempli": {
+        "titre": "Exemple complété — activité de compréhension (cas construit pour l’exemple)",
+        "lignes": [
+          "Date : 12 janvier.",
+          "Support : texte imprimé en police agrandie, avec version audio disponible.",
+          "Vocabulaire : trois mots-clés définis en marge.",
+          "But : repérer trois indices de changement, affiché au tableau et sur la feuille.",
+          "Options de participation : travail individuel, puis échange en paire, puis mutualisation orale.",
+          "Formes de production : écrit, schéma légendé ou enregistrement court.",
+          "Aide sans dispense : fiche méthode consultable avant la production.",
+          "Environnement : place près du tableau et bruit réduit pendant la consigne.",
+          "Vérification : deux élèves ont dit que la consigne était claire ; un a signalé la deuxième étape comme confuse.",
+          "Décision : reformuler la deuxième étape avant la prochaine séance."
+        ]
+      },
+      "referenceIds": ["ref-cast2024", "ref-eef-send", "ref-sweller2011", "ref-csen-gestes", "ref-code-education"]
+    }
+  ]
+}

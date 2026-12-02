@@ -1,0 +1,747 @@
+{
+  "verifiedAt": "2026-11-26",
+  "noteGenerale": "Références vérifiées le 26 novembre 2026 à partir des sites officiels, des bases bibliographiques et des pages éditeur accessibles. Un DOI identifie une publication : il ne constitue pas à lui seul une preuve de qualité, d'accès au texte intégral ou de transférabilité en classe. Les synthèses et méta-analyses portent sur des populations et des contextes variés ; leurs effets moyens ne présument pas du besoin d'un élève particulier. Les contradictions sont signalées, notamment entre Deci, Koestner et Ryan (1999), qui montrent un effet délétère de récompenses tangibles attendues sur l'intérêt ultérieur, et Cerasoli, Nicklin et Ford (2014), qui montrent que motivation intrinsèque et incitations extrinsèques peuvent prédire conjointement la performance selon le type de tâche et de contingence. Aucun cas pédagogique de cette simulation n'est un témoignage réel documenté : les cas sont construits pour l’exemple. Les indicateurs chiffrés du jeu sont des hypothèses de simulation, pas des mesures neuropsychologiques.",
+  "references": [
+    {
+      "id": "ref-fredricks2004",
+      "authors": "Fredricks, J. A., Blumenfeld, P. C., & Paris, A. H.",
+      "year": 2004,
+      "title": "School Engagement: Potential of the Concept, State of the Evidence",
+      "doi": "10.3102/00346543074001059",
+      "url": "https://doi.org/10.3102/00346543074001059",
+      "sourceType": "revue_systematique",
+      "evidenceStrength": "elevee",
+      "publicationType": "Article de revue évalué par les pairs",
+      "population": "Élèves du primaire et du secondaire, principalement en contexte scolaire nord-américain",
+      "methodology": "Revue narrative structurée de la littérature sur l'engagement scolaire et synthèse des mesures existantes.",
+      "results": [
+        "L'engagement scolaire est multidimensional : comportemental, émotionnel et cognitif.",
+        "Les trois dimensions ne se confondent pas : un élève peut être présent sans être cognitivement investi.",
+        "Les mesures d'engagement varient selon les études, ce qui limite la comparaison directe des résultats."
+      ],
+      "limits": [
+        "La revue date de 2004 et ne reflète pas les publications postérieures.",
+        "Les contextes scolaires étudiés ne couvrent pas toutes les situations d'inclusion et de handicap."
+      ],
+      "generalization": "Le cadre à trois dimensions reste utile pour observer la classe, mais il doit être complété par des données locales et par des indicateurs de simulation explicitement hypothétiques.",
+      "implications": "Distinguer présence, intérêt et investissement cognitif avant d'interpréter une difficulté ; éviter de réduire l'engagement à la conformité ou au temps passé assis.",
+      "fullTextAccessible": false,
+      "fullTextNote": "Résumé, références bibliographiques et DOI vérifiés ; texte intégral de l'éditeur non confirmé comme librement accessible lors de la vérification.",
+      "verifiedAt": "2026-11-26",
+      "verificationMethod": "Vérification des métadonnées et du DOI sur la page de l'éditeur et dans les résultats de recherche consultés le 26 novembre 2026.",
+      "tags": ["engagement", "multidimensionnalité", "observation", "cadre conceptuel"]
+    },
+    {
+      "id": "ref-ryan2020",
+      "authors": "Ryan, R. M., & Deci, E. L.",
+      "year": 2020,
+      "title": "Intrinsic and extrinsic motivation from a self-determination theory perspective: Definitions, theory, practices, and future directions",
+      "doi": "10.1016/j.cedpsych.2020.101860",
+      "url": "https://selfdeterminationtheory.org/wp-content/uploads/2020/06/2020_RyanDeci_IntrinsicandExtrinsic.pdf",
+      "sourceType": "modele_theorique",
+      "evidenceStrength": "elevee",
+      "publicationType": "Article théorique évalué par les pairs, avec préprint accessible",
+      "population": "Apprenants et enseignants, tous âges ; applications éducatives",
+      "methodology": "Mise à jour théorique de la théorie de l'autodétermination et intégration de travaux empiriques sur la motivation intrinsèque et extrinsèque.",
+      "results": [
+        "La motivation intrinsèque repose sur l'intérêt et le plaisir de l'activité ; la motivation extrinsèque dépend d'instruments ou de contingences externes.",
+        "L'autonomie, la compétence et l'appartenance sociale sont des besoins psychologiques centraux pour soutenir une motivation de qualité.",
+        "Les formes de motivation extrinsèque se distinguent par leur degré d'intériorisation ; toutes ne produisent pas les mêmes effets."
+      ],
+      "limits": [
+        "Modèle théorique général : il n'offre pas de recette universelle pour un élève donné.",
+        "Les effets dépendent du contexte, du type de tâche et de la manière dont les contingences sont présentées."
+      ],
+      "generalization": "Le cadre est transférable à de nombreux contextes éducatifs à condition d'observer les perceptions de l'élève et d'éviter d'inférer ses besoins depuis une catégorie diagnostique.",
+      "implications": "Préserver la compréhension du but, proposer des choix réels et adapter le niveau de défi ; utiliser les renforcements avec prudence et transparence.",
+      "fullTextAccessible": true,
+      "fullTextNote": "Préprint PDF accessible sur le site de la Self-Determination Theory Research Group lors de la vérification.",
+      "verifiedAt": "2026-11-26",
+      "verificationMethod": "Vérification du DOI de l'article et du PDF complet sur le site de l'éditeur et sur le site de recherche en autodétermination le 26 novembre 2026.",
+      "tags": ["motivation", "autodétermination", "autonomie", "compétence", "appartenance"]
+    },
+    {
+      "id": "ref-howard2021",
+      "authors": "Howard, J. L., Bureau, J. S., Guay, F., Chong, S. M., & Ryan, R. M.",
+      "year": 2021,
+      "title": "Student Motivation and Associated Outcomes: A Meta-Analysis From Self-Determination Theory",
+      "doi": "10.1177/1745691620966789",
+      "url": "https://selfdeterminationtheory.org/wp-content/uploads/2021/02/2021_HowardBureauGuayChongRyan_Student-Motivation_PrePrint.pdf",
+      "sourceType": "meta_analyse",
+      "evidenceStrength": "elevee",
+      "publicationType": "Méta-analyse évaluée par les pairs, avec préprint accessible",
+      "population": "Élèves et étudiants, du primaire à l'enseignement supérieur",
+      "methodology": "Méta-analyse des associations entre types de motivation, résultats scolaires, bien-être et engagement.",
+      "results": [
+        "La motivation autonome est généralement associée à des résultats plus favorables que la motivation contrôlée.",
+        "Les liens avec l'engagement, la réussite et le bien-être varient selon le type de motivation et le contexte.",
+        "Les effets moyens ne garantissent pas l'effet d'une intervention pour un élève particulier."
+      ],
+      "limits": [
+        "Prédominance de devis corrélationnels : l'association n'établit pas toujours la causalité.",
+        "Hétérogénéité des mesures, des âges et des contextes culturels."
+      ],
+      "generalization": "Les tendances moyennes peuvent guider une hypothèse professionnelle, puis doivent être testées par l'observation locale et le dialogue avec l'élève.",
+      "implications": "Favoriser la valeur personnelle de la tâche, la compétence et l'autonomie ; surveiller si une consigne augmente la contrainte plutôt que l'engagement.",
+      "fullTextAccessible": true,
+      "fullTextNote": "Préprint PDF complet accessible sur le site de la Self-Determination Theory Research Group.",
+      "verifiedAt": "2026-11-26",
+      "verificationMethod": "Vérification du DOI, du résumé, du PMID 33593153 et du préprint PDF le 26 novembre 2026.",
+      "tags": ["motivation", "méta-analyse", "résultats scolaires", "bien-être"]
+    },
+    {
+      "id": "ref-bureau2022",
+      "authors": "Bureau, J. S., Howard, J. L., Chong, S. M., & Guay, F.",
+      "year": 2022,
+      "title": "Pathways to Student Motivation: A Meta-Analysis of Antecedents of Autonomous and Controlled Motivations",
+      "doi": "10.3102/00346543211042426",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8935530/",
+      "sourceType": "meta_analyse",
+      "evidenceStrength": "elevee",
+      "publicationType": "Méta-analyse en accès ouvert évaluée par les pairs",
+      "population": "Élèves et étudiants, principalement en contexte scolaire",
+      "methodology": "Méta-analyse des antécédents de la motivation autonome et contrôlée, avec examen des médiateurs et des modérateurs.",
+      "results": [
+        "Le soutien de l'autonomie, la compétence et l'appartenance sont associés à une motivation autonome plus élevée.",
+        "Les contrôles, pressions et évaluations centrées uniquement sur la performance sont associés à une motivation davantage contrôlée.",
+        "Les relations observées sont complexes et ne se limitent pas à une opposition binaire entre liberté totale et contrôle."
+      ],
+      "limits": [
+        "Synthèse d'études majoritairement observationnelles : les inférences causales restent limitées.",
+        "Les mesures autorapportées dominent et peuvent être sensibles au contexte de passation."
+      ],
+      "generalization": "Les résultantes moyennes aident à formuler des hypothèses sur l'ambiance de classe et les consignes, sans prescrire automatiquement un aménagement.",
+      "implications": "Clarifier le but, expliquer les limites et les choix, et vérifier comment chaque élève reçoit la consigne.",
+      "fullTextAccessible": true,
+      "fullTextNote": "Texte intégral accessible via PubMed Central (PMCID PMC8935530).",
+      "verifiedAt": "2026-11-26",
+      "verificationMethod": "Vérification du DOI, du PMID 35330866 et du texte intégral sur PubMed Central le 26 novembre 2026.",
+      "tags": ["motivation", "antécédents", "autonomie", "classe", "méta-analyse"]
+    },
+    {
+      "id": "ref-deci1999",
+      "authors": "Deci, E. L., Koestner, R., & Ryan, R. M.",
+      "year": 1999,
+      "title": "A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation",
+      "doi": "10.1037/0033-2909.125.6.627",
+      "url": "https://doi.org/10.1037/0033-2909.125.6.627",
+      "sourceType": "meta_analyse",
+      "evidenceStrength": "elevee",
+      "publicationType": "Méta-analyse évaluée par les pairs",
+      "population": "Participants d'études expérimentales, dont enfants et adultes en situations d'apprentissage ou de travail",
+      "methodology": "Méta-analyse de 128 études expérimentales sur les effets de récompenses externes sur la motivation intrinsèque mesurée notamment par le choix libre.",
+      "results": [
+        "Les récompenses tangibles attendues et contingentes à l'engagement, à l'achèvement ou à la performance sont associées à une baisse de l'intérêt mesuré après l'expérience.",
+        "Les récompenses inattendues ou certaines rétroactions positives ne produisent pas systématiquement le même effet.",
+        "L'effet dépend de la contingence perçue et du sens attribué à la récompense."
+      ],
+      "limits": [
+        "De nombreuses études sont en laboratoire et portent sur des tâches courtes ; la transposition à une séance de classe doit être prudente.",
+        "Cette méta-analyse ne signifie pas que toute récompense est nuisible ; elle contredit l'idée d'un effet universel et automatique.",
+        "Contradiction apparente avec Cerasoli et al. (2014) : ce dernier travail examine la performance conjointe et des modérateurs différents."
+      ],
+      "generalization": "L'effet de déplacement de la motivation dépend du contexte et de la contingence ; il ne peut être déduit de la seule présence d'un jeton, d'une note ou d'un éloge.",
+      "implications": "Privilégier des retours informatifs, expliciter les buts d'apprentissage et surveiller si un système de récompense déplace l'attention vers le gain externe.",
+      "fullTextAccessible": false,
+      "fullTextNote": "Résumé détaillé, métadonnées et DOI vérifiés sur PsycNET ; texte intégral non confirmé comme librement accessible.",
+      "verifiedAt": "2026-11-26",
+      "verificationMethod": "Vérification de la citation, du DOI et de l'abstract sur PsycNET le 26 novembre 2026.",
+      "tags": ["récompenses", "motivation intrinsèque", "contingence", "controverse"]
+    },
+    {
+      "id": "ref-cerasoli2014",
+      "authors": "Cerasoli, C. P., Nicklin, J. M., & Ford, M. T.",
+      "year": 2014,
+      "title": "Intrinsic motivation and extrinsic incentives jointly predict performance: A 40-year meta-analysis",
+      "doi": "10.1037/a0035661",
+      "url": "https://doi.org/10.1037/a0035661",
+      "sourceType": "meta_analyse",
+      "evidenceStrength": "elevee",
+      "publicationType": "Méta-analyse évaluée par les pairs",
+      "population": "Participants d'études sur la motivation et la performance, dont apprenants et travailleurs",
+      "methodology": "Méta-analyse de quatre décennies de recherches examinant la motivation intrinsèque, les incitations extrinsèques et la performance, avec modération par le type de performance et la contingence.",
+      "results": [
+        "Motivation intrinsèque et incitations extrinsèques prédisent conjointement la performance dans plusieurs contextes.",
+        "La qualité de la performance et la visibilité de la contingence modifient les relations observées.",
+        "Les résultats nuancent l'idée d'un effet necessarily négatif de toute incitation externe."
+      ],
+      "limits": [
+        "La performance est un critère plus fréquent que l'intérêt durable ou le bien-être ; une hausse de performance immédiate ne promeut pas un engagement durable.",
+        "Hétérogénéité des tâches, des incitations et des populations.",
+        "Contradiction apparente avec Deci et al. (1999) : les critères de résultat, les modérateurs et les contingences ne sont pas identiques."
+      ],
+      "generalization": "Les incitations peuvent soutenir la performance dans certaines conditions, mais leur effet sur l'intérêt et leur transférabilité en classe doivent être évalués séparément.",
+      "implications": "Distinguer performance observée et engagement durable ; choisir la modalité de renforcement selon la tâche et vérifier les effets indésirables.",
+      "fullTextAccessible": false,
+      "fullTextNote": "Résumé, citation et DOI vérifiés sur PsycNET ; texte intégral non confirmé comme librement accessible.",
+      "verifiedAt": "2026-11-26",
+      "verificationMethod": "Vérification de la citation, du DOI et de l'abstract sur PsycNET le 26 novembre 2026.",
+      "tags": ["récompenses", "performance", "motivation", "controverse", "modérateurs"]
+    },
+    {
+      "id": "ref-schultz1997",
+      "authors": "Schultz, W., Dayan, P., & Montague, P. R.",
+      "year": 1997,
+      "title": "A Neural Substrate of Prediction and Reward",
+      "doi": "10.1126/science.275.5306.1593",
+      "url": "https://doi.org/10.1126/science.275.5306.1593",
+      "sourceType": "etude_experimentale",
+      "evidenceStrength": "elevee",
+      "publicationType": "Article de revue évalué par les pairs",
+      "population": "Étude de neurophysiologie chez des primates non humains",
+      "methodology": "Enregistrement de l'activité de neurones dopaminergiques durant des tâches d'apprentissage par renforcement et comparaison avec des modèles computationnels de prédiction de la récompense.",
+      "results": [
+        "L'activité neuronale étudiée est liée à l'erreur de prédiction de récompense plutôt qu'à la seule réception d'une récompense.",
+        "Les signaux de prédiction évoluent avec l'apprentissage des associations entre stimulus et issue.",
+        "Les résultats ont contribué au modèle de l'erreur de prédiction de récompense."
+      ],
+      "limits": [
+        "Étude chez l'animal : elle n'autorise pas à mesurer ou à inférer un 'taux de dopamine' chez un élève.",
+        "Le plaisir subjectif, l'engagement scolaire et l'apprentissage humain ne se réduisent pas à ce signal neuronal.",
+        "Le passage du modèle computationnel à une décision pédagogique exige de nombreuses précautions."
+      ],
+      "generalization": "Utile pour expliquer pourquoi la surprise et la prévisibilité du retour influencent l'apprentissage, mais sans en faire une mesure neuroscolaire.",
+      "implications": "Éviter le neuromythme du 'dopamine plaisir' ; privilégier des retours informatifs et des objectifs compréhensibles plutôt que des stimulations supposées 'activer le cerveau'.",
+      "fullTextAccessible": false,
+      "fullTextNote": "Résumé, métadonnées et DOI vérifiés sur le site de Science ; texte intégral non confirmé comme librement accessible.",
+      "verifiedAt": "2026-11-26",
+      "verificationMethod": "Vérification de la citation, du DOI et de l'abstract sur le site de la revue Science le 26 novembre 2026.",
+      "tags": ["récompense", "prédiction", "neurosciences", "vulgarisation prudente"]
+    },
+    {
+      "id": "ref-diamond2013",
+      "authors": "Diamond, A.",
+      "year": 2013,
+      "title": "Executive Functions",
+      "doi": "10.1146/annurev-psych-113011-143750",
+      "url": "https://doi.org/10.1146/annurev-psych-113011-143750",
+      "sourceType": "revue_systematique",
+      "evidenceStrength": "elevee",
+      "publicationType": "Article de revue évalué par les pairs, signalé en libre accès sur le site de l'éditeur",
+      "population": "Enfants, adolescents et adultes ; synthèse large des fonctions exécutives",
+      "methodology": "Revue intégrative des recherches sur l'inhibition, la mémoire de travail et la flexibilité cognitive, et de leur développement.",
+      "results": [
+        "Les fonctions exécutives comprennent l'inhibition, la mémoire de travail et la flexibilité cognitive.",
+        "Elles soutiennent la régulation de l'attention, la résistance aux distractions et l'adaptation aux situations nouvelles.",
+        "Elles se développent progressivement et sont sensibles au contexte, au stress et à la charge imposée."
+      ],
+      "limits": [
+        "Les tâches de laboratoire ne mesurent pas directement la capacité d'un élève à s'engager dans une leçon.",
+        "Une difficulté observée en classe peut relever de multiples causes ; elle ne révèle pas automatiquement un déficit exécutif.",
+        "La revue est ancienne au regard des publications les plus récentes."
+      ],
+      "generalization": "Les principes sont utiles pour structurer l'environnement et les consignes, sans en déduire un profil neurologique individuel.",
+      "implications": "Segmenter les consignes, réduire les distractions inutiles et prévoir des repères externes avant d'augmenter la exigence.",
+      "fullTextAccessible": true,
+      "fullTextNote": "Article signalé 'Free' sur le site Annual Reviews lors de la vérification du 26 novembre 2026.",
+      "verifiedAt": "2026-11-26",
+      "verificationMethod": "Vérification de la citation, du DOI et de la mention d'accès sur le site Annual Reviews le 26 novembre 2026.",
+      "tags": ["fonctions exécutives", "attention", "mémoire de travail", "flexibilité"]
+    },
+    {
+      "id": "ref-sweller2011",
+      "authors": "Sweller, J.",
+      "year": 2011,
+      "title": "Cognitive Load Theory",
+      "doi": "",
+      "url": "https://www.sciencedirect.com/science/chapter/bookseries/pii/B9780123876911000028",
+      "sourceType": "modele_theorique",
+      "evidenceStrength": "elevee",
+      "publicationType": "Chapitre de livre théorique dans Psychology of Learning and Motivation, volume 55",
+      "population": "Apprenants en contextes d'apprentissage complexes ; modèles généraux de cognition",
+      "methodology": "Synthèse théorique de la charge cognitive intrinsèque, extrinsèque et germane, et de ses implications pour le design de l'enseignement.",
+      "results": [
+        "La mémoire de travail est limitée : la présentation et le découpage des informations influencent l'apprentissage.",
+        "Une charge extrinsèque élevée peut détourner les ressources cognitives de la compréhension du but.",
+        "La charge dépend de l'interaction entre la tâche, la représentation et les connaissances préalables de l'apprenant."
+      ],
+      "limits": [
+        "Aucun DOI fiable n'a été confirmé lors de la vérification pour ce chapitre : le champ doi est volontairement laissé vide.",
+        "Les composantes de charge cognitive ne sont pas directement observables dans une classe ; elles servent d'hypothèses de conception.",
+        "La réduction de charge ne doit pas supprimer les défis utiles à l'apprentissage."
+      ],
+      "generalization": "Les principes de design s'appliquent largement, mais leur effet dépend du niveau de l'élève et de la nature du contenu.",
+      "implications": "Présenter peu d'éléments à la fois, rendre les étapes visibles et éviter les consignes redondantes ou ambiguës.",
+      "fullTextAccessible": false,
+      "fullTextNote": "Page du chapitre et métadonnées vérifiées sur ScienceDirect ; accès au PDF non confirmé.",
+      "verifiedAt": "2026-11-26",
+      "verificationMethod": "Vérification de la fiche du chapitre sur ScienceDirect et du volume 55 le 26 novembre 2026 ; aucun DOI confirmé.",
+      "tags": ["charge cognitive", "mémoire de travail", "consignes", "design pédagogique"]
+    },
+    {
+      "id": "ref-bandura1997",
+      "authors": "Bandura, A.",
+      "year": 1997,
+      "title": "Self-efficacy: The Exercise of Control",
+      "doi": "",
+      "url": "https://search.worldcat.org/title/36074515",
+      "sourceType": "modele_theorique",
+      "evidenceStrength": "elevee",
+      "publicationType": "Ouvrage théorique",
+      "population": "Populations variées ; applications notamment en éducation, santé et psychologie",
+      "methodology": "Ouvrage de synthèse théorique sur le sentiment d'efficacité personnelle, ses sources et ses effets sur l'action.",
+      "results": [
+        "Le sentiment d'efficacité personnelle est la croyance en sa capacité à organiser et à exécuter les actions nécessaires à une tâche donnée.",
+        "Il est lié au choix de l'activité, à l'effort, à la persévérance et à la régulation de l'action.",
+        "Les expériences de réussite, l'observation de modèles, la persuasion verbale et les états physiologiques comptent parmi ses sources."
+      ],
+      "limits": [
+        "Ouvrage de synthèse et non méta-analyse : les effets rapportés dépendent des études citées.",
+        "Une croyance d'efficacité élevée n'est pas une garantie de réussite et peut être mal calibrée.",
+        "Aucun DOI n'a été confirmé pour cette édition : le champ doi est volontairement laissé vide."
+      ],
+      "generalization": "Le concept est transférable en classe comme hypothèse sur la perception de compétence, à condition d'observer la tâche précise et le contexte.",
+      "implications": "Proposer des réussites ajustées, des modèles accessibles et des retours descriptifs plutôt que des jugements globaux de capacité.",
+      "fullTextAccessible": false,
+      "fullTextNote": "Notice bibliographique vérifiée sur WorldCat ; accès au texte intégral non confirmé.",
+      "verifiedAt": "2026-11-26",
+      "verificationMethod": "Vérification de la notice bibliographique de l'édition W. H. Freeman (1997) sur WorldCat le 26 novembre 2026.",
+      "tags": ["sentiment d'efficacité", "persévérance", "compétence perçue", "théorie"]
+    },
+    {
+      "id": "ref-wisniewski2020",
+      "authors": "Wisniewski, B., Zierer, K., & Hattie, J.",
+      "year": 2020,
+      "title": "The Power of Feedback Revisited: A Meta-Analysis of Educational Feedback Research",
+      "doi": "10.3389/fpsyg.2019.03087",
+      "url": "https://doi.org/10.3389/fpsyg.2019.03087",
+      "sourceType": "meta_analyse",
+      "evidenceStrength": "elevee",
+      "publicationType": "Méta-analyse en accès ouvert évaluée par les pairs",
+      "population": "Élèves et étudiants en contextes éducatifs variés",
+      "methodology": "Méta-analyse d'études sur les effets du feedback, avec examen des modérateurs liés au type de retour et à la tâche.",
+      "results": [
+        "Le feedback peut améliorer les résultats, mais son effet moyen dépend fortement de sa forme et de son contexte.",
+        "Les retours centrés sur la tâche ou le processus sont généralement plus utiles que les seuls retours personnels ou comparatifs.",
+        "L'effet n'est pas automatique : la réception du retour et la possibilité de l'utiliser comptent."
+      ],
+      "limits": [
+        "Hétérogénéité importante des définitions du feedback et des mesures de résultat.",
+        "Un effet moyen positif ne garantit pas qu'un retour donné sera bénéfique pour un élève donné.",
+        "La métacentralité du feedback ne doit pas conduire à multiplier les commentaires au point d'alourdir la charge cognitive."
+      ],
+      "generalization": "Les recommandations sont largement transférables si le retour reste ciblé, compréhensible et suivi d'une possibilité d'ajustement.",
+      "implications": "Donner des retours courts, descriptifs et actionnables ; laisser un temps de révision et vérifier ce que l'élève en a compris.",
+      "fullTextAccessible": true,
+      "fullTextNote": "Article en accès ouvert sur Frontiers in Psychology, vérifié le 26 novembre 2026.",
+      "verifiedAt": "2026-11-26",
+      "verificationMethod": "Vérification de la page de l'article, du DOI et de l'accès ouvert sur Frontiers le 26 novembre 2026.",
+      "tags": ["feedback", "rétroaction", "méta-analyse", "ajustement"]
+    },
+    {
+      "id": "ref-csen-meta",
+      "authors": "Conseil scientifique de l'éducation nationale, groupe de travail Métacognition et confiance en soi",
+      "year": 2025,
+      "title": "Métacognition et confiance en soi",
+      "doi": "",
+      "url": "https://www.csen.education.gouv.fr/metacognition-et-confiance-en-soi/",
+      "sourceType": "recommandation_professionnelle",
+      "evidenceStrength": "prescription",
+      "publicationType": "Synthèse institutionnelle mise à jour en ligne",
+      "population": "Élèves du primaire et du secondaire ; enseignants et équipes éducatives",
+      "methodology": "Synthèse des travaux de recherche et traduction en gestes professionnels par le CSEN.",
+      "results": [
+        "La confiance en soi dépend notamment des retours reçus, des expériences de réussite et des représentations de soi.",
+        "La métacognition intervient avant, pendant et après l'activité : clarification du but, régulation et réflexion sur les acquis.",
+        "Les stéréotypes sociocognitifs peuvent influencer l'engagement indépendamment des capacités réelles."
+      ],
+      "limits": [
+        "Synthèse institutionnelle : elle n'est pas une méta-analyse et ne fournit pas d'effet quantitatif unique.",
+        "La page est évolutive ; la version consultée est celle du 26 novembre 2026.",
+        "Les gestes proposés doivent être adaptés au niveau, à la discipline et à l'élève."
+      ],
+      "generalization": "Les principes sont généraux ; leur mise en œuvre doit être vérifiée par l'observation locale et le dialogue, sans déduire un besoin d'une catégorie.",
+      "implications": "Clarifier les objectifs, rendre l'erreur informative et faire expliciter par l'élève les stratégies qui lui ont permis de progresser.",
+      "fullTextAccessible": true,
+      "fullTextNote": "Page publique du CSEN consultée le 26 novembre 2026.",
+      "verifiedAt": "2026-11-26",
+      "verificationMethod": "Consultation de la page officielle du CSEN et vérification de sa date de mise à jour le 26 novembre 2026.",
+      "tags": ["métacognition", "confiance en soi", "CSEN", "gestes professionnels"]
+    },
+    {
+      "id": "ref-csen-gestes",
+      "authors": "Conseil scientifique de l'éducation nationale et Réseau Canopé",
+      "year": 2019,
+      "title": "Web-série : les gestes professionnels de l'enseignant",
+      "doi": "",
+      "url": "https://www.csen.education.gouv.fr/publications/web-serie-les-gestes-professionnels-de-lenseignant",
+      "sourceType": "recommandation_professionnelle",
+      "evidenceStrength": "prescription",
+      "publicationType": "Ressource professionnelle en ligne avec transcriptions et épisodes vidéo",
+      "population": "Enseignants du primaire et du secondaire ; élèves en classe ordinaire ou en dispositif inclusif",
+      "methodology": "Web-série illustrant des micro-décisions professionnelles à partir des travaux du groupe de travail Métacognition et confiance en soi du CSEN.",
+      "results": [
+        "Les gestes professionnels visent à engager activement les élèves dans la tâche proposée.",
+        "La motivation peut être soutenue par la clarification du sens, l'ajustement du défi et le maintien de la régulation pendant la séance.",
+        "Les exemples vidéo montrent des pratiques plausibles, pas des preuves expérimentales isolées."
+      ],
+      "limits": [
+        "Ressource de formation : elle illustre des principes et ne remplace pas une évaluation de l'effet en situation locale.",
+        "Les extraits ne constituent pas des témoignages de cas documentés au sens scientifique.",
+        "L'accessibilité des vidéos et des transcriptions peut varier selon les lecteurs."
+      ],
+      "generalization": "Les gestes sont transférables comme pistes d'action, à condition d'être contextualisés et discutés en équipe.",
+      "implications": "Observer la réaction réelle de l'élève après un geste et ajuster plutôt que d'appliquer mécaniquement une technique.",
+      "fullTextAccessible": true,
+      "fullTextNote": "Page publique avec présentation, transcription et épisodes consultée le 26 novembre 2026.",
+      "verifiedAt": "2026-11-26",
+      "verificationMethod": "Consultation de la page officielle du CSEN le 26 novembre 2026.",
+      "tags": ["gestes professionnels", "CSEN", "régulation", "formation"]
+    },
+    {
+      "id": "ref-cast2024",
+      "authors": "CAST",
+      "year": 2024,
+      "title": "Universal Design for Learning Guidelines version 3.0",
+      "doi": "",
+      "url": "https://udlguidelines.cast.org/",
+      "sourceType": "recommandation_professionnelle",
+      "evidenceStrength": "prescription",
+      "publicationType": "Cadre professionnel et graphique organisateur en ligne, en accès ouvert",
+      "population": "Apprenants de tous âges, avec ou sans handicap ; éducateurs et concepteurs de formations",
+      "methodology": "Cadre de conception issu d'un processus collaboratif de mise à jour fondé sur la recherche, l'expérience de praticiens et les retours du terrain.",
+      "results": [
+        "La version 3.0 organise les lignes directrices autour de l'engagement, de la représentation et de l'action-expression.",
+        "Elle met l'accent sur l'agentivité de l'apprenant, l'accessibilité et la prise en compte des biais et des systèmes d'exclusion.",
+        "Les options proposées sont des suggestions de design, non une liste de contrôle obligatoire."
+      ],
+      "limits": [
+        "Le cadre est un outil de conception : il ne fournit pas d'effet quantitatif garanti pour chaque option.",
+        "L'accessibilité d'une activité dépend aussi des ressources matérielles, numériques et humaines disponibles.",
+        "La version 3.0 est publiée en 2024 et remplace progressivement les versions antérieures."
+      ],
+      "generalization": "Les principes généraux sont largement applicables ; chaque projet doit être testé avec les élèves concernés.",
+      "implications": "Offrir plusieurs façons d'accéder à l'information, de s'exprimer et de s'engager, tout en gardant un but d'apprentissage clair et exigeant.",
+      "fullTextAccessible": true,
+      "fullTextNote": "Site officiel et graphique organisateur accessibles le 26 novembre 2026.",
+      "verifiedAt": "2026-11-26",
+      "verificationMethod": "Consultation du site officiel CAST UDL Guidelines et de la page 'About the Guidelines 3.0 Update' le 26 novembre 2026.",
+      "tags": ["UDL", "accessibilité", "conception universelle", "agentivité"]
+    },
+    {
+      "id": "ref-eef-send",
+      "authors": "Education Endowment Foundation, Davies, K., & Henderson, P.",
+      "year": 2020,
+      "title": "Special Educational Needs in Mainstream Schools: Guidance Report",
+      "doi": "",
+      "url": "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/SEND",
+      "sourceType": "recommandation_professionnelle",
+      "evidenceStrength": "elevee",
+      "publicationType": "Rapport de recommandations institutionnel, avec rapport PDF et revue des preuves",
+      "population": "Élèves ayant des besoins éducatifs spéciaux en école ordinaire, principalement 5 à 16 ans",
+      "methodology": "Synthèse d'une revue de preuves commandée à l'University of Warwick, complétée par un groupe consultatif et une relecture par les pairs.",
+      "results": [
+        "Le rapport propose cinq recommandations : environnement positif, compréhension holistique des besoins, enseignement de qualité, interventions ciblées et travail efficace avec les assistants.",
+        "L'enseignement de qualité reste le levier principal pour les élèves ayant des besoins particuliers.",
+        "Les interventions doivent être choisies en fonction d'un obstacle précis, pas d'une étiquette diagnostique."
+      ],
+      "limits": [
+        "Les recommandations sont formulées dans le système scolaire anglais et doivent être adaptées au droit et aux dispositifs français.",
+        "L'effet moyen d'une approche ne détermine pas le besoin individuel d'un élève.",
+        "Certaines recommandations reposent sur des preuves plus solides que d'autres ; le rapport le signale explicitement."
+      ],
+      "generalization": "Les principes d'évaluation des besoins et d'adaptation de l'enseignement sont transférables, à condition de respecter le cadre réglementaire local.",
+      "implications": "Documenter les obstacles observés, essayer une adaptation ciblée et vérifier ses effets avant de la généraliser.",
+      "fullTextAccessible": true,
+      "fullTextNote": "Page officielle et PDF du guidance report accessibles sur le site de l'EEF.",
+      "verifiedAt": "2026-11-26",
+      "verificationMethod": "Consultation de la page officielle EEF et du PDF du guidance report le 26 novembre 2026.",
+      "tags": ["inclusion", "besoins éducatifs", "interventions ciblées", "EEF"]
+    },
+    {
+      "id": "ref-eef-meta",
+      "authors": "Education Endowment Foundation",
+      "year": 2025,
+      "title": "Metacognition and self-regulation — Teaching and Learning Toolkit; Metacognition and Self-Regulated Learning — Guidance Report, 2e édition",
+      "doi": "",
+      "url": "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/metacognition-and-self-regulation",
+      "sourceType": "recommandation_professionnelle",
+      "evidenceStrength": "elevee",
+      "publicationType": "Synthèse de toolkit et rapport de recommandations mis à jour",
+      "population": "Élèves du primaire et du secondaire, avec attention particulière aux apprenants défavorisés",
+      "methodology": "Synthèse de 355 études pour le toolkit (revue mise à jour en mai 2025) et recommandations fondées sur la recherche pour le guidance report de novembre 2025.",
+      "results": [
+        "Les approches métacognitives et d'autorégulation sont classées à impact élevé pour un coût faible dans le toolkit EEF.",
+        "Elles consistent à enseigner explicitement la planification, le suivi et l'évaluation de l'apprentissage.",
+        "Le rôle de l'enseignant est central : modélisation, étayage progressif et intégration dans une discipline donnée."
+      ],
+      "limits": [
+        "L'estimation d'impact est une moyenne de contextes et d'études hétérogènes ; elle n'est pas une promesse individuelle.",
+        "Le modèle de rapport de l'EEF est anglais et son indicateur en mois ne doit pas être lu comme une mesure neuropsychologique.",
+        "Le toolkit et le guidance report sont des ressources évolutives : la version consultée est celle du 26 novembre 2026."
+      ],
+      "generalization": "Les principes de planification, suivi et évaluation sont transférables, à condition d'être enseignés explicitement et adaptés à la tâche.",
+      "implications": "Faire verbaliser le plan, le contrôle et le bilan ; retirer progressivement l'étayage plutôt que de supposer une autonomie immédiate.",
+      "fullTextAccessible": true,
+      "fullTextNote": "Pages publiques et PDF des ressources accessibles sur le site de l'EEF.",
+      "verifiedAt": "2026-11-26",
+      "verificationMethod": "Consultation des pages officielles du toolkit et du guidance report, avec vérification du nombre d'études et des dates de mise à jour, le 26 novembre 2026.",
+      "tags": ["métacognition", "autorégulation", "étayage", "EEF"]
+    },
+    {
+      "id": "ref-loi2005",
+      "authors": "République française",
+      "year": 2005,
+      "title": "Loi n° 2005-102 du 11 février 2005 pour l'égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées",
+      "doi": "",
+      "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000809647",
+      "sourceType": "texte_reglementaire",
+      "evidenceStrength": "prescription",
+      "publicationType": "Loi",
+      "population": "Personnes en situation de handicap, y compris élèves et étudiants",
+      "methodology": "Consultation du texte consolidé sur Légifrance, en vigueur à la date de vérification.",
+      "results": [
+        "La loi affirme le principe d'égalité des droits et des chances et de participation des personnes handicapées.",
+        "Elle contribue au cadre de la compensation et de l'accessibilité, y compris dans le domaine scolaire.",
+        "Elle fonde notamment la reconnaissance du droit à la compensation des conséquences du handicap."
+      ],
+      "limits": [
+        "Texte de portée générale : son application en classe passe par des décrets, arrêtés, circulaires et décisions individuelles.",
+        "La version consolidée doit être reconsultée pour toute utilisation juridique précise."
+      ],
+      "generalization": "Cadre normatif national ; il ne définit pas une méthode pédagogique particulière et ne permet pas de déduire automatiquement un besoin individuel.",
+      "implications": "Rattacher les aménagements à des droits et à une décision adaptée, en lien avec la famille et les professionnels compétents.",
+      "fullTextAccessible": true,
+      "fullTextNote": "Texte consolidé accessible sur Légifrance ; version en vigueur vérifiée le 26 novembre 2026.",
+      "verifiedAt": "2026-11-26",
+      "verificationMethod": "Consultation de la fiche Légifrance JORFTEXT000000809647 et de la mention de vigueur le 26 novembre 2026.",
+      "tags": ["droit", "handicap", "égalité", "compensation"]
+    },
+    {
+      "id": "ref-code-education",
+      "authors": "République française",
+      "year": 2026,
+      "title": "Code de l'éducation, articles L. 111-1 et L. 112-1",
+      "doi": "",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043982767",
+      "sourceType": "texte_reglementaire",
+      "evidenceStrength": "prescription",
+      "publicationType": "Articles de code consolidés",
+      "population": "Tous les enfants et adolescents scolarisés, y compris ceux en situation de handicap ou de maladie chronique",
+      "methodology": "Consultation des articles consolidés sur Légifrance ; L. 111-1 en vigueur depuis le 26 août 2021 et L. 112-1 depuis le 2 septembre 2019.",
+      "results": [
+        "L'article L. 111-1 dispose que le service public veille à la scolarisation inclusive de tous les enfants, sans aucune distinction.",
+        "L'article L. 111-1 reconnaît que tous les enfants partagent la capacité d'apprendre et de progresser.",
+        "L'article L. 112-1 prévoit que le service public assure une formation scolaire, professionnelle ou supérieure aux enfants, adolescents et adultes présentant un handicap ou un trouble de la santé invalidant."
+      ],
+      "limits": [
+        "Les articles posent des principes généraux ; les modalités concrètes relèvent d'autres textes et de décisions individuelles.",
+        "La version consolidée peut évoluer : vérifier la date de consultation pour tout usage juridique."
+      ],
+      "generalization": "Cadre légal national applicable à l'ensemble des élèves ; il impose une approche par les besoins et l'environnement, pas une catégorisation automatique.",
+      "implications": "Partir de l'environnement et des obstacles observés avant de décider d'une adaptation ; associer l'élève et sa famille.",
+      "fullTextAccessible": true,
+      "fullTextNote": "Articles accessibles sur Légifrance dans leur version en vigueur au 26 novembre 2026.",
+      "verifiedAt": "2026-11-26",
+      "verificationMethod": "Consultation des pages Légifrance LEGIARTI000043982767 (L. 111-1) et LEGIARTI000038902196 (L. 112-1) le 26 novembre 2026.",
+      "tags": ["code de l'éducation", "inclusion", "droit à l'éducation", "besoins particuliers"]
+    },
+    {
+      "id": "ref-circulaire2015",
+      "authors": "Ministère de l'Éducation nationale, de l'Enseignement supérieur et de la Recherche",
+      "year": 2015,
+      "title": "Circulaire n° 2015-129 du 21 août 2015 : Unités localisées pour l'inclusion scolaire (Ulis), dispositifs pour la scolarisation des élèves en situation de handicap dans le premier et le second degrés",
+      "doi": "",
+      "url": "https://www.education.gouv.fr/bo/15/Hebdo31/MENE1504950C.htm",
+      "sourceType": "texte_reglementaire",
+      "evidenceStrength": "prescription",
+      "publicationType": "Circulaire publiée au Bulletin officiel",
+      "population": "Élèves en situation de handicap scolarisés en Ulis ou dans des dispositifs inclusifs du premier et du second degrés",
+      "methodology": "Consultation de la circulaire publiée au Bulletin officiel n° 31 du 27 août 2015, NOR MENE1504950C.",
+      "results": [
+        "La circulaire organise les Ulis et précise leur fonctionnement dans les premier et second degrés.",
+        "Elle souligne la prise en compte des besoins particuliers et le travail en équipe autour de la scolarisation.",
+        "Elle rappelle que l'orientation et les aménagements relèvent de processus explicitement prévus."
+      ],
+      "limits": [
+        "Texte de 2015 : certaines dispositions peuvent avoir été modifiées postérieurement ; vérifier les textes postérieurs applicables.",
+        "La circulaire décrit un dispositif ; elle ne prescrit pas une réponse pédagogique unique pour chaque élève."
+      ],
+      "generalization": "Cadre organisationnel français ; l'usage pédagogique doit rester individualisé et conforme aux textes en vigueur.",
+      "implications": "Distinguer le fonctionnement du dispositif, le projet de l'élève et les décisions prises avec la famille et l'équipe pluridisciplinaire.",
+      "fullTextAccessible": true,
+      "fullTextNote": "Texte intégral accessible sur le site de l'Éducation nationale.",
+      "verifiedAt": "2026-11-26",
+      "verificationMethod": "Consultation de la page officielle du Bulletin officiel le 26 novembre 2026.",
+      "tags": ["Ulis", "circulaire", "inclusion", "organisation"]
+    },
+    {
+      "id": "ref-decret2017",
+      "authors": "République française",
+      "year": 2017,
+      "title": "Décret n° 2017-169 du 10 février 2017 relatif au certificat d'aptitude professionnelle aux pratiques de l'éducation inclusive et à la formation professionnelle spécialisée",
+      "doi": "",
+      "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000034026196",
+      "sourceType": "texte_reglementaire",
+      "evidenceStrength": "prescription",
+      "publicationType": "Décret consolidé",
+      "population": "Enseignants spécialisés et personnels concourant à la scolarisation d'élèves en situation de handicap",
+      "methodology": "Consultation du texte consolidé sur Légifrance, NOR MENE1704063D, publié au JORF du 12 février 2017.",
+      "results": [
+        "Le décret organise la certification d'aptitude professionnelle aux pratiques de l'éducation inclusive.",
+        "Il prévoit une formation professionnelle spécialisée et des modules de formation d'initiative nationale.",
+        "Il constitue un texte de référence pour la formation des enseignants appelés à accompagner des élèves en situation de handicap."
+      ],
+      "limits": [
+        "Le texte porte sur la formation professionnelle, non sur une méthode d'enseignement validée expérimentalement.",
+        "Le texte consolidé et ses versions postérieures doivent être vérifiés pour un usage juridique précis."
+      ],
+      "generalization": "Référence réglementaire française sur la formation spécialisée ; elle ne définit pas les besoins individuels des élèves.",
+      "implications": "S'appuyer sur les compétences professionnelles prévues pour structurer la concertation et la formation continue.",
+      "fullTextAccessible": true,
+      "fullTextNote": "Texte consolidé accessible sur Légifrance ; version en vigueur vérifiée le 26 novembre 2026.",
+      "verifiedAt": "2026-11-26",
+      "verificationMethod": "Consultation de la fiche Légifrance JORFTEXT000034026196 et de la mention de vigueur le 26 novembre 2026.",
+      "tags": ["décret", "CAPPEI", "formation spécialisée", "éducation inclusive"]
+    },
+    {
+      "id": "ref-circulaire2021",
+      "authors": "Ministère de l'Éducation nationale, de la Jeunesse et des Sports",
+      "year": 2021,
+      "title": "Circulaire du 12 février 2021 relative à la formation professionnelle spécialisée et au certificat d'aptitude professionnelle aux pratiques de l'éducation inclusive",
+      "doi": "",
+      "url": "https://www.education.gouv.fr/bo/21/Hebdo10/MENE2101543C.htm",
+      "sourceType": "texte_reglementaire",
+      "evidenceStrength": "prescription",
+      "publicationType": "Circulaire publiée au Bulletin officiel",
+      "population": "Enseignants en formation spécialisée, titulaires ou candidats au CAPPEI, et équipes scolaires",
+      "methodology": "Consultation de la circulaire publiée au Bulletin officiel n° 10 du 11 mars 2021, NOR MENE2101543C.",
+      "results": [
+        "La circulaire précise l'organisation de la formation conduisant au CAPPEI.",
+        "Elle rappelle que l'article L. 111-1 du Code de l'éducation confie à l'école le soin d'adapter l'environnement aux besoins particuliers de l'élève.",
+        "Elle structure les modules obligatoires, d'approfondissement et de professionnalisation dans l'emploi."
+      ],
+      "limits": [
+        "Texte de formation professionnelle : il ne fournit pas de protocole d'intervention individuelle.",
+        "Les circulaires postérieures peuvent adapter les modules et les modalités ; vérifier les références à jour."
+      ],
+      "generalization": "Cadre national de formation ; les compétences professionnelles mentionnées peuvent guider la concertation sans prescrire une réponse unique.",
+      "implications": "Utiliser les domaines de compétence comme grille de réflexion sur les pratiques, puis confronter cette réflexion aux données locales.",
+      "fullTextAccessible": true,
+      "fullTextNote": "Texte intégral accessible sur le site de l'Éducation nationale.",
+      "verifiedAt": "2026-11-26",
+      "verificationMethod": "Consultation de la page officielle du Bulletin officiel et de ses références le 26 novembre 2026.",
+      "tags": ["circulaire", "CAPPEI", "formation", "inclusion"]
+    },
+    {
+      "id": "ref-pps",
+      "authors": "Ministère de l'Éducation nationale",
+      "year": 2026,
+      "title": "La scolarisation des élèves à besoins éducatifs particuliers — projet personnalisé de scolarisation (PPS) et accompagnements",
+      "doi": "",
+      "url": "https://www.education.gouv.fr/la-scolarisation-des-eleves-besoins-educatifs-particuliers-452877",
+      "sourceType": "recommandation_professionnelle",
+      "evidenceStrength": "prescription",
+      "publicationType": "Page d'information institutionnelle mise à jour en ligne",
+      "population": "Élèves reconnus en situation de handicap et élèves à besoins éducatifs particuliers",
+      "methodology": "Consultation de la page officielle du ministère décrivant les réponses pédagogiques, les accompagnements et la procédure PPS.",
+      "results": [
+        "Une réponse peut être définie et mise en œuvre par l'enseignant dans sa classe.",
+        "Un premier accompagnement humain peut être mobilisé au sein de la communauté éducative.",
+        "Le PPS concerne l'élève reconnu en situation de handicap dont la situation nécessite une compensation et des aménagements relevant de la CDAPH."
+      ],
+      "limits": [
+        "Page d'information générale : elle ne remplace pas la décision individuelle de la MDPH/CDAPH ni les textes réglementaires.",
+        "Le contenu peut être mis à jour ; la version consultée est celle du 26 novembre 2026.",
+        "La mention d'un accompagnement ne définit pas automatiquement les besoins de l'élève."
+      ],
+      "generalization": "Référence pour comprendre les parcours de scolarisation en France ; toujours relire le PPS individuel et associer la famille.",
+      "implications": "Distinguer ce qui relève de l'enseignement quotidien, de l'accompagnement et des décisions de compensation.",
+      "fullTextAccessible": true,
+      "fullTextNote": "Page publique consultée le 26 novembre 2026.",
+      "verifiedAt": "2026-11-26",
+      "verificationMethod": "Consultation de la page officielle education.gouv.fr le 26 novembre 2026.",
+      "tags": ["PPS", "MDPH", "accompagnement", "besoins éducatifs particuliers"]
+    },
+    {
+      "id": "ref-reeve2025",
+      "authors": "Reeve, J., Basarkod, G., Jang, H.-R., Gargurevich, R., Jang, H., & Cheon, S. H.",
+      "year": 2025,
+      "title": "Specialized Purpose of Each Type of Student Engagement: A Meta-Analysis",
+      "doi": "10.1007/s10648-025-09989-z",
+      "url": "https://doi.org/10.1007/s10648-025-09989-z",
+      "sourceType": "meta_analyse",
+      "evidenceStrength": "elevee",
+      "publicationType": "Méta-analyse en accès ouvert évaluée par les pairs",
+      "population": "Élèves et étudiants en contextes éducatifs variés",
+      "methodology": "Méta-analyse des associations entre types d'engagement, motivation, réussite, soutien social et bien-être.",
+      "results": [
+        "Les types d'engagement présentent des profils d'association distincts avec la motivation et le bien-être.",
+        "L'engagement émotionnel est fortement lié à la motivation et au bien-être dans la synthèse.",
+        "Les résultats invitent à ne pas utiliser un indicateur unique comme synonyme d'engagement global."
+      ],
+      "limits": [
+        "Les associations ne sont pas nécessairement causales.",
+        "L'hétérogénéité des instruments de mesure complique la comparaison entre études.",
+        "Publication récente : les effets moyens doivent être confrontés à des données locales."
+      ],
+      "generalization": "Le cadre peut affiner l'observation en classe, à condition de distinguer les dimensions et de ne pas transformer les corrélations en diagnostics.",
+      "implications": "Utiliser plusieurs observables et croiser observation, production et parole de l'élève avant de tirer une conclusion.",
+      "fullTextAccessible": true,
+      "fullTextNote": "Article en accès ouvert sur Springer Nature, vérifié le 26 novembre 2026.",
+      "verifiedAt": "2026-11-26",
+      "verificationMethod": "Vérification du DOI, de la page de l'article et de l'accès ouvert sur Springer Nature le 26 novembre 2026.",
+      "tags": ["engagement", "méta-analyse récente", "dimensions", "bien-être"]
+    },
+    {
+      "id": "ref-wong2024",
+      "authors": "Wong, Z. Y., Liem, G. A. D., Chan, M., & Datu, J. A. D.",
+      "year": 2024,
+      "title": "Student Engagement and Its Association With Academic Achievement and Subjective Well-Being: A Systematic Review and Meta-Analysis",
+      "doi": "10.1037/edu0000833",
+      "url": "https://doi.org/10.1037/edu0000833",
+      "sourceType": "meta_analyse",
+      "evidenceStrength": "elevee",
+      "publicationType": "Revue systématique et méta-analyse évaluée par les pairs",
+      "population": "Élèves et étudiants, de la scolarité obligatoire à l'enseignement supérieur",
+      "methodology": "Revue systématique et méta-analyse des liens entre dimensions de l'engagement, réussite scolaire et bien-être subjectif.",
+      "results": [
+        "L'engagement est conceptualisé comme un métaconstruct comprenant l'engagement dans l'activité d'apprentissage et dans la communauté scolaire.",
+        "Les dimensions affective, comportementale et cognitive ne présentent pas les mêmes associations avec les résultats.",
+        "Les interventions gagnent à aligner la variable d'engagement ciblée et le résultat attendu."
+      ],
+      "limits": [
+        "L'article publié en ligne en 2023 paraît dans le volume 116 de 2024 de Journal of Educational Psychology.",
+        "Texte intégral de l'éditeur non confirmé comme librement accessible lors de la vérification.",
+        "L'hétérogénéité des définitions et des mesures limite les comparaisons directes."
+      ],
+      "generalization": "Les résultats sont utiles pour choisir des indicateurs cohérents avec l'objectif poursuivi, sans en faire une mesure individuelle automatique.",
+      "implications": "Clarifier ce que l'on cherche à soutenir : compréhension, participation, persévérance ou sentiment d'appartenance.",
+      "fullTextAccessible": false,
+      "fullTextNote": "Résumé, citation, DOI et métadonnées vérifiés ; accès libre au texte intégral de la version éditeur non confirmé.",
+      "verifiedAt": "2026-11-26",
+      "verificationMethod": "Vérification du DOI et des métadonnées bibliographiques dans les résultats de recherche et sur la base APA le 26 novembre 2026.",
+      "tags": ["engagement", "réussite", "bien-être", "revue systématique récente"]
+    },
+    {
+      "id": "ref-ramirez2024",
+      "authors": "Ramírez Ruiz, J. J., Vargas Sanchez, A. D., & Boude Figueredo, O. R.",
+      "year": 2024,
+      "title": "Impact of gamification on school engagement: a systematic review",
+      "doi": "10.3389/feduc.2024.1466926",
+      "url": "https://doi.org/10.3389/feduc.2024.1466926",
+      "sourceType": "revue_systematique",
+      "evidenceStrength": "moderee",
+      "publicationType": "Revue systématique en accès ouvert évaluée par les pairs",
+      "population": "Élèves du primaire et du secondaire ; 90 interventions publiées entre 2013 et 2023",
+      "methodology": "Revue systématique suivant les lignes directrices PRISMA, avec recherche dans Web of Science, EBSCO et SCOPUS.",
+      "results": [
+        "La gamification est étudiée comme stratégie susceptible de favoriser l'engagement scolaire.",
+        "Les auteurs soulignent la nécessité d'évaluer l'engagement dans toutes ses dimensions, pas seulement la participation ou le plaisir immédiat.",
+        "Les études incluses présentent des approches et des contextes très variés."
+      ],
+      "limits": [
+        "La revue ne fournit pas une estimation d'effet moyenne unique et transposable à toutes les classes.",
+        "Plusieurs études portent sur des dispositifs courts ou numériques ; la durabilité des effets reste à examiner.",
+        "Le risque de confondre participation ludique et engagement cognitif est signalé."
+      ],
+      "generalization": "Les résultats invitent à la prudence : un élément de jeu peut soutenir l'intérêt, mais ne garantit pas la compréhension ni l'autonomie.",
+      "implications": "Tester la gamification comme un outil parmi d'autres et vérifier ses effets sur la qualité de production et le transfert.",
+      "fullTextAccessible": true,
+      "fullTextNote": "Article en accès ouvert sur Frontiers in Education, vérifié le 26 novembre 2026.",
+      "verifiedAt": "2026-11-26",
+      "verificationMethod": "Vérification de la page de l'article, du DOI et de la licence ouverte sur Frontiers le 26 novembre 2026.",
+      "tags": ["gamification", "revue systématique récente", "engagement", "prudence"]
+    }
+  ]
+}

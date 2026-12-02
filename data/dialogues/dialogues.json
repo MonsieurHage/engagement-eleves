@@ -1,0 +1,642 @@
+[
+  {
+    "studentId": "stu01",
+    "accueil": "Bonjour, j'ai posé mon carton comme d'habitude. Je suis prête pour le schéma, mais je veux savoir combien d'étapes il y a avant de commencer.",
+    "sujets": [
+      {
+        "id": "stu01-s1",
+        "question": "Je vous donne trois étapes à la fois : vous arrivez à les suivre ?",
+        "reponse": "La première, oui. Pour la deuxième, je préfère que tu l'écrives au tableau : sinon elle me glisse, même quand j'écoute bien.",
+        "suite": "Je l'écris en gros et je laisse la place pour la troisième. Inès recopie les deux mots sur sa bande et me demande de montrer la flèche suivante avant de tourner la page."
+      },
+      {
+        "id": "stu01-s2",
+        "question": "Le professeur de sciences est absent : la séance change complètement. Comment le vivre ?",
+        "reponse": "Je veux bien changer, mais il me faut mon carnet. Tu peux me dire l'heure du changement et dessiner la nouvelle flèche ? Comme ça je ne reste pas bloquée sur l'ancienne.",
+        "suite": "Je dessine la flèche sur son carnet. Elle raye l'ancienne étape, puis me demande si elle peut garder la feuille jusqu'à la fin du cours."
+      },
+      {
+        "id": "stu01-s3",
+        "question": "Dans le groupe de quatre, personne ne semble écouter les idées des autres. Que faire ?",
+        "reponse": "Je me tais quand tout le monde parle en même temps. Je peux être celle qui dessine le résultat, et puis vous me laissez un tour pour dire ce que j'ai vu ?",
+        "suite": "Le groupe accepte : Inès tient le crayon et interrompt seulement quand son tour est annoncé. Elle propose un fond de carte plus simple pour que tout le monde s'y retrouve."
+      },
+      {
+        "id": "stu01-s4",
+        "question": "La sonnerie approche, il reste cinq minutes. Qu'est-ce qui vous aiderait à terminer ?",
+        "reponse": "Je garde mon carnet pour la fin, sans le ramasser tout de suite. Et je préviens : j'ai encore besoin de la consigne écrite pour la dernière ligne.",
+        "suite": "Je lui laisse le carnet et j'écris la dernière ligne au tableau. Elle la recopie, puis me tend la bande comme si c'était un document officiel."
+      }
+    ],
+    "reactionPositive": "Vous avez demandé l'étape écrite au bon moment : je l'ai ajoutée au tableau et le groupe en a profité aussi.",
+    "reactionCritique": "Vous avez commencé avant que la deuxième étape soit posée ; je reprends les trois flèches ensemble, puis je reviens vers votre bande."
+  },
+  {
+    "studentId": "stu02",
+    "accueil": "Prof, je suis là ! Je prends les cahiers et après je commence. Dis-moi juste les deux choses à faire, je te le ramène.",
+    "sujets": [
+      {
+        "id": "stu02-s1",
+        "question": "La récréation vient de finir. On attaque directement l'exercice ?",
+        "reponse": "Attends trente secondes, je suis encore essoufflé. Je distribue les feuilles pendant ce temps-là, comme ça je suis dans le coup sans rester assis à ne rien faire.",
+        "suite": "Je lui donne le paquet de feuilles. Il distribue, s'assoit, et me demande de lui montrer du doigt la première ligne à remplir."
+      },
+      {
+        "id": "stu02-s2",
+        "question": "J'ai expliqué la leçon longuement. Qu'avez-vous retenu ?",
+        "reponse": "J'ai entendu le début et la fin. Le milieu s'est mélangé. Tu peux me faire une phrase avec les deux gestes à faire ? Je te la redis après.",
+        "suite": "Je résume en deux gestes. Malik les mime, corrige lui-même le second et demande à passer au premier exercice tout de suite."
+      },
+      {
+        "id": "stu02-s3",
+        "question": "Vous avez l'air de décrocher sur la longue feuille de mathématiques.",
+        "reponse": "Oui, je saute une ligne sur deux. Je propose : je fais les trois premiers avec toi, et après je vérifie les suivants avec Aya. Comme ça je ne reste pas bloqué.",
+        "suite": "Je reste deux minutes à ses côtés. Il me relit la deuxième consigne, puis se tourne vers Aya et lui demande de vérifier son résultat."
+      },
+      {
+        "id": "stu02-s4",
+        "question": "Vous vous levez souvent pendant la séance. Qu'est-ce qui se passe à ce moment-là ?",
+        "reponse": "J'ai besoin de bouger un peu, pas de partir. Je peux aller chercher la correction au fond de la salle ? Je reviens direct et je remets mon carton sur la question.",
+        "suite": "Nous convenons d'un trajet précis. Il part, revient, pose son carton et reprend sans qu'on ait eu besoin de le rappeler à l'ordre."
+      }
+    ],
+    "reactionPositive": "Vous avez redis la consigne avec vos mots avant de commencer : c'est exactement le geste qui vous a faitentrer dans l'exercice.",
+    "reactionCritique": "Vous avez deviné la deuxième exigence au lieu de la lire ; je la réécris au tableau et je vous laisse la vérifier vous-même."
+  },
+  {
+    "studentId": "stu03",
+    "accueil": "Bonjour. Je préfère vous le dire tout de suite : si le texte est au tableau seulement, je passerai plus de temps à recopier qu'à réfléchir.",
+    "sujets": [
+      {
+        "id": "stu03-s1",
+        "question": "Je vous demande de recopier ce paragraphe dans votre cahier.",
+        "reponse": "Tu peux me le donner imprimé ? J'ai l'idée, mais ma main ralentit et la fin devient illisible. Je préfère répondre plus longuement que recopier proprement.",
+        "suite": "Je lui tends un exemplaire tapé. Elle ajoute ses remarques dans la marge et me demande si elle peut rendre une réponse dictée pour la dernière question."
+      },
+      {
+        "id": "stu03-s2",
+        "question": "Comment vous sentez-vous quand je vous demande une réponse écrite sans préparation ?",
+        "reponse": "Je laisse passer un moment, après ça va. Je peux d'abord te la dire à voix haute et l'écrire ensuite ? Quand je commence par l'écrit, mes idées se serrent.",
+        "suite": "Je l'écoute dire sa réponse, puis je lui laisse deux minutes pour la poser. Elle me demande de ne corriger que le fil de l'argument, pas l'orthographe."
+      },
+      {
+        "id": "stu03-s3",
+        "question": "Il y aura une lecture devant la classe vendredi.",
+        "reponse": "Je veux bien, mais je choisis mon passage et je le travaille mercredi avec toi. Si je découvre le texte le matin même, je saute des mots que je sais lire chez moi.",
+        "suite": "Nous fixons un créneau. Elle surligne son passage, me demande d'écouter une première version et corrige elle-même sa vitesse."
+      },
+      {
+        "id": "stu03-s4",
+        "question": "J'ai noté plusieurs remarques sur votre dernière copie.",
+        "reponse": "Je sais que tu veux bien faire. Je te propose : on choisit une seule chose à reprendre, et je te rends une deuxième version. Si tu me donnes tout d'un coup, je ne sais plus par quoi commencer.",
+        "suite": "Je choisis avec elle la reprise de la deuxième idée. Elle réécrit trois lignes et me demande de comparer uniquement ces trois-là avec la première version."
+      }
+    ],
+    "reactionPositive": "Votre réponse orale était très structurée ; je vous ai laissé le temps de la mettre en forme, et elle a gagné en clarté.",
+    "reactionCritique": "Vous avez renoncé avant d'écrire la dernière ligne ; reprenons depuis votre brouillon, une idée à la fois."
+  },
+  {
+    "studentId": "stu04",
+    "accueil": "J'ai bien écouté l'explication. Par contre, j'ai trois mots que je n'ai jamais vus : je les ai soulignés, tu peux me les donner avant de lire ?",
+    "sujets": [
+      {
+        "id": "stu04-s1",
+        "question": "Vous avez l'air hésitant sur ce chapitre d'histoire.",
+        "reponse": "J'ai compris l'histoire, mais les mots bizarres me freinent. Tu me les écris sur le coin du tableau avec un exemple ? Après je te raconte le chapitre avec mes mots.",
+        "suite": "J'écris trois mots et un exemple pour chacun. Yanis reformule le chapitre en quatre phrases, sans perdre les dates."
+      },
+      {
+        "id": "stu04-s2",
+        "question": "Je vais faire lire un texte à quelqu'un au hasard.",
+        "reponse": "Je préfère pas au hasard. Je lis correctement quand j'ai vu la page avant. Je te propose : je prépare ce soir et je passe après deux autres personnes, d'accord ?",
+        "suite": "J'accepte un passage préparé. Il s'entraîne avec sa sœur le soir et me demande le lendemain d'écouter seulement la première phrase, pour voir si le rythme tient."
+      },
+      {
+        "id": "stu04-s3",
+        "question": "L'énoncé de mathématiques est long. Que se passe-t-il pour vous ?",
+        "reponse": "Je sais calculer, mais je bute sur la phrase. Je peux te la lire à voix haute et tu me dis si j'ai bien séparé les deux informations ? Ensuite je fais le calcul.",
+        "suite": "Il lit l'énoncé, s'arrête au milieu et me demande de confirmer le sens d'un mot. Une fois le mot éclairci, il résout le problème seul."
+      },
+      {
+        "id": "stu04-s4",
+        "question": "Vous semblez plus à l'aise en fin de séance qu'au début.",
+        "reponse": "C'est vrai : au début, je découvre les mots. Tu peux m'envoyer la fiche de vocabulaire avant ? Je n'ai pas besoin d'une leçon différente, juste d'arriver avec les mots déjà vus.",
+        "suite": "J'envoie la fiche la veille. Le lendemain, Yanis me montre qu'il a ajouté deux mots de son côté et propose de les expliquer à un camarade."
+      }
+    ],
+    "reactionPositive": "Vous avez demandé le sens du mot au bon moment : vous avez ensuite retrouvé le fil du problème sans autre aide.",
+    "reactionCritique": "Vous avez sauté une information de l'énoncé ; reprenons la phrase à voix haute et séparons les deux données ensemble."
+  },
+  {
+    "studentId": "stu05",
+    "accueil": "Bonjour. J'ai apporté ma fiche des critères : je préfère savoir ce qui est attendu avant de commencer, même pour un petit exercice.",
+    "sujets": [
+      {
+        "id": "stu05-s1",
+        "question": "Je lance un contrôle blanc avec le minuteur affiché.",
+        "reponse": "Le minuteur me prend beaucoup de place. Je veux bien faire le contrôle, mais peux-tu le mettre dos à moi ou me prévenir quand il reste cinq minutes ? Je pars plus sereine.",
+        "suite": "Je tourne le minuteur vers le tableau. Léa coche les trois critères en haut de sa copie et commence sans regarder l'horloge."
+      },
+      {
+        "id": "stu05-s2",
+        "question": "J'ai besoin d'interroger quelqu'un aujourd'hui. Comment vous prévenir ?",
+        "reponse": "Je lève mon carton bleu quand je suis prête. Je préfère ça à un pointage : quand mon nom tombe sans que je l'attende, je perds ma réponse en une seconde.",
+        "suite": "Je respecte le carton. Elle le lève au deuxième exercice, répond en trois phrases et me redemande ensuite si elle peut refaire la dernière pour la rendre propre."
+      },
+      {
+        "id": "stu05-s3",
+        "question": "Qu'est-ce qui vous aiderait pour l'évaluation de jeudi ?",
+        "reponse": "Donne-moi la liste de ce qui sera corrigé. J'ai besoin de savoir si tu regardes la méthode ou seulement le résultat : je révise très différemment selon ça.",
+        "suite": "Je rédige une fiche de trois critères. Elle me demande d'y ajouter un exemple de réponse attendue, qu'elle recopie dans son carnet de réussites."
+      },
+      {
+        "id": "stu05-s4",
+        "question": "Je vais revenir sur les erreurs de la classe.",
+        "reponse": "Je préfère que tu me le dises à moi, après. Entendre mes erreurs lues devant les autres m'empêche d'écouter la suite. Je te promets que je reprends si tu me montres une chose à la fois.",
+        "suite": "Je la retiens deux minutes à l'écart. Elle note une seule correction, me demande de vérifier sa reformulation et repart travailler sans attendre la sonnerie."
+      }
+    ],
+    "reactionPositive": "Vous avez utilisé votre carton au moment choisi : votre réponse était claire, et j'ai vu que vous l'aviez préparée.",
+    "reactionCritique": "Vous vous êtes arrêtée dès que le minuteur a été affiché ; repartons de votre fiche de critères, sans chronomètre."
+  },
+  {
+    "studentId": "stu06",
+    "accueil": "Bonjour. Je te montre mon cahier : j'ai refait l'exemple de la semaine dernière. Je suis prêt si tu me donnes le nouveau exercice avec le même genre d'exemple.",
+    "sujets": [
+      {
+        "id": "stu06-s1",
+        "question": "Je vais vous expliquer la règle générale avant de donner un exercice.",
+        "reponse": "Je préfère le contraire. Montre-moi un exemple, je le refais avec toi, et après je peux essayer un autre nombre. Sans exemple, je ne sais pas par où prendre la règle.",
+        "suite": "Je commence par un exemple concret. Adam le refait en nommant chaque étape à voix haute, puis me demande de vérifier avant de changer le nombre."
+      },
+      {
+        "id": "stu06-s2",
+        "question": "L'exercice comporte quatre étapes sur deux pages.",
+        "reponse": "Je m'arrête souvent à la deuxième et je crois que j'ai fini. Tu peux me dire le nombre d'étapes et me laisser cocher au fur et à mesure ? Je te montre ma case à chaque fois.",
+        "suite": "Nous dessinons quatre cases. Il coche les deux premières, tourne la page et me demande de vérifier la troisième avant de continuer."
+      },
+      {
+        "id": "stu06-s3",
+        "question": "C'est la fin de matinée, vous semblez fatigué.",
+        "reponse": "Oui, là j'ai du mal à suivre les mots. Tu peux me donner deux exercices et une pause, plutôt qu'une grande feuille ? Je reviens après et je te montre ce que j'ai fait.",
+        "suite": "Je lui donne deux exercices et un temps de pause. Il revient, relit son premier résultat et me demande une vérification par reformulation, sans autre consigne."
+      },
+      {
+        "id": "stu06-s4",
+        "question": "Vous avez redit ma consigne autrement. Est-ce que c'était juste ?",
+        "reponse": "Je crois, mais dis-moi si j'ai oublié l'outil. Je redis : je prends la règle, je dessine, je vérifie avec le modèle. C'est bien ça ? Après je commence.",
+        "suite": "Je confirme les trois gestes. Il les exécute dans l'ordre et me tend son cahier pour que je voie le résultat avant de passer à l'exercice suivant."
+      }
+    ],
+    "reactionPositive": "Vous avez reformulé la consigne avec vos mots et vous avez montré l'exemple : vous étiez prêt à travailler seul.",
+    "reactionCritique": "Vous avez commencé la troisième étape sans vérifier la seconde ; revenons à votre case cochée et reprenons depuis là."
+  },
+  {
+    "studentId": "stu07",
+    "accueil": "Bonjour. Je vous ai écrit ma question sur un post-it, parce que je n'aime pas couper la parole. Je travaille mieux avec Sarah d'abord.",
+    "sujets": [
+      {
+        "id": "stu07-s1",
+        "question": "Je vais former des groupes pour le débat.",
+        "reponse": "Je veux bien être avec Sarah. On prépare notre idée à deux, ensuite je peux la dire au groupe si j'ai ma feuille. Sans ça, je reste en retrait et on croit que je n'ai rien à dire.",
+        "suite": "Je forme le binôme. Nour écrit deux phrases avec Sarah, puis demande que son tour soit annoncé avant de lire la seconde."
+      },
+      {
+        "id": "stu07-s2",
+        "question": "Vous ne prenez pas la parole pendant les échanges.",
+        "reponse": "Je l'ai noté ici. Je te le tends. Je préfère que ce soit toi qui le lises au moment du débat, sinon ma voix ne porte pas assez. Je ne refuse pas de participer, je choisis l'écrit.",
+        "suite": "Je lis le post-it à voix haute en donnant son nom. Elle complète oralement une phrase, puis reprend son carnet pour la suite."
+      },
+      {
+        "id": "stu07-s3",
+        "question": "Je vais demander une présentation sans prévenir personne.",
+        "reponse": "Donne-moi ma feuille avec les mots et trente secondes. Je peux présenter assise avec Sarah à côté. Si je dois improviser debout devant tout le monde, je vais abréger et perdre mon propos.",
+        "suite": "Nous convenons d'une présentation en duo. Elle lit sa partie jusqu'au bout et me demande ensuite de noter une question qu'elle n'a pas osé poser."
+      },
+      {
+        "id": "stu07-s4",
+        "question": "Le groupe change de composition chaque séance. Comment entrer dans l'échange ?",
+        "reponse": "Je ne sais pas à qui m'adresser. Je propose qu'on écrive les rôles sur une feuille, même pour une séance. Comme ça je sais qui écoute et quand je parle.",
+        "suite": "Le groupe écrit trois rôles. Nour choisit « relevé des décisions » et demande à son voisin de l'appeler quand le tour arrive."
+      }
+    ],
+    "reactionPositive": "Votre post-it a été lu au bon moment : votre idée a retenu l'attention du groupe, et vous l'avez complétée oralement.",
+    "reactionCritique": "Le groupe a enchaîné sans vous laisser de tour ; je rétablis le tour de parole et je relis votre note avant de continuer."
+  },
+  {
+    "studentId": "stu08",
+    "accueil": "J'ai mon ordinateur et mon plan numéroté. Je préfère taper directement : j'ai vérifié à la maison que c'était plus lisible pour moi.",
+    "sujets": [
+      {
+        "id": "stu08-s1",
+        "question": "Il faut prendre des notes pendant l'explication.",
+        "reponse": "Je tape plus vite que je n'écris. Tu peux me laisser le clavier et me passer ton plan après ? Je vais compléter mes numéros, comme ça je ne perds pas le début en voulant finir la ligne.",
+        "suite": "Je lui laisse le clavier. Il numérote ses notes, puis me demande de vérifier qu'il n'a pas sauté le deuxième point."
+      },
+      {
+        "id": "stu08-s2",
+        "question": "Pour le travail pratique, il faut découper et assembler les pièces.",
+        "reponse": "J'ai compris le principe, mais mes doigts résistent. Je propose : Lucas découpe, je tiens la règle et je fais le schéma monté. On vérifie ensemble que l'ensemble tient.",
+        "suite": "Le binôme se répartit les gestes. Théo dessine le montage, repère une pièce mal placée et demande à Lucas de la repositionner."
+      },
+      {
+        "id": "stu08-s3",
+        "question": "Je change le schéma au tableau pendant que vous écrivez.",
+        "reponse": "Je photographie à la fin seulement si tu me le dis. Je préfère agrandir ensuite sur ma tablette plutôt que recopier en petit. Je te montre ce que j'ai capté pour que tu vérifies.",
+        "suite": "J'annonce la photo. Il agrandit le schéma, me signale une flèche peu nette et la redessine lui-même sur son document."
+      },
+      {
+        "id": "stu08-s4",
+        "question": "Votre production est très propre, mais les explications sont courtes.",
+        "reponse": "C'est vrai, j'ai optimisé la copie. Je propose de garder le schéma et de dicter trois phrases d'explication sous le graphique. Tu me dis si une phrase manque de précision.",
+        "suite": "Il dicte trois phrases. Je lui demande de préciser la deuxième ; il la réécrit directement sur l'ordinateur et me relit la version finale."
+      }
+    ],
+    "reactionPositive": "Votre plan numéroté a rendu votre copie lisible et vous a laissé du temps pour réfléchir au contenu.",
+    "reactionCritique": "Vous avez passé l'essentiel du temps à recopier le schéma ; prenez la version numérique et concentrons-nous sur les explications."
+  },
+  {
+    "studentId": "stu09",
+    "accueil": "Je me suis placée face à vous. Je lis sur les lèvres : si vous parlez en écrivant au tableau, je perds l'explication. Je vous le dis tout de suite, sans méchanceté.",
+    "sujets": [
+      {
+        "id": "stu09-s1",
+        "question": "Je vais expliquer en écrivant au tableau.",
+        "reponse": "Tourne-toi vers moi quand tu parles, s'il te plaît. Je lis très bien le texte, mais j'ai besoin de voir ta bouche pour l'explication. Après je te redis ce que j'ai compris.",
+        "suite": "Je me tourne vers la classe. Sofia reformule l'explication en deux phrases et me demande de confirmer un mot qu'elle n'a pas saisi."
+      },
+      {
+        "id": "stu09-s2",
+        "question": "Nous allons regarder une vidéo de cinq minutes.",
+        "reponse": "Je peux regarder si les sous-titres sont là. Sinon je ne capte que les images. Je te propose de me prêter le fichier et je regarde avec les sous-titres avant le cours suivant.",
+        "suite": "Je vérifie les sous-titres avec elle. Elle note deux mots nouveaux et me demande de les écrire au tableau pour le reste de la classe."
+      },
+      {
+        "id": "stu09-s3",
+        "question": "La discussion s'anime, plusieurs personnes parlent.",
+        "reponse": "Je ne sais pas à qui je réponds quand les voix se croisent. Je propose qu'on lève la main, un seul à la fois. Je ne demande pas qu'on parle plus fort, je demande qu'on parle l'un après l'autre.",
+        "suite": "Le groupe adopte le tour de parole. Sofia intervient une fois, puis me demande d'écrire sa contribution au tableau pour que personne ne la manque."
+      },
+      {
+        "id": "stu09-s4",
+        "question": "C'est la fin de séance, que retenez-vous ?",
+        "reponse": "J'ai bien suivi le début. Je veux le récapitulatif écrit que tu nous promets : je le relis ce soir et je te dis demain ce qui m'a échappé. C'est plus efficace que de me répéter plus fort.",
+        "suite": "J'envoie le récapitulatif. Le lendemain, elle me montre une ligne qu'elle a comprise autrement et propose d'en discuter deux minutes avant le cours."
+      }
+    ],
+    "reactionPositive": "Vous avez demandé un tour de parole unique : votre intervention a été entendue par tout le groupe, sans qu'on ait eu besoin de crier.",
+    "reactionCritique": "Vous avez quitté l'échange quand les voix se sont croisées ; je rétablis un seul intervenant à la fois et je reviens vers vous."
+  },
+  {
+    "studentId": "stu10",
+    "accueil": "J'ai pris ma feuille. Je sais que je commence par le plus court, c'est ma méthode. Je te préviens : si tu me montres ma copie devant les autres, je perd le fil.",
+    "sujets": [
+      {
+        "id": "stu10-s1",
+        "question": "Voici une feuille de six exercices.",
+        "reponse": "Je ne pars pas d'un bloc de six. Donne-moi le premier, le tout petit. Je le fais, je coche, et après je regarde le deuxième. Si tu me laisses choisir l'ordre, je commence.",
+        "suite": "Je l'autorise à choisir l'ordre. Il fait le premier exercice en deux minutes, coche sa ligne et me demande de vérifier le deuxième avant de continuer."
+      },
+      {
+        "id": "stu10-s2",
+        "question": "Je vais projeter quelques copies pour la correction.",
+        "reponse": "Pas la mienne, s'il te plaît. Je sais que tu veux montrer une erreur utile, mais moi je n'écoute plus après. Dis-moi après, rien qu'à moi, et je reprends ma copie avec toi.",
+        "suite": "Je respecte sa demande. Après la correction, je lui montre une ligne en privé. Il relit, corrige une opération et me demande de ne pas en parler au groupe."
+      },
+      {
+        "id": "stu10-s3",
+        "question": "Qu'est-ce qui vous a aidé depuis le début de l'année ?",
+        "reponse": "Mon carnet de réussites. Je l'ai commencé après un entretien avec le PP. Je n'ai pas besoin qu'on me dise que je suis doué, j'ai besoin de voir que j'ai fait quatre exercices aujourd'hui.",
+        "suite": "Il me montre quatre cases cochées. Je lui demande laquelle il a trouvée la plus difficile ; il désigne la troisième et propose de recommencer celle-là demain."
+      },
+      {
+        "id": "stu10-s4",
+        "question": "Les autres comparent leurs notes à la sortie.",
+        "reponse": "Ça me refroidit. Je préfère comparer ma feuille d'hier à ma feuille d'aujourd'hui. Tu peux me donner un seul chiffre à regarder, par exemple le nombre d'exercices commencés ?",
+        "suite": "Nous choisissons cet indicateur. Gabriel note le nombre du jour sur son carnet et me demande de le laisser tranquille pendant la comparaison des notes."
+      }
+    ],
+    "reactionPositive": "Vous avez choisi votre premier exercice et vous avez continué jusqu'au quatrième : c'est votre progression à vous, pas celle du voisin.",
+    "reactionCritique": "Vous avez posé le crayon dès que la feuille est arrivée ; choisissons ensemble le premier exercice, le plus court, et reprenons là."
+  },
+  {
+    "studentId": "stu11",
+    "accueil": "Bonjour. J'ai mon classeur avec les mots et les dessins. Quand tu expliques, je comprends mieux si tu montres l'objet en même temps.",
+    "sujets": [
+      {
+        "id": "stu11-s1",
+        "question": "J'ai dit : « on va faire un petit tour et puis on attaque ». Vous avez compris ?",
+        "reponse": "J'ai compris « faire un tour ». Je ne sais pas ce que tu voulais dire par « attaquer ». Tu peux le dire autrement et me montrer la première page ? Je note le mot dans mon classeur.",
+        "suite": "Je reformule sans image. Aya dessine une flèche vers la page concernée et me demande si « commencer » serait plus clair pour tout le monde."
+      },
+      {
+        "id": "stu11-s2",
+        "question": "Comment je pourrais vous aider à suivre le vocabulaire ?",
+        "reponse": "Écris les trois mots au tableau avant le cours, avec un petit dessin. Je les recopie dans mon classeur. Quand je les vois, je suis le raisonnement beaucoup plus vite.",
+        "suite": "J'écris les mots la veille. Le lendemain, Aya montre son dessin pour le mot « évolution » et demande à sa voisine si l'image est juste."
+      },
+      {
+        "id": "stu11-s3",
+        "question": "La consigne est longue, je la donne d'une traite.",
+        "reponse": "Tu peux la découper lentement ? Je perds le milieu quand les phrases s'enchaînent. Je redis chaque morceau avec mon doigt posé sur l'objet, comme ça je vérifie en même temps.",
+        "suite": "Je découpe la consigne en trois gestes. Elle les redit un par un en montrant le matériel, puis me demande de confirmer le deuxième avant de commencer."
+      },
+      {
+        "id": "stu11-s4",
+        "question": "Je vais changer les binômes pour ce travail.",
+        "reponse": "Je veux bien, mais je voudrais garder Lina pour les consignes compliquées. On a trouvé un rythme qui me laisse le temps de chercher le mot. Après, je peux expliquer au nouveau groupe.",
+        "suite": "Je maintiens le binôme. Elle travaille avec Lina, puis me propose de présenter leur méthode du glossaire aux autres élèves."
+      }
+    ],
+    "reactionPositive": "Vous avez demandé une image pour le mot nouveau : le reste de la classe s'en est servi aussi pour suivre l'explication.",
+    "reactionCritique": "Vous avez quitté la consigne au milieu ; reprenons depuis votre classeur et montrez-moi l'objet dont je parle."
+  },
+  {
+    "studentId": "stu12",
+    "accueil": "J'ai mon emploi du temps et mon carnet des changements. Rien n'a bougé depuis ce matin ? J'aime bien vérifier avant d'ouvrir mon cahier.",
+    "sujets": [
+      {
+        "id": "stu12-s1",
+        "question": "Le professeur de mathématiques est remplacé, la séance est différente.",
+        "reponse": "Attends. Je note dans mon carnet : heure, nouvelle matière, nouveau déroulé. Tu peux me donner l'ordre exact ? Quand je l'ai écrit, je peux commencer. Sinon je reste sur l'ancien programme.",
+        "suite": "Je dicte l'ordre. Hugo l'inscrit, raye l'ancienne ligne et me demande de vérifier une dernière fois avant de poser son crayon."
+      },
+      {
+        "id": "stu12-s2",
+        "question": "Vous regardez souvent votre carnet pendant la séance.",
+        "reponse": "C'est mon repère. Je ne regarde pas ailleurs, je vérifie où j'en suis. Je peux te montrer : là, c'est l'étape deux. Je préfère que tu me préviennes quand tu passes à la trois.",
+        "suite": "Je l'avise à chaque changement d'étape. Il coche la case, range son carnet et me demande de ne pas changer l'ordre une fois commencé."
+      },
+      {
+        "id": "stu12-s3",
+        "question": "La cantine est bruyante et très éclairée aujourd'hui.",
+        "reponse": "Je mange vite pour sortir. Je préfère la place près de la porte, vers le mur. Je ne demande pas une autre salle, juste de ne pas être sous les néons au milieu de la table.",
+        "suite": "Je lui propose cette place. Il reste assis plus longtemps et me dit ensuite qu'il a entendu une conversation pour une fois."
+      },
+      {
+        "id": "stu12-s4",
+        "question": "Pendant le travail pratique, je modifie la consigne en cours de route.",
+        "reponse": "J'ai continué la première. Je te montre : j'ai fait les deux premières étapes comme au début. Tu peux écrire la nouvelle au tableau et rayer l'ancienne ? Comme ça je sais que c'est vraiment changé.",
+        "suite": "J'écris la nouvelle consigne et je raye l'ancienne devant lui. Il reprend à l'étape deux, puis me demande de confirmer qu'il n'y aura pas d'autre changement."
+      }
+    ],
+    "reactionPositive": "Vous avez noté le changement dans votre carnet avant de commencer : vous avez suivi la nouvelle séance sans vous arrêter.",
+    "reactionCritique": "Vous avez continué la première consigne après l'annonce du changement ; je l'efface au tableau et je vous montre la nouvelle étape écrite."
+  },
+  {
+    "studentId": "stu13",
+    "accueil": "Salut ! Je suis partante pour le groupe. Je mets mon jeton au milieu : comme ça tu vois quand c'est mon tour, et je note mon idée avant de la lancer.",
+    "sujets": [
+      {
+        "id": "stu13-s1",
+        "question": "Le débat commence, tout le monde parle en même temps.",
+        "reponse": "Attends, je note. Je pose mon jeton. Quand tu pointes le jeton, je dis mon idée et je me tais après. Je coupe la parole sans le faire exprès, alors aide-moi avec le jeton.",
+        "suite": "Le groupe suit la règle du jeton. Manon attend son tour, dit son idée, puis me demande de rappeler le tour suivant à sa place."
+      },
+      {
+        "id": "stu13-s2",
+        "question": "J'ai une remarque sur votre dernière production.",
+        "reponse": "Dis-la-moi après le cours, rien qu'à moi. Quand tu la dis devant tout le monde, je l'entends comme si j'étais nulle et je ne relis plus rien. En privé, je reprends tout de suite.",
+        "suite": "Je la garde après la séance. Elle écoute, me demande de préciser un point et réécrit deux lignes sur-le-champ."
+      },
+      {
+        "id": "stu13-s3",
+        "question": "Il faut rédiger un texte de dix lignes.",
+        "reponse": "Dix lignes sans plan, je m'arrête à trois. Je te propose un cadre avec trois titres : situation, action, conséquence. Je remplis les mots-clés d'abord et je développe après.",
+        "suite": "Nous dessinons le cadre. Elle remplit les trois cases, puis me demande de vérifier qu'elle n'a pas mis la conséquence avant l'action."
+      },
+      {
+        "id": "stu13-s4",
+        "question": "On organise une sortie, il faut des responsables.",
+        "reponse": "Mets-moi aux invitations et au rappel des horaires. J'aime bien avoir un rôle écrit. Je préviens les autres la veille, et je te demande de vérifier mon message avant que je l'envoie.",
+        "suite": "Je lui confie le rôle. Elle rédige le message, me le montre et corrige elle-même l'heure après une vérification avec l'emploi du temps."
+      }
+    ],
+    "reactionPositive": "Vous avez attendu le jeton et votre idée a été retenue par le groupe : le cadre vous a aidée à la formuler.",
+    "reactionCritique": "Vous avez coupé la parole à deux reprises ; reposez le jeton au centre et reprenons le tour depuis le début."
+  },
+  {
+    "studentId": "stu14",
+    "accueil": "J'ai ouvert le document agrandi sur ma tablette. Il me manque juste la description de ce que vous écrivez au tableau : je suis le raisonnement, pas la copie.",
+    "sujets": [
+      {
+        "id": "stu14-s1",
+        "question": "Je viens de distribuer un document imprimé en petit.",
+        "reponse": "Tu peux me l'envoyer en PDF ? Je l'agrandis moi-même et je lis les légendes. Sur le papier, j'ai compris le sujet mais pas les détails, et ce sont les détails qui servent à la réponse.",
+        "suite": "J'envoie le fichier. Il agrandit la légende, relit le graphique et me demande de confirmer une unité avant de répondre."
+      },
+      {
+        "id": "stu14-s2",
+        "question": "Je dessine une chaîne de causes au tableau.",
+        "reponse": "Décris-moi la flèche et le mot qui est au bout. Je te redis ce que j'ai suivi : la cause est à gauche, l'effet à droite, c'est bien ça ? Je préfère une phrase à un agrandissement approximatif.",
+        "suite": "Je décris chaque flèche. Élias reformule la chaîne, puis me demande d'ajouter une précision sur la dernière relation."
+      },
+      {
+        "id": "stu14-s3",
+        "question": "On change de salle dans cinq minutes.",
+        "reponse": "Le couloir est encombré. Je préfère partir deux minutes avant avec l'aide qui passe dans mon cas, ou attendre que le flux soit passé. Je ne veux pas être poussé en arrivant.",
+        "suite": "Nous choisissons le départ anticipé. Il arrive avant les autres, place son matériel et me signale qu'il a pu lire l'étiquette de la porte cette fois."
+      },
+      {
+        "id": "stu14-s4",
+        "question": "Votre graphique est correct, mais il manque une explication.",
+        "reponse": "Je l'avais préparée à l'oral. Je peux la dicter et tu me dis si le lien entre les deux courbes est clair ? Je relirai ensuite sur mon écran, en grand.",
+        "suite": "Il dicte trois phrases. Je lui demande de préciser la deuxième ; il la réécrit sur sa tablette et me relit la version corrigée."
+      }
+    ],
+    "reactionPositive": "Votre description du schéma était exacte et elle a aidé le voisinage à vérifier sa propre copie.",
+    "reactionCritique": "Vous avez attendu la fin pour signaler que le document était illisible ; dites-le dès la distribution, je vous passe la version numérique."
+  },
+  {
+    "studentId": "stu15",
+    "accueil": "J'ai apporté mon crayon et mon brouillon. Je préfère commencer par le dessin : si tu me donnes le premier mot, la phrase vient après.",
+    "sujets": [
+      {
+        "id": "stu15-s1",
+        "question": "Écrivez un texte sur ce que vous avez observé.",
+        "reponse": "« Ce que vous voulez », c'est trop grand pour moi. Dis-moi : trois phrases sur une plante, avec le nom, la couleur et un endroit. Je pars de là et j'efface moins.",
+        "suite": "Je donne les trois repères. Elle dessine la plante, écrit une phrase par repère et me demande de ne pas regarder pendant qu'elle écrit."
+      },
+      {
+        "id": "stu15-s2",
+        "question": "Vous effacez beaucoup. Qu'est-ce qui vous aiderait ?",
+        "reponse": "Écris « brouillon » en haut de ma feuille, avec un trait en dessous. Quand c'est marqué, je m'autorise à rater la première phrase. J'ai besoin de voir que ce n'est pas encore la copie finale.",
+        "suite": "J'écris le mot en haut. Elle écrit une première version bizarre, la garde, puis en écrit une deuxième en dessous sans rien effacer."
+      },
+      {
+        "id": "stu15-s3",
+        "question": "J'ai cinq remarques à faire sur votre texte.",
+        "reponse": "Une seule, s'il te plaît. Choisis la plus importante pour toi, je la reprends et je te montre. Si tu m'en donnes cinq, je ne sais plus par quoi commencer et je déchire la feuille.",
+        "suite": "Je choisis la reprise de la deuxième phrase. Elle la réécrit deux fois, me demande de comparer et garde la version qui sonne le mieux."
+      },
+      {
+        "id": "stu15-s4",
+        "question": "Vous pourriez lire votre poème à la classe ?",
+        "reponse": "Je préfère le laisser sur la table. Je peux le lire à toi, tout bas, avant la sonnerie. Je ne veux pas qu'on me regarde quand je cherche le mot suivant.",
+        "suite": "Je m'assois à côté d'elle. Elle lit jusqu'au bout, s'arrête sur un mot, me regarde et le relit une deuxième fois d'elle-même."
+      }
+    ],
+    "reactionPositive": "Vous avez gardé votre brouillon et écrit une version finale en dessous : on voit maintenant votre chemin de travail.",
+    "reactionCritique": "Vous avez effacé avant d'avoir écrit une phrase ; reprenons le dessin et posons le premier mot ensemble."
+  },
+  {
+    "studentId": "stu16",
+    "accueil": "J'ai ma liste dans le cartable. Je photographie toujours le tableau : comme ça, même si j'oublie le numéro de la page, je peux vérifier.",
+    "sujets": [
+      {
+        "id": "stu16-s1",
+        "question": "Je donne la consigne : trois étapes, une seule fois.",
+        "reponse": "J'ai la une et la trois. Je perds toujours celle du milieu. Tu peux me la redire juste celle-là et la pointer sur ma liste ? Je coche après, devant toi.",
+        "suite": "Je lui redis la deuxième étape. Il la coche, me montre la ligne et me demande de vérifier qu'il n'en manque pas une quatrième."
+      },
+      {
+        "id": "stu16-s2",
+        "question": "Il y a un devoir à noter pour demain.",
+        "reponse": "Je photographie le tableau à la fin, pas pendant. Je te montre la photo : dis-moi si le numéro d'exercice est net. J'ai déjà oublié la page la semaine dernière.",
+        "suite": "Je regarde la photo avec lui. Il agrandit le numéro, l'ajoute à sa liste et me demande d'attendre qu'il ait coché avant de fermer la séance."
+      },
+      {
+        "id": "stu16-s3",
+        "question": "Votre liste, c'est beaucoup de cases. Vous l'utilisez vraiment ?",
+        "reponse": "Oui, mais elle est à moi. Je l'ai faite avec ma sœur. Je ne veux pas que tu la refasses à ma place : tu peux juste me demander de la lire à voix haute avant que je parte.",
+        "suite": "Je lui demande de la lire. Il énumère cinq cases, s'arrête à la quatrième et court la chercher dans son casier avant la sonnerie."
+      },
+      {
+        "id": "stu16-s4",
+        "question": "Vous êtes arrivé avec le mauvais cahier après le changement de salle.",
+        "reponse": "J'ai suivi le couloir mais pas la consigne. Je propose : tu me dis le nom de la matière, je regarde ma liste avant de sortir. Je te montre mon cahier à la porte, comme ça on vérifie en deux secondes.",
+        "suite": "Nous appliquons la vérification à la porte. Il sort son cahier, le compare à la liste et me remercie de l'avoir laissé chercher lui-même."
+      }
+    ],
+    "reactionPositive": "Vous avez vérifié votre liste avant de partir : c'est votre outil, et il a fonctionné sans rappel de ma part.",
+    "reactionCritique": "Vous êtes parti sans vérifier la page notée ; reprenez votre liste et montrez-moi la case concernée avant de ranger le cartable."
+  },
+  {
+    "studentId": "stu17",
+    "accueil": "Bonjour. J'ai préparé la grille de résultats de la séance dernière. J'ai une question : quand on travaille à trois, où sont écrits les rôles ? Je les lis mieux que je ne les devine.",
+    "sujets": [
+      {
+        "id": "stu17-s1",
+        "question": "Les groupes se forment, les rôles se décident à l'oral.",
+        "reponse": "Écris les rôles sur la feuille. Sans ça, je ne sais pas si je dois préparer le matériel ou remplir le tableau. Je peux écrire les trois lignes moi-même, tu vérifies après.",
+        "suite": "Camille écrit les rôles. Il choisit la grille, demande à son voisin de confirmer qui tient les objets et commence sans chevaucher le travail d'un autre."
+      },
+      {
+        "id": "stu17-s2",
+        "question": "J'ai dit en plaisantant que le groupe « couchait sur le papier ». Vous avez cessé d'écrire.",
+        "reponse": "Je n'ai pas compris si c'était sérieux. Quand tu veux dire le contraire de ce que tu dis, écris-le ou dis-le autrement. Je reprends si tu me confirms que je dois continuer.",
+        "suite": "Je précise la phrase. Il note « continuer à écrire » dans sa marge et me demande d'éviter les expressions à double sens pendant le travail pratique."
+      },
+      {
+        "id": "stu17-s3",
+        "question": "Les manipulations commencent, la salle devient bruyante.",
+        "reponse": "Je mets mes protections et je préviens : je continue la grille pendant deux minutes, puis je manipule quand le bruit baisse. Je ne veux pas interrompre le groupe, je veux juste savoir quand c'est mon tour de geste.",
+        "suite": "Le groupe décale sa manipulation. Camille remplit deux colonnes, puis demande à son voisin de l'appeler quand la paupière est prête."
+      },
+      {
+        "id": "stu17-s4",
+        "question": "Votre grille est très complète, mais les commentaires manquent.",
+        "reponse": "Je proposerai trois colonnes : observation, critère, incertitude. Comme ça je n'invente pas d'explication. Tu me dis si cette structure convient avant que je recopie tout le tableau.",
+        "suite": "J'accepte la structure. Il recopie les trois colonnes et me montre une case « incertitude » qu'il a laissée vide exprès, pour en discuter avec le groupe."
+      }
+    ],
+    "reactionPositive": "Votre grille a évité au groupe de refaire deux fois la même manipulation : les rôles écrits ont rendu le travail plus clair pour tous.",
+    "reactionCritique": "Vous avez repris la partie d'un camarade sans que le rôle soit écrit ; arrêtons deux minutes et posons les trois rôles sur la feuille."
+  },
+  {
+    "studentId": "stu18",
+    "accueil": "J'ai choisi mon passage, je l'ai surligné et je l'ai travaillé avec Anaïs. Je préviens : je plaisante facilement, mais j'ai vraiment besoin de mes deux minutes avant de lire.",
+    "sujets": [
+      {
+        "id": "stu18-s1",
+        "question": "Je tire au sort le passage que chacun va lire.",
+        "reponse": "Pas pour moi, si tu veux bien. Je lis correctement ce que j'ai préparé. Donne-moi le même passage qu'hier soir et je te montre que je peux le lire sans tricher avec une fin inventée.",
+        "suite": "Je respecte son choix. Elle lit son passage, s'arrête au milieu, reprend et me demande de ne pas regarder le minuteur pendant qu'elle cherche un mot."
+      },
+      {
+        "id": "stu18-s2",
+        "question": "Vous proposez de répéter avec Anaïs avant la classe entière.",
+        "reponse": "Oui. On lit à deux, chacun un personnage. Quand j'ai entendu ma voix une fois, je ne saute plus la fin. Je te demande juste d'être là pour la deuxième répétition, pas pour la première.",
+        "suite": "Je viens à la deuxième répétition. Rachel corrige elle-même une hésitation et me demande d'écouter uniquement le dernier vers."
+      },
+      {
+        "id": "stu18-s3",
+        "question": "Le chronomètre est lancé pour la lecture.",
+        "reponse": "Je blague pour cacher que je stresse, mais là le compteur me fait inventer une fin. Je préfère qu'on me demande de lire jusqu'à la page, pas avant la sonnerie. Je relis si tu me laisses le temps.",
+        "suite": "Je retire le chronomètre. Elle relit la phrase difficile, rit d'elle-même et demande à Anaïs de lire la suivante avec elle."
+      },
+      {
+        "id": "stu18-s4",
+        "question": "J'ai noté deux erreurs de prononciation sur votre lecture.",
+        "reponse": "Corrige-moi le sens d'abord. Je veux savoir si j'ai bien compris la scène ; les sons, je les reprendrai après. Si tu commences par les sons, je répondrai encore par une vanne et je ne dirai plus rien.",
+        "suite": "Je commence par le sens. Elle confirme l'intention du personnage, puis me demande de lui montrer un seul son à corriger pour la deuxième lecture."
+      }
+    ],
+    "reactionPositive": "Vous avez choisi votre passage et vous l'avez lu jusqu'au bout avec Anaïs : la préparation a porté ses fruits.",
+    "reactionCritique": "Vous avez plaisanté puis vous êtes tue quand le chronomètre tournait ; reprenons sans minuteur, à votre rythme."
+  },
+  {
+    "studentId": "stu19",
+    "accueil": "Prof, je peux me lever pour dessiner l'étape suivante ? Quand je reste assis trop longtemps, mon schéma devient une bande dessinée et je n'écoute plus.",
+    "sujets": [
+      {
+        "id": "stu19-s1",
+        "question": "Je commence une explication de quinze minutes.",
+        "reponse": "Je peux rester debout au bout du rang et dessiner au tableau volant ? Je ne pars pas, je suis mieux quand mon crayon bouge. Je te redis l'étape d'après pour te prouver que j'écoute.",
+        "suite": "Je l'autorise à se placer au tableau volant. Il dessine deux flèches et me demande de vérifier qu'il a bien mis la seconde après la première."
+      },
+      {
+        "id": "stu19-s2",
+        "question": "Il faut découper et coller les pièces du circuit.",
+        "reponse": "J'abîme les bords. Je propose : tu me donnes les pièces déjà coupées, je fais le plan du montage et Lucas colle. Je vérifie après que les fils vont au bon endroit.",
+        "suite": "Je lui fournis les pièces prêtes. Il dessine le plan, repère une inversion et demande à Lucas de déplacer un fil avant de coller."
+      },
+      {
+        "id": "stu19-s3",
+        "question": "Votre rôle dans le groupe n'est pas très clair.",
+        "reponse": "Mets « responsable du schéma » sur la feuille. Je dessine ce qu'on a décidé et j'écris la légende en dessous. Je ne veux pas seulement agiter le crayon, je veux que ça serve à tout le monde.",
+        "suite": "Le groupe inscrit le rôle. Louis demande une phrase de légende à chaque membre et me montre le schéma terminé avant la fin de séance."
+      },
+      {
+        "id": "stu19-s4",
+        "question": "Votre copie est illisible sur la dernière phrase.",
+        "reponse": "J'ai accéléré pour finir. Je te la relis à voix haute et je la réécris en deux fois, avec une pause entre les deux. Tu me dis si le sens est bon, je m'occupe de la forme après.",
+        "suite": "Il relit la phrase, s'arrête et la réécrit plus lentement. Il me demande de ne corriger que le sens, puis recopie une version propre en dessous."
+      }
+    ],
+    "reactionPositive": "Votre schéma a servi de repère à tout le groupe : le rôle de responsable du schéma était une bonne idée.",
+    "reactionCritique": "Vous avez dessiné dans la marge au lieu de noter la consigne ; reprenez la flèche sur le tableau et recopiez-la avant de continuer."
+  },
+  {
+    "studentId": "stu20",
+    "accueil": "Bonjour. Je te préviens : j'ai beaucoup d'idées à l'oral, mais dès que je dois les mettre en page, elles se dispersent. J'ai apporté ma grille de mots-clés et mon outil de dictée.",
+    "sujets": [
+      {
+        "id": "stu20-s1",
+        "question": "Il faut rendre une page d'argumentation.",
+        "reponse": "Je peux dicter mon texte et le relire après ? Quand j'écris à la main, mes phrases s'emmêlent. Tu écoutes d'abord mon idée, et après tu me dis si la forme tient.",
+        "suite": "Je l'écoute dicter un premier paragraphe. Elle s'arrête, me demande si l'argument est clair, puis corrige elle-même une phrase sur l'écran."
+      },
+      {
+        "id": "stu20-s2",
+        "question": "Comment vous aider à commencer sans rien perdre ?",
+        "reponse": "Avec mes trois mots-clés. Je les écris en haut : argument, exemple, conclusion. Je remplis la grille avant la rédaction. Je te la montre, tu me dis si un mot manque, et je continue toute seule.",
+        "suite": "Je regarde la grille. Elle ajoute un quatrième mot « contre-argument » de son côté et me demande si elle peut l'intégrer dans sa page."
+      },
+      {
+        "id": "stu20-s3",
+        "question": "J'ai signalé sept fautes sur votre copie.",
+        "reponse": "Sept, je ne sais pas quoi reprendre. Choisis une règle, une seule. Je corrige cette règle partout dans mon texte et je te le remontre. Après, on verra la suivante si tu veux.",
+        "suite": "Nous choisissons l'accord du verbe. Elle reprend trois phrases, me les relit et me demande de ne pas toucher au reste pour l'instant."
+      },
+      {
+        "id": "stu20-s4",
+        "question": "Vous étiez très brillante à l'oral tout à l'heure, moins à l'écrit.",
+        "reponse": "C'est le même fond, mais il change de route. Tu veux que je te montre ? Je dis mon argument en une phrase, je le mets dans la grille, et tu vois où il passe dans le texte. Comme ça on ne perd pas mon idée.",
+        "suite": "Elle reformule son argument oral en une ligne, le place dans la grille et me demande de vérifier qu'il est bien développé dans sa conclusion."
+      }
+    ],
+    "reactionPositive": "Votre grille a gardé votre argument jusqu'à la conclusion : votre voix orale se retrouve dans le texte écrit.",
+    "reactionCritique": "Vous avez écrit tout le paragraphe d'un coup sans plan ; reprenons vos trois mots-clés et reconstruisons la phrase d'argument ensemble."
+  }
+]

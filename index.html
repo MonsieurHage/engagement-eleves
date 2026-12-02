@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#16202e" />
+    <meta name="description" content="ENGAGEMENT DES ÉLÈVES — Concrètement, comment fait-on ? Serious game de formation professionnelle sur l'engagement des élèves à besoins éducatifs particuliers. MIN Neurosciences CAPPEI, IFP d'Arras." />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./assets/icons/icon-192.png" type="image/png" />
+    <link rel="apple-touch-icon" href="./assets/icons/icon-192.png" />
+    <title>ENGAGEMENT DES ÉLÈVES — Concrètement, comment fait-on ?</title>
+    <style>
+      :root { color-scheme: dark; }
+      html, body { margin: 0; padding: 0; height: 100%; background: #0a1018; overflow: hidden; }
+      #boot-message {
+        position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+        color: #e9c98a; font: 14px "Segoe UI", sans-serif; letter-spacing: 1px; text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="game"><div id="boot-message">CHARGEMENT D’ENGAGEMENT DES ÉLÈVES…</div></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "salles": [
+    {
+      "id": "ulis",
+      "titre": "Salle de regroupement ULIS",
+      "sousTitre": "Un appui, pas une classe de substitution",
+      "description": "La salle de regroupement de l'ULIS est un espace de travail du dispositif ULIS, pas une classe de substitution. Les élèves y viennent pour des temps identifiés — reprise d'une notion, projet de groupe, aide méthodologique, régulation — tout en restant inscrits dans leur classe de référence. Les modalités sont préparées en concertation avec le coordonnateur ULIS, les enseignants de classe ordinaire, l'AESH et l'enseignant référent, puis inscrites dans le PPS lorsque la situation le nécessite. La salle n'accueille donc pas nécessairement les mêmes élèves en continu : sa configuration, son emploi du temps et les adaptations restent évolutifs et sont réinterrogés régulièrement.",
+      "ambience": "Tables modulables, coin regroupement, emploi du temps visuel, tableau des étapes, armoire de matériel adapté et affiches de régulation.",
+      "definition": {
+        "essentiel": "La salle de regroupement ULIS est un espace de travail du dispositif ULIS. Elle ne remplace pas la classe de référence : elle accueille des élèves orientés vers le dispositif, pour des temps ciblés définis dans leur PPS.",
+        "ceNestPas": [
+          "Une classe séparée où l'élève passerait la majorité de son temps.",
+          "Un lieu de punition, de mise à l'écart ou de « remise en état ».",
+          "Un espace réservé à un profil d'élève ou à un diagnostic.",
+          "Un substitut aux adaptations et à la différenciation conduites en classe ordinaire."
+        ],
+        "sections": [
+          {
+            "titre": "Qui est accueilli, et sur quelle base ?",
+            "texte": "Des élèves dont la situation de handicap a été reconnue par la MDPH et qui sont orientés vers l'ULIS par la CDAPH. Chaque élève reste inscrit dans une classe de référence ; son PPS précise les temps en ULIS, les adaptations et les accompagnements."
+          },
+          {
+            "titre": "À quoi servent les temps de regroupement ?",
+            "texte": "Reprendre une notion, consolider une méthode, travailler en petit groupe, préparer une évaluation ou un projet, apprendre à demander de l'aide, s'entraîner à réguler une émotion. Ces temps ne se substituent pas aux séances en classe : ils sont articulés avec elles."
+          },
+          {
+            "titre": "Comment se décident les modalités ?",
+            "texte": "En concertation avec le coordonnateur ULIS, les enseignants de classe ordinaire, l'AESH, l'enseignant référent, la famille et l'élève. Le PPS est réévalué régulièrement ; les adaptations sont des hypothèses de travail ajustées à partir d'observations contextualisées."
+          },
+          {
+            "titre": "Ce que montre le décor",
+            "texte": "Des tables modulables pour le travail individuel ou en petit groupe, un tableau des étapes et un minuteur visuel, un emploi du temps en pictogrammes, une armoire de matériel adapté, des repères d'auto-régulation et un coin regroupement."
+          }
+        ],
+        "reperes": ["Classe de référence", "PPS", "Concertation", "Temps ciblés", "Dispositif d'appui"]
+      },
+      "image": "ulis",
+      "hotspots": [
+        { "id": "hs-ulis-board", "x": 214, "y": 38, "width": 212, "height": 84, "label": "Tableau des étapes", "action": { "type": "info" }, "description": "Les étapes de l'activité sont affichées, numérotées et segmentées ; un minuteur visuel aide à se repérer sans mémoriser toute la consigne." },
+        { "id": "hs-ulis-tablet", "x": 462, "y": 40, "width": 72, "height": 38, "label": "Emploi du temps visuel", "action": { "type": "info" }, "description": "Les temps en classe de référence, les regroupements ULIS et les interventions de l'AESH sont représentés par des pictogrammes pour rendre la journée prévisible." },
+        { "id": "hs-ulis-emotions", "x": 144, "y": 82, "width": 64, "height": 52, "label": "Repères d'auto-régulation", "action": { "type": "info" }, "description": "Thermomètre des émotions, choix de pause et procédures de retour au calme : des repères visuels aident à nommer un état, sans enfermer l'élève dans une étiquette." },
+        { "id": "hs-ulis-material", "x": 494, "y": 84, "width": 92, "height": 58, "label": "Matériel adapté", "action": { "type": "info" }, "description": "Casques, supports inclinés, outils d'organisation et matériel sensoriel : les aides sont choisies selon les besoins observés, utilisées avec l'élève et retirées progressivement." },
+        { "id": "hs-ulis-group", "x": 200, "y": 314, "width": 240, "height": 44, "label": "Coin regroupement", "action": { "type": "info" }, "description": "Un espace collectif pour les rituels, les projets et les retours d'activité. Les temps en classe de référence restent la base de la scolarisation." },
+        { "id": "hs-ulis-definition", "x": 420, "y": 146, "width": 70, "height": 54, "label": "Fiche de la salle ULIS", "action": { "type": "roominfo" }, "description": "Ouvrir la définition : ce qu'est cette salle, ce qu'elle n'est pas, qui elle accueille et comment les temps sont décidés." },
+        { "id": "hs-ulis-shelf", "x": 8, "y": 146, "width": 42, "height": 86, "label": "Bibliothèque de la salle", "action": { "type": "room", "target": "bibliotheque" }, "description": "Accéder à la bibliothèque scientifique et aux ressources pédagogiques." },
+        { "id": "hs-ulis-mission1", "x": 112, "y": 136, "width": 64, "height": 62, "label": "Situation : Je n'y arriverai jamais", "action": { "type": "situation", "target": "sit01" }, "description": "Un élève refuse de commencer après des expériences d'échec répétées." },
+        { "id": "hs-ulis-mission2", "x": 400, "y": 232, "width": 64, "height": 62, "label": "Situation : La réussite avec aide", "action": { "type": "situation", "target": "sit16" }, "description": "Réussite avec fiche méthode, difficulté sans elle." },
+        { "id": "hs-ulis-regulation", "x": 596, "y": 206, "width": 44, "height": 90, "label": "Espace de régulation", "action": { "type": "room", "target": "regulation" }, "description": "Lieu calme de régulation, accessible selon des modalités prévues ; il n'est jamais présenté comme une punition." }
+      ],
+      "npcs": [],
+      "situationIds": ["sit01", "sit02", "sit03", "sit07", "sit10", "sit14", "sit16"]
+    },
+    {
+      "id": "classe",
+      "titre": "Classe ordinaire",
+      "sousTitre": "20 élèves, dont certains bénéficient de l'appui ULIS",
+      "description": "Classe de référence de la plupart des élèves. Les adaptations sont décidées dans le cadre du PPS et de la concertation, sans modifier automatiquement les attendus.",
+      "ambience": "Vingt tables et chaises, affiches pédagogiques, productions d'élèves et matériel adapté.",
+      "image": "classe",
+      "hotspots": [
+        { "id": "hs-classe-board", "x": 206, "y": 40, "width": 228, "height": 92, "label": "Tableau et objectif du jour", "action": { "type": "info" }, "description": "Un objectif explicite et des étapes visibles soutiennent la compréhension du but." },
+        { "id": "hs-classe-sit3", "x": 92, "y": 110, "width": 64, "height": 60, "label": "Situation : Il ne me regarde pas", "action": { "type": "situation", "target": "sit03" }, "description": "Observer sans confondre regard et engagement cognitif." },
+        { "id": "hs-classe-sit5", "x": 356, "y": 166, "width": 64, "height": 60, "label": "Situation : La classe est trop bruyante", "action": { "type": "situation", "target": "sit05" }, "description": "Environnement sensoriel et possibilités de régulation." },
+        { "id": "hs-classe-sit11", "x": 488, "y": 222, "width": 64, "height": 60, "label": "Situation : Il ne tient pas en place", "action": { "type": "situation", "target": "sit11" }, "description": "Mouvement compatible avec le travail et observation des apprentissages." },
+        { "id": "hs-classe-sit17", "x": 224, "y": 278, "width": 64, "height": 60, "label": "Situation : L'élève isolé", "action": { "type": "situation", "target": "sit17" }, "description": "Rôle reconnu et sentiment d'appartenance." },
+        { "id": "hs-classe-gallery", "x": 8, "y": 152, "width": 34, "height": 78, "label": "Galerie des élèves", "action": { "type": "gallery" }, "description": "Consulter les vingt profils d’élèves et leurs caractéristiques évolutives." }
+      ],
+      "npcs": [],
+      "situationIds": ["sit03", "sit04", "sit05", "sit09", "sit11", "sit12", "sit13", "sit17"]
+    },
+    {
+      "id": "techno",
+      "titre": "Laboratoire de technologie",
+      "sousTitre": "Manipulation, coopération et résolution de problèmes",
+      "description": "Activités pratiques en coopération : outillage, robotique et essais. La sécurité et l'accessibilité des postes sont examinées avec les professionnels concernés.",
+      "ambience": "Établis, composants, robots pédagogiques et affiches de démarche de projet.",
+      "image": "techno",
+      "hotspots": [
+        { "id": "hs-techno-sit9", "x": 128, "y": 142, "width": 64, "height": 60, "label": "Situation : Le travail de groupe", "action": { "type": "situation", "target": "sit09" }, "description": "Rôles explicites et coopération." },
+        { "id": "hs-techno-sit8", "x": 512, "y": 238, "width": 64, "height": 60, "label": "Situation : Il connaît la réponse", "action": { "type": "situation", "target": "sit08" }, "description": "Modalités alternatives d'expression sans modifier l'objectif évalué." },
+        { "id": "hs-techno-tools", "x": 146, "y": 146, "width": 66, "height": 52, "label": "Boîte à outils professionnelle", "action": { "type": "tool" }, "description": "Fiches, checklists et grilles réutilisables en classe." },
+        { "id": "hs-techno-sit15", "x": 320, "y": 238, "width": 64, "height": 60, "label": "Situation : Le feedback inefficace", "action": { "type": "situation", "target": "sit15" }, "description": "Rétroaction descriptive et exploitable." }
+      ],
+      "npcs": [],
+      "situationIds": ["sit08", "sit09", "sit15"]
+    },
+    {
+      "id": "professeurs",
+      "titre": "Salle des professeurs",
+      "sousTitre": "Concertation et continuité pédagogique",
+      "description": "Lieu d'échange entre coordonnateur ULIS, enseignants de classe ordinaire, AESH, enseignant référent et autres professionnels. Les observations contextualisées y sont confrontées.",
+      "ambience": "Table de réunion, dossiers de suivi, tableau de concertation et plantes.",
+      "image": "professeurs",
+      "hotspots": [
+        { "id": "hs-prof-sit18", "x": 192, "y": 174, "width": 64, "height": 60, "label": "Situation : La concertation professionnelle", "action": { "type": "situation", "target": "sit18" }, "description": "Observations divergentes d'un même élève selon les contextes." },
+        { "id": "hs-prof-sit4", "x": 400, "y": 174, "width": 64, "height": 60, "label": "Situation : Le passage en classe ordinaire", "action": { "type": "situation", "target": "sit04" }, "description": "Anticipation, coordination et transition." },
+        { "id": "hs-prof-tools", "x": 292, "y": 150, "width": 56, "height": 42, "label": "Grille de concertation", "action": { "type": "tool", "target": "tool12" }, "description": "Outil de concertation entre professionnels." },
+        { "id": "hs-prof-library", "x": 8, "y": 148, "width": 44, "height": 84, "label": "Références institutionnelles", "action": { "type": "room", "target": "bibliotheque" }, "description": "Textes réglementaires et recommandations." }
+      ],
+      "npcs": [],
+      "situationIds": ["sit04", "sit18"]
+    },
+    {
+      "id": "regulation",
+      "titre": "Espace de régulation",
+      "sousTitre": "Retrouver des conditions favorables à l'apprentissage",
+      "description": "Lieu calme, accessible selon les besoins et les modalités prévues. Il ne s'agit jamais d'un lieu de punition ni d'un outil de conformité : la régulation reste une modalité d'accompagnement.",
+      "ambience": "Fauteuils, lumière douce, plantes et repères visuels de respiration.",
+      "image": "regulation",
+      "hotspots": [
+        { "id": "hs-reg-sit5", "x": 150, "y": 204, "width": 60, "height": 50, "label": "Situation : La classe est trop bruyante", "action": { "type": "situation", "target": "sit05" }, "description": "Régulation sensorielle et environnement prévisible." },
+        { "id": "hs-reg-sit14", "x": 290, "y": 204, "width": 60, "height": 50, "label": "Situation : Le changement imprévu", "action": { "type": "situation", "target": "sit14" }, "description": "Accompagner le changement sans le transformer en sanction." },
+        { "id": "hs-reg-info", "x": 258, "y": 146, "width": 64, "height": 52, "label": "Comprendre la régulation", "action": { "type": "info" }, "description": "Présentation des modalités de régulation prévues et de leur suivi." },
+        { "id": "hs-reg-neuro", "x": 430, "y": 204, "width": 60, "height": 50, "label": "Laboratoire des neurosciences", "action": { "type": "room", "target": "neuro" }, "description": "Émotions, stress et disponibilité cognitive." }
+      ],
+      "npcs": [],
+      "situationIds": ["sit05", "sit14"]
+    },
+    {
+      "id": "neuro",
+      "titre": "Laboratoire des neurosciences",
+      "sousTitre": "Comprendre les mécanismes cognitifs et motivationnels",
+      "description": "Huit modules courts, accessibles sans préalable : attention, charge cognitive, motivation, récompense, émotions, fonctions exécutives, efficacité personnelle et métacognition.",
+      "ambience": "Schémas simplifiés, écrans de simulation et postes interactifs.",
+      "image": "neuro",
+      "hotspots": [
+        { "id": "hs-neuro-schema", "x": 240, "y": 148, "width": 160, "height": 62, "label": "Schéma des circuits", "action": { "type": "module", "target": "neu4" }, "description": "Anticipation, récompense et erreur de prédiction." },
+        { "id": "hs-neuro-modules", "x": 214, "x2": 0, "y": 38, "width": 212, "height": 88, "label": "Les huit modules", "action": { "type": "module" }, "description": "Ouvrir le parcours des modules neuroscientifiques." },
+        { "id": "hs-neuro-rewards", "x": 168, "y": 222, "width": 64, "height": 60, "label": "Simulateur de renforcements", "action": { "type": "rewards" }, "description": "Comparer les modalités de renforcement et de rétroaction." },
+        { "id": "hs-neuro-myths", "x": 472, "y": 222, "width": 64, "height": 60, "label": "Science ou neuromythe ?", "action": { "type": "neuromyth" }, "description": "Déconstruire les affirmations trompeuses." }
+      ],
+      "npcs": [],
+      "situationIds": ["sit06", "sit10", "sit15"]
+    },
+    {
+      "id": "bibliotheque",
+      "titre": "Bibliothèque scientifique",
+      "sousTitre": "Connaissances, références et textes officiels",
+      "description": "Consultation des références vérifiées, des glossaires et des textes institutionnels. Chaque fiche précise le type de publication, la population étudiée, les limites et les conditions de généralisation.",
+      "ambience": "Rayonnages, table de lecture, lampes et affiche de recherche.",
+      "image": "bibliotheque",
+      "hotspots": [
+        { "id": "hs-biblio-shelf1", "x": 18, "y": 34, "width": 100, "height": 172, "label": "Méta-analyses et revues", "action": { "type": "info" }, "description": "Références empiriques et synthèses critiques." },
+        { "id": "hs-biblio-shelf2", "x": 398, "y": 34, "width": 100, "height": 172, "label": "Textes réglementaires", "action": { "type": "info" }, "description": "Lois, circulaires et textes en vigueur." },
+        { "id": "hs-biblio-tools", "x": 232, "y": 218, "width": 64, "height": 60, "label": "Boîte à outils", "action": { "type": "tool" }, "description": "Outils directement réutilisables en classe." },
+        { "id": "hs-biblio-gallery", "x": 408, "y": 218, "width": 64, "height": 60, "label": "Galerie des élèves", "action": { "type": "gallery" }, "description": "Vingt profils d’élèves aux caractéristiques évolutives." }
+      ],
+      "npcs": [],
+      "situationIds": []
+    }
+  ]
+}

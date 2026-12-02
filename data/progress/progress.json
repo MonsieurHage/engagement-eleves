@@ -1,0 +1,176 @@
+{
+  "avertissement": "Les indicateurs et les valeurs de cette simulation sont des hypothèses de conception pour raisonnement professionnel. Ils ne sont ni des mesures neuropsychologiques, ni des diagnostics, ni des notes. Aucun indicateur ne mesure un « taux de dopamine », un « niveau cérébral » ou un « potentiel neurologique ». L'engagement ne doit pas être confondu avec la conformité : un élève peut être silencieux et obéissant sans être cognitivement ou émotionnellement engagé, et un élève qui questionne une consigne peut être activement engagé. Les exemples sont construits pour l’exemple. Toute variation doit être confrontée à des observations réelles, à la production de l'élève, à ses propos et au contexte, sans déduire un besoin d'une catégorie diagnostique.",
+  "echelle": [
+    { "valeur": -2, "label": "Recul net observé ou hypothèse de recul fort" },
+    { "valeur": -1, "label": "Recul léger ou hypothèse de recul modéré" },
+    { "valeur": 0, "label": "Pas de changement observable ou hypothèse maintenue" },
+    { "valeur": 1, "label": "Progrès léger ou hypothèse de progrès modéré" },
+    { "valeur": 2, "label": "Progrès net observé ou hypothèse de progrès fort" }
+  ],
+  "indicateurs": [
+    {
+      "id": "entreeTache",
+      "nom": "Entrée dans la tâche",
+      "definition": "Démarrage de l'activité après la consigne, sans confondre obéissance immédiate et investissement réel.",
+      "observables": [
+        "Prend le matériel nécessaire sans attendre un second rappel.",
+        "Commence la première étape dans un délai raisonnable.",
+        "Regarde la consigne et oriente son attention vers la tâche.",
+        "Demande une précision avant de commencer, ce qui peut aussi être une entrée active."
+      ],
+      "nonMesure": "Ne mesure ni la vitesse d'exécution, ni la capacité cognitive globale, ni l'obéissance. Un démarrage lent peut avoir de nombreuses causes contextuelles."
+    },
+    {
+      "id": "comprehensionBut",
+      "nom": "Compréhension du but",
+      "definition": "Capacité à reformuler ce que l'activité vise et pourquoi elle est proposée.",
+      "observables": [
+        "Reformule le but avec ses propres mots.",
+        "Relie l'exercice à une notion déjà travaillée.",
+        "Choisit une stratégie cohérente avec le but annoncé.",
+        "Signale une ambiguïté dans la consigne."
+      ],
+      "nonMesure": "Ne mesure pas l'intelligence ni le niveau scolaire. Une reformulation réussie n'est pas une preuve de compréhension profonde du contenu."
+    },
+    {
+      "id": "mobilisation",
+      "nom": "Mobilisation des ressources",
+      "definition": "Mise en œuvre de connaissances, de stratégies ou d'aides disponibles pour avancer dans la tâche.",
+      "observables": [
+        "Utilise une stratégie déjà maîtrisée.",
+        "Consulte une fiche ou un repère sans attendre qu'on le fasse à sa place.",
+        "Réinvestit une idée d'une séance précédente.",
+        "Alterne lecture, essai et vérification."
+      ],
+      "nonMesure": "Ne mesure pas un volume d'activité cérébrale. Une mobilisation visible peut rester infructueuse si l'obstacle est ailleurs."
+    },
+    {
+      "id": "perseverance",
+      "nom": "Persévérance ajustée",
+      "definition": "Maintien de l'effort face à une difficulté, avec possibilité de changer de stratégie ou de demander de l'aide.",
+      "observables": [
+        "Reprend après une erreur sans abandon immédiat.",
+        "Essaie une autre méthode après un échec.",
+        "Reste en activité pendant une étape difficile.",
+        "Sait interrompre une stratégie inefficace et expliquer pourquoi."
+      ],
+      "nonMesure": "Ne valorise pas l'acharnement silencieux. Persévérer peut consister à demander de l'aide ou à changer d'approche."
+    },
+    {
+      "id": "qualiteProduction",
+      "nom": "Qualité de la production",
+      "definition": "Adéquation observable entre la production de l'élève et le but d'apprentissage annoncé.",
+      "observables": [
+        "Les réponses correspondent à la question posée.",
+        "Une démarche ou une justification est lisible.",
+        "Les erreurs sont repérées et corrigées.",
+        "La production montre une progression par rapport à une tâche comparable."
+      ],
+      "nonMesure": "N'est pas une note et ne résume pas la valeur de l'élève. Une production faible peut résulter du support, du temps ou de la formulation de la consigne."
+    },
+    {
+      "id": "usageAides",
+      "nom": "Usage des aides",
+      "definition": "Utilisation pertinente des outils, repères ou accompagnements disponibles pour soutenir l'activité.",
+      "observables": [
+        "Prend la fiche méthode au moment prévu.",
+        "Utilise un exemple sans le recopier mécaniquement.",
+        "Se sert d'un timer ou d'un repère visuel pour s'orienter.",
+        "Range l'aide quand elle n'est plus nécessaire."
+      ],
+      "nonMesure": "Ne mesure pas la dépendance supposée à l'aide. Une aide bien choisie peut au contraire soutenir l'autonomie."
+    },
+    {
+      "id": "demandeAide",
+      "nom": "Demande d'aide",
+      "definition": "Formulation d'une demande précise sur un point bloquant, distinct d'une plainte globale ou d'une délégation totale.",
+      "observables": [
+        "Nomme l'étape ou le point précis qui pose difficulté.",
+        "Dit ce qui a déjà été essayé.",
+        "Demande une question, un repère ou un exemple plutôt que la réponse.",
+        "Reformule la réponse reçue avant de reprendre."
+      ],
+      "nonMesure": "Ne mesure pas une faiblesse. L'absence de demande peut traduire une gêne à demander, pas une autonomie suffisante."
+    },
+    {
+      "id": "participationSociale",
+      "nom": "Participation sociale",
+      "definition": "Participation aux échanges de la classe ou du groupe de travail dans un rôle identifiable.",
+      "observables": [
+        "Prend la parole ou lève la main sur une idée liée à la tâche.",
+        "Écoute et reformule la contribution d'un pair.",
+        "Tient un rôle dans un travail de groupe.",
+        "Pose une question utile au collectif."
+      ],
+      "nonMesure": "Ne mesure pas l'extraversion ni la popularité. Le silence en groupe n'est pas une preuve d'absence d'engagement."
+    },
+    {
+      "id": "expressionBesoins",
+      "nom": "Expression des besoins",
+      "definition": "Capacité à exprimer une préférence, une difficulté ou une piste d'adaptation dans un contexte approprié.",
+      "observables": [
+        "Dit quelle formulation de la consigne l'aide.",
+        "Précise un moment de fatigue ou de surcharge.",
+        "Propose une option de travail compatible avec le but.",
+        "Donne son avis sur une aide essayée."
+      ],
+      "nonMesure": "Ne mesure pas la sincérité absolue ni un diagnostic. Un besoin exprimé doit être compris avec l'élève et vérifié dans les faits."
+    },
+    {
+      "id": "autonomie",
+      "nom": "Autonomie progressive",
+      "definition": "Capacité à conduire une part croissante de la tâche avec un étayage adapté et retirable progressivement.",
+      "observables": [
+        "Enchaîne deux étapes sans rappel adulte.",
+        "Vérifie son travail avec une grille fournie.",
+        "Choisis une aide puis la quitte quand elle n'est plus utile.",
+        "Explique ce qu'il ferait différemment la prochaine fois."
+      ],
+      "nonMesure": "Ne mesure pas l'absence de besoin d'aide. L'autonomie est située, progressive et dépend du contexte."
+    }
+  ],
+  "jalons": [
+    {
+      "id": "jalon01",
+      "titre": "Consigne comprise",
+      "condition": "Après une consigne segmentée, l'élève reformule le but ou pose une question précise sur une étape.",
+      "message": "La reformulation est une information utile : elle montre ce qui est compris et ce qui reste à expliciter. Il ne s'agit pas d'une mesure de capacité globale."
+    },
+    {
+      "id": "jalon02",
+      "titre": "Démarrage observé",
+      "condition": "Un premier geste adapté apparaît dans les minutes qui suivent la consigne, avec ou sans demande de précision.",
+      "message": "Le démarrage peut être soutenu par le découpage de la tâche et par un repère visible. Une demande de précision avant de commencer compte comme une participation active."
+    },
+    {
+      "id": "jalon03",
+      "titre": "Stratégie identifiée",
+      "condition": "L'élève nomme ou montre une stratégie utilisée, même si la production est encore partielle.",
+      "message": "Rendre la stratégie visible aide à distinguer un obstacle de méthode d'un obstacle de compréhension du contenu."
+    },
+    {
+      "id": "jalon04",
+      "titre": "Aide utilisée à bon escient",
+      "condition": "Une fiche, un exemple ou un repère est consulté puis l'élève reprend la tâche de lui-même.",
+      "message": "L'objectif n'est pas de retirer l'aide rapidement, mais de vérifier qu'elle soutient la reprise et peut ensuite être progressivement retirée."
+    },
+    {
+      "id": "jalon05",
+      "titre": "Demande précise formulée",
+      "condition": "L'élève désigne un point bloquant et ce qu'il a déjà tenté.",
+      "message": "Une demande précise est une compétence à soutenir. Elle n'indique pas une faiblesse permanente et ne doit pas être remplacée par une réponse donnée d'emblée."
+    },
+    {
+      "id": "jalon06",
+      "titre": "Ajustement vérifié",
+      "condition": "Après un aménagement testé sur deux séances, un observable choisi évolue ou reste stable, puis la décision est réévaluée.",
+      "message": "Maintenir, ajuster ou arrêter une action se décide à partir de faits partagés, pas d'une impression globale ni d'une étiquette diagnostique."
+    },
+    {
+      "id": "jalon07",
+      "titre": "Transfert partiel",
+      "condition": "L'élève réutilise une stratégie dans une tâche proche mais différente, ou explique pourquoi elle ne convient pas.",
+      "message": "Le transfert est progressif et contextuel. Un échec de transfert invite à examiner la similarité des tâches, pas à conclure à une absence d'apprentissage."
+    }
+  ]
+}

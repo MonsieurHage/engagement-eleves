@@ -1,0 +1,328 @@
+{
+  "introduction": "Ce simulateur compare des façons de soutenir l'engagement sans prétendre mesurer le cerveau. Il propose des hypothèses de travail à partir de situations construites pour l’exemple, inspirées de pratiques professionnelles plausibles : les variations annoncées sont des scénarios pédagogiques, jamais des mesures. Les effets d'une récompense dépendent de la tâche, de la personne et du contexte ; on observe, on discute avec l'élève, puis on réévalue. La fiche `references.json` précise pour chaque référence si le texte intégral est accessible et signale les accès partiels.",
+  "principes": [
+    "Nature : ce n'est pas l'objet mais la signification du renforcement qui compte. Un retour qui informe sur une démarche n'agit pas comme une promesse matérielle. On décrit ce qui est proposé avant d'en supposer l'effet.",
+    "Prévisibilité : une récompense annoncée à l'avance crée une attente ; une récompense inattendue agit autrement. Une règle stable et tenue rend le cadre lisible. Une présence systématique peut finir par être attendue comme une obligation.",
+    "Contrôlant ou informatif : « Fais cela pour obtenir ceci » place l'action sous contrôle externe ; « Voici ce qui a fonctionné dans ta démarche » donne une information utilisable. La même modalité peut changer de sens selon la formulation.",
+    "Type d'activité : pour une tâche répétitive et peu intéressante, un appui externe peut aider à démarrer ; pour une tâche qui demande de la réflexion ou de la créativité, un renforcement très attendu peut déplacer l'attention. Ce sont des hypothèses à vérifier dans la classe concernée.",
+    "Préférences exprimées : une préférence peut être demandée, entendue et réévaluée. Elle n'est pas déduite d'une catégorie diagnostique ni d'une observation unique, et elle ne devient pas une règle permanente.",
+    "Modalités : le même principe peut être rendu visible par un geste, une phrase, une illustration ou un suivi écrit. La variété des modalités aide l'accessibilité ; elle ne garantit pas l'effet.",
+    "Durée : un effet observé pendant une séance ne préjuge pas de sa persistance. Il faut regarder ce qui se passe quand l'incitation s'espace ou disparaît, puis décider de la suite.",
+    "Contexte : charge de la tâche, climat de classe, fatigue, relation avec l'adulte et événements extérieurs pèsent sur l'engagement. Aucune stratégie ne s'applique mécaniquement à tous les élèves."
+  ],
+  "modalities": [
+    {
+      "id": "rew-materiel",
+      "nom": "Récompenses matérielles",
+      "categorie": "externe tangible",
+      "description": "Un objet, une friandise ou un petit matériel est proposé en lien avec une étape définie. Il s'agit d'un appui ponctuel, pas d'un salaire scolaire.",
+      "mecanisme": "Hypothèse : l'annonce d'un gain rend l'action plus attractive à court terme ; l'attention peut alors se porter sur le gain plutôt que sur la démarche. L'effet dépend du caractère attendu et du lien perçu avec l'effort.",
+      "beneficesPossibles": [
+        "Peut aider à franchir un démarrage difficile dans une tâche peu attirante.",
+        "Peut rendre visible une étape franchie quand le retour habituel passe inaperçu.",
+        "Peut servir de repère concret dans un dispositif très structuré."
+      ],
+      "risques": [
+        "Déplacement de l'attention vers l'objet au détriment de la compréhension.",
+        "Attente de la récompense à chaque séance et difficulté à la retirer.",
+        "Comparaison entre élèves si l'attribution semble inégale.",
+        "Effet qui s'émousse quand l'objet devient habituel."
+      ],
+      "conditions": [
+        "Définir à l'avance l'étape concernée et la règle d'attribution.",
+        "Prévoir dès le départ un espacement puis un retrait progressif.",
+        "Ne pas annoncer d'objet pour chaque réponse correcte.",
+        "Demander après coup à l'élève ce qu'il a retenu de l'activité."
+      ],
+      "indicatoursSurveiller": [
+        "Reprise de l'activité quand aucun objet n'est annoncé (hypothèse de simulation).",
+        "Commentaire de l'élève sur le sens de la tâche.",
+        "Qualité de la production par rapport aux critères connus.",
+        "Persistance après retrait de l'objet."
+      ],
+      "nonNegociable": "Ne jamais conditionner un besoin fondamental (repas, repos, accès aux toilettes, sécurité), une adaptation obligatoire ou un moyen de communication à l'obtention d'un objet.",
+      "referenceIds": ["ref-deci1999", "ref-cerasoli2014", "ref-ryan2020"]
+    },
+    {
+      "id": "rew-jetons",
+      "nom": "Jetons et économie de jetons",
+      "categorie": "externe symbolique",
+      "description": "Des jetons ou des points sont accumulés puis échangés contre un privilège symbolique défini à l'avance. Le jeton sert de représentation visible de la progression.",
+      "mecanisme": "Hypothèse : la visualisation des étapes rend la progression perceptible et permet de différer l'échange. Le système peut aussi transformer l'activité en transaction si la règle devient le seul repère.",
+      "beneficesPossibles": [
+        "Rend visible une suite de petites étapes.",
+        "Permet de différer la gratification et d'exercer un peu d'attente.",
+        "Peut soutenir l'entrée dans la tâche quand le calendrier est clair."
+      ],
+      "risques": [
+        "Marchandisation des comportements et oubli de l'objectif d'apprentissage.",
+        "Compétition entre élèves si les totaux sont affichés publiquement.",
+        "Dépendance au tableau de points, difficulté à fonctionner sans lui.",
+        "Règles complexes qui ajoutent une charge à l'élève."
+      ],
+      "conditions": [
+        "Limiter le nombre de règles et les expliquer avec des exemples.",
+        "Échanger contre des privilèges symboliques, jamais contre un droit.",
+        "Prévoir une phase d'espacement puis d'arrêt du système.",
+        "Vérifier régulièrement si l'élève parle encore de la tâche ou seulement des jetons."
+      ],
+      "indicatoursSurveiller": [
+        "Persistance de l'activité sans distribution de jetons.",
+        "Manifestations de comparaison ou de frustration entre élèves.",
+        "Entretien court sur ce que représente le jeton pour l'élève.",
+        "Qualité des productions avant et après l'espacement."
+      ],
+      "nonNegociable": "Un jeton ne peut jamais retirer un repas, une adaptation obligatoire, un moyen de communication ou un droit d'accès à l'aide.",
+      "referenceIds": ["ref-deci1999", "ref-cerasoli2014", "ref-diamond2013"]
+    },
+    {
+      "id": "rew-social",
+      "nom": "Renforcements sociaux",
+      "categorie": "externe relationnel",
+      "description": "Une attention, un regard, un mot adressé à l'élève ou une mention du travail devant le groupe valorise la participation. La modalité repose sur la relation, pas sur un objet.",
+      "mecanisme": "Hypothèse : la considération de l'adulte et des pairs donne une information d'appartenance et de compétence. Une mention publique peut aussi devenir une exposition inconfortable.",
+      "beneficesPossibles": [
+        "Soutient l'appartenance quand l'adulte est disponible sans condition.",
+        "Peut signaler une ressource que l'élève utilise déjà.",
+        "Favorise la participation quand le cadre est sécurisant."
+      ],
+      "risques": [
+        "Dépendance au regard de l'adulte pour continuer.",
+        "Exposition publique non souhaitée ou comparaison entre pairs.",
+        "Favoritisme perçu si les remarques sont inégalement réparties.",
+        "Retour trop général qui n'apprend rien sur la démarche."
+      ],
+      "conditions": [
+        "Demander ou observer si la mention publique est acceptable pour l'élève.",
+        "Préférer un mot privé quand l'élève est gêné par le groupe.",
+        "Reste disponible même quand l'élève ne réussit pas.",
+        "Associer la remarque à un fait précis plutôt qu'à un jugement de personne."
+      ],
+      "indicatoursSurveiller": [
+        "Réaction de l'élève à une mention publique versus privée.",
+        "Participation sociale sans intervention de l'adulte.",
+        "Expression de besoins ou de limites par l'élève.",
+        "Recherche de l'adulte avant chaque nouvelle étape."
+      ],
+      "nonNegociable": "L'attention de l'adulte n'est pas une monnaie conditionnelle : elle reste disponible sans réussite. Ne pas récompenser la suppression d'une autorégulation inoffensive (bouger les doigts, détourner le regard) par une marque de considération.",
+      "referenceIds": ["ref-fredricks2004", "ref-ryan2020", "ref-bureau2022"]
+    },
+    {
+      "id": "rew-encouragements",
+      "nom": "Encouragements descriptifs",
+      "categorie": "verbal informatif",
+      "description": "L'adulte nomme l'action observée et son effet probable : « Tu as relu la consigne avant de répondre. » L'encouragement décrit la démarche au lieu de juger la personne.",
+      "mecanisme": "Hypothèse : nommer l'action donne à l'élève une représentation de ce qu'il peut refaire. Un message trop général (« bravo, tu es doué ») informe moins sur la démarche.",
+      "beneficesPossibles": [
+        "Donne une information réutilisable sur la méthode employée.",
+        "Peut soutenir le sentiment d'efficacité pour une tâche précise.",
+        "Reste disponible même quand le résultat est imparfait."
+      ],
+      "risques": [
+        "Formule vide répétée jusqu'à perdre sa valeur d'information.",
+        "Louange du trait (« tu es intelligent ») plutôt que de l'action.",
+        "Multiplication des commentaires qui coupe l'élan de l'élève.",
+        "Interprétation d'une louange comme une pression à répéter la performance."
+      ],
+      "conditions": [
+        "Décrire un geste ou une stratégie observable, en une phrase courte.",
+        "Laisser un temps de reprise après le commentaire.",
+        "Demander parfois à l'élève de formuler lui-même ce qui a aidé.",
+        "Alterner avec des moments sans commentaire."
+      ],
+      "indicatoursSurveiller": [
+        "Réutilisation de la démarche nommée dans une tâche proche.",
+        "Capacité de l'élève à dire ce qui a fonctionné.",
+        "Réaction à une louange générale versus descriptive.",
+        "Persévérance après une réussite partielle."
+      ],
+      "nonNegociable": "Ne pas conditionner l'encouragement à l'immobilité ou au silence, et ne pas récompenser la suppression d'une autorégulation inoffensive. Le droit à un retour bienveillant ne dépend pas d'une performance.",
+      "referenceIds": ["ref-bandura1997", "ref-ryan2020", "ref-csen-meta"]
+    },
+    {
+      "id": "rew-retroaction",
+      "nom": "Rétroactions informatives",
+      "categorie": "feedback lié à la tâche",
+      "description": "Le retour indique où l'élève en est par rapport à des critères connus, ce qui a fonctionné et quelle étape est possible ensuite. Il est distinct d'une note ou d'un jugement global.",
+      "mecanisme": "Hypothèse : l'écart entre le résultat attendu et obtenu donne une information sur la méthode. Le retour n'agit que si l'élève a un moyen de le réutiliser.",
+      "beneficesPossibles": [
+        "Aide à ajuster une méthode plutôt qu'à deviner l'attente de l'adulte.",
+        "Rend les critères de réussite plus explicites.",
+        "Peut soutenir la compétence sans objet ni promesse."
+      ],
+      "risques": [
+        "Retour trop tardif ou trop long, donc inutilisable.",
+        "Surcharge de commentaires qui augmente la charge cognitive.",
+        "Perception d'un contrôle si le critère n'a jamais été expliqué.",
+        "Effet limité si aucune nouvelle tentative n'est prévue."
+      ],
+      "conditions": [
+        "Annoncer les critères avant l'activité.",
+        "Donner un retour court, puis un temps pour réessayer.",
+        "Distinguer ce qui est observé de l'hypothèse sur sa cause.",
+        "Prévoir une trace visible de la prochaine étape."
+      ],
+      "indicatoursSurveiller": [
+        "Qualité de la production après le retour.",
+        "Compréhension du critère par l'élève (reformulation courte).",
+        "Usage des aides proposées après le retour.",
+        "Autonomie dans le choix de la prochaine étape."
+      ],
+      "nonNegociable": "La rétroaction ne peut pas servir à justifier le retrait d'une adaptation obligatoire, d'un moyen de communication ou d'un droit fondamental.",
+      "referenceIds": ["ref-cerasoli2014", "ref-csen-meta", "ref-eef-meta", "ref-sweller2011"]
+    },
+    {
+      "id": "rew-consequences",
+      "nom": "Conséquences naturelles et logiques",
+      "categorie": "conséquence liée à la tâche",
+      "description": "L'activité produit sa propre conséquence : la maquette tient ou non, le message est lu ou non, le matériel rangé permet de recommencer. L'adulte rend la conséquence compréhensible sans la transformer en punition.",
+      "mecanisme": "Hypothèse : un lien direct entre l'action et son résultat rend le retour plus informatif qu'une récompense décidée par l'adulte. La conséquence ne fonctionne que si elle est prévisible et comprise.",
+      "beneficesPossibles": [
+        "Donne du sens à l'action sans récompense ajoutée.",
+        "Favorise le lien entre la démarche et le résultat.",
+        "Peut être observé et discuté avec l'élève."
+      ],
+      "risques": [
+        "Punition déguisée si la conséquence est choisie pour « faire comprendre ».",
+        "Conséquence imprévisible ou disproportionnée par rapport à l'action.",
+        "Inégalité si certains élèves n'ont pas les mêmes ressources pour réparer.",
+        "Silence de l'adulte laissé sans cadre, vécu comme de l'indifférence."
+      ],
+      "conditions": [
+        "Expliquer la conséquence avant l'activité.",
+        "Vérifier qu'elle est liée à la tâche, proportionnée et réversible.",
+        "Accompagner la réflexion après coup sans culpabiliser.",
+        "Prévoir une alternative si la conséquence est inaccessible pour un élève."
+      ],
+      "indicatoursSurveiller": [
+        "Compréhension du lien action-conséquence.",
+        "Persévérance pour réessayer après un résultat décevant.",
+        "Expression d'un besoin d'aide après la conséquence.",
+        "Qualité de la production lors de la tentative suivante."
+      ],
+      "nonNegociable": "Jamais de privation de repas, de repos, d'accès aux toilettes, de sortie obligatoire ou d'aide : les besoins fondamentaux et les adaptations restent dus en toutes circonstances.",
+      "referenceIds": ["ref-ryan2020", "ref-deci1999", "ref-cast2024"]
+    },
+    {
+      "id": "rew-comprendre",
+      "nom": "Plaisir de comprendre",
+      "categorie": "motivation liée à la tâche",
+      "description": "L'activité est organisée pour que l'élève puisse éprouver l'utilité ou l'intérêt de ce qu'il découvre : un lien avec ses centres d'intérêt exprimés, un défi accessible, une énigme à résoudre.",
+      "mecanisme": "Hypothèse : la réussite d'une étape et la compréhension d'un lien peuvent être vécues comme satisfaisantes en elles-mêmes. On ne suppose pas cet intérêt : on le propose et on demande s'il est là.",
+      "beneficesPossibles": [
+        "Soutient la compétence et un peu d'autonomie dans le choix.",
+        "Peut favoriser la persistance sans récompense externe.",
+        "Donne du sens à la tâche au-delà de la consigne."
+      ],
+      "risques": [
+        "Supposer que l'élève « doit » aimer la tâche et ignorer les obstacles réels.",
+        "Intérêt imposé sous couvert de personnalisation.",
+        "Défi trop facile ou trop difficile, donc peu engageant.",
+        "Confusion avec le divertissement : l'activité peut être agréable sans être apprenante."
+      ],
+      "conditions": [
+        "Partir de centres d'intérêt exprimés par l'élève, pas devinés.",
+        "Proposer un choix délimité et un objectif clair.",
+        "Prévoir une étape réussissable puis une difficulté légèrement supérieure.",
+        "Demander après coup ce qui a rendu la tâche intéressante ou non."
+      ],
+      "indicatoursSurveiller": [
+        "Commentaire de l'élève sur l'intérêt de la tâche.",
+        "Engagement sans récompense annoncée.",
+        "Persévérance quand la première tentative échoue.",
+        "Transfert de la démarche vers une autre activité."
+      ],
+      "nonNegociable": "On ne peut pas exiger une motivation ou un plaisir visibles comme condition d'accès à l'aide, à une adaptation ou à la considération de l'adulte.",
+      "referenceIds": ["ref-ryan2020", "ref-howard2021", "ref-bureau2022", "ref-fredricks2004"]
+    },
+    {
+      "id": "rew-progression",
+      "nom": "Progression vers un objectif personnel",
+      "categorie": "auto-suivi informatif",
+      "description": "L'élève suit un jalon qu'il a contribué à formuler : par exemple « je veux réussir à retrouver les données dans un énoncé en trois étapes ». Un support visuel rend la progression lisible.",
+      "mecanisme": "Hypothèse : voir sa propre progression donne une information de compétence et laisse une marge d'autonomie. L'objectif doit rester révisable, sinon il devient une contrainte déguisée.",
+      "beneficesPossibles": [
+        "Rend visibles les réussites qui passeraient inaperçues.",
+        "Favorise l'autonomie et la métacognition.",
+        "Peut être transféré d'une séance à l'autre."
+      ],
+      "risques": [
+        "Objectif imposé au nom de la personnalisation.",
+        "Comparaison avec les objectifs des autres élèves.",
+        "Charge de suivi trop lourde (tableaux, cases, scores).",
+        "Jalon trop lointain pour donner une information utilisable."
+      ],
+      "conditions": [
+        "Formuler le jalon avec l'élève, en termes observables.",
+        "Prévoir des étapes courtes et un point de réévaluation.",
+        "Garder le suivi privé sauf accord de l'élève pour le montrer.",
+        "Réviser l'objectif si la situation change."
+      ],
+      "indicatoursSurveiller": [
+        "Capacité de l'élève à dire où il en est de son jalon.",
+        "Autonomie dans l'utilisation du support de suivi.",
+        "Qualité de la production aux étapes successives.",
+        "Expression d'un souhait de changer d'objectif."
+      ],
+      "nonNegociable": "Un objectif personnel ne peut jamais remplacer une adaptation obligatoire ni conditionner un besoin fondamental ou un moyen de communication.",
+      "referenceIds": ["ref-bandura1997", "ref-ryan2020", "ref-eef-meta", "ref-eef-send"]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "rew-sc01",
+      "titre": "Les consignes à trois étapes",
+      "situation": "Cas construit pour l’exemple : en classe de sixième, un exercice de sciences demande trois actions. Un élève démarre puis s'arrête à la deuxième étape. L'enseignant hésite entre donner un jeton à chaque étape, déplacer le tableau de réponse près de l'énoncé et laisser l'élève voir ce qui se passe s'il n'écrit pas la deuxième donnée.",
+      "objectif": "Comparer un renforcement symbolique, une rétroaction informative et une conséquence liée à la tâche sur l'entrée et le maintien dans l'activité.",
+      "modalities": ["rew-jetons", "rew-retroaction", "rew-consequences"],
+      "question": "Quelles hypothèses peut-on former et que faut-il observer avant de choisir une modalité durable ?",
+      "reponsesAttendues": [
+        "Le jeton peut aider à démarrer, mais on ne sait pas ce qui se passera quand il ne sera plus distribué : c'est une hypothèse à tester par un espacement.",
+        "Déplacer le tableau et nommer l'étape en cours informe sur la tâche et réduit la charge de mémorisation ; on peut vérifier si l'élève reprend sans rappel.",
+        "La conséquence naturelle n'est utile que si elle est prévisible, expliquée et non privative ; sinon elle devient une punition déguisée.",
+        "Dans tous les cas, on distingue l'observation (arrêt à la deuxième étape) de l'hypothèse (charge de la consigne, sens de la tâche) et on demande le point de vue de l'élève."
+      ],
+      "referenceIds": ["ref-sweller2011", "ref-deci1999", "ref-cerasoli2014", "ref-eef-send"]
+    },
+    {
+      "id": "rew-sc02",
+      "titre": "L'atelier d'écriture évité",
+      "situation": "Cas construit pour l’exemple : en cinquième, un élève refuse de commencer un texte libre. Il accepte pourtant de parler de son sujet préféré. L'équipe discute entre une récompense matérielle à la fin, un choix délimité de format de restitution et un jalon personnel en deux étapes.",
+      "objectif": "Distinguer une incitation externe, un intérêt lié à la tâche et un suivi de progression, sans déduire un besoin d'une catégorie diagnostique.",
+      "modalities": ["rew-materiel", "rew-comprendre", "rew-progression"],
+      "question": "Quel essai proposer d'abord, et quels signes permettront de le réévaluer ?",
+      "reponsesAttendues": [
+        "Partir de l'intérêt exprimé et proposer deux formats de restitution garde l'objectif commun tout en laissant une marge d'autonomie.",
+        "Un jalon personnel en deux étapes courtes rend la progression visible ; il doit être formulé avec l'élève et révisable.",
+        "Une récompense matérielle peut aider à démarrer, mais il faut prévoir son retrait et vérifier ce qui reste sans elle.",
+        "On observe la reprise sans promesse, le commentaire de l'élève sur le sens de la tâche et la qualité de la production, puis on réévalue."
+      ],
+      "referenceIds": ["ref-ryan2020", "ref-howard2021", "ref-bureau2022", "ref-bandura1997"]
+    },
+    {
+      "id": "rew-sc03",
+      "titre": "Les félicitations systématiques",
+      "situation": "Cas construit pour l’exemple : un enseignant loue chaque bonne réponse par « Bravo, tu es très fort ! ». Un élève attend le mot avant de répondre et s'arrête dès que le retour manque. L'équipe envisage une mention publique plus fréquente, un encouragement descriptif et une rétroaction liée aux critères.",
+      "objectif": "Comprendre comment la forme du retour change l'information reçue et ce qui se passe quand le retour s'espace.",
+      "modalities": ["rew-social", "rew-encouragements", "rew-retroaction"],
+      "question": "Que faut-il changer dans la formulation du retour et comment vérifier l'effet supposé ?",
+      "reponsesAttendues": [
+        "Une louange globale dit peu de chose sur la démarche ; nommer l'action observée (« tu as vérifié la donnée avant de calculer ») donne une information réutilisable.",
+        "Une mention publique n'est pas automatiquement agréable : il faut demander ou observer si l'élève l'accepte, sinon préférer un mot privé.",
+        "La rétroaction informative doit s'appuyer sur des critères annoncés et laisser une nouvelle tentative, sinon l'effet reste incertain.",
+        "On observe si l'élève répond sans attendre le mot de l'adulte et s'il peut dire lui-même ce qui a fonctionné ; aucune conclusion ne porte sur un mécanisme cérébral."
+      ],
+      "referenceIds": ["ref-deci1999", "ref-bandura1997", "ref-csen-meta", "ref-eef-meta"]
+    }
+  ],
+  "gardeFous": [
+    "Ne pas condamner systématiquement les renforcements externes : certains appuis sont utiles à court terme. La question est de savoir dans quelles conditions ils aident, et ce qui reste quand on les retire.",
+    "Individualiser : une préférence exprimée, une ressource déjà maîtrisée et un obstacle observé priment sur une règle générale. Aucun besoin n'est déduit automatiquement d'une catégorie diagnostique.",
+    "Observer avant de conclure : distinguer les faits (une production, une demande d'aide, une reprise) des hypothèses sur leur cause. Un essai n'est pas une preuve universelle.",
+    "Réévaluer : prévoir un espacement ou un retrait des incitations, puis regarder ce qui se maintient. Un dispositif qui a aidé au départ peut devenir une contrainte.",
+    "Ne jamais conditionner un besoin fondamental, une adaptation obligatoire, un moyen de communication ou l'accès à l'aide à une récompense ou à un comportement.",
+    "Ne pas récompenser la suppression d'une autorégulation inoffensive : bouger les doigts, détourner le regard ou avoir besoin de mouvement n'est pas un comportement à éteindre par un renforcement.",
+    "Ne pas parler de mesure interne ni de concentration cérébrale : les indicateurs suivis sont des comportements et des productions observables. Les variations décrites ici sont des hypothèses de simulation.",
+    "Vérifier la qualité des sources : une affirmation séduisante ne devient pas un fait parce qu'elle est répétée. Consulter les fiches de `references.json` pour l'accès aux textes intégraux et signaler les accès partiels."
+  ]
+}

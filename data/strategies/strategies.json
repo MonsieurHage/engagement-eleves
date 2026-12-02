@@ -1,0 +1,222 @@
+{
+  "version": 1,
+  "strategies": [
+    {
+      "id": "strat01",
+      "nom": "Segmentation d'une consigne",
+      "principe": "Une consigne qui cumule plusieurs opérations est découpée en étapes visibles, avec une première action désignée et une reformulation courte par l'élève.",
+      "gestes": [
+        "Repérer le nombre exact d'opérations demandées.",
+        "Écrire la première action avant de lancer la production.",
+        "Demander à l'élève de reformuler le but en une phrase.",
+        "Vérifier l'étape suivante après un court délai, sans reprendre la main."
+      ],
+      "vigilance": "Le découpage ne doit pas devenir une surveillance étape par étape : prévoir un retrait progressif et garder le niveau d'exigence identique.",
+      "referenceIds": [
+        "ref-sweller2011",
+        "ref-diamond2013",
+        "ref-csen-gestes",
+        "ref-fredricks2004"
+      ]
+    },
+    {
+      "id": "strat02",
+      "nom": "Rituel d'accueil et d'entrée en tâche",
+      "principe": "Un accueil identique et court réduit les repères à retrouver quand l'élève change de salle ou de groupe.",
+      "gestes": [
+        "Montrer physiquement la place et le rangement du matériel.",
+        "Présenter nommément la personne ressource.",
+        "Utiliser la même phrase de départ à chaque séance.",
+        "Laisser l'élève répondre d'abord par un geste si nécessaire."
+      ],
+      "vigilance": "Le rituel doit s'appliquer à tous les élèves concernés, pas seulement à l'élève observé, et rester réévaluable.",
+      "referenceIds": [
+        "ref-fredricks2004",
+        "ref-csen-gestes",
+        "ref-eef-send",
+        "ref-circulaire2015"
+      ]
+    },
+    {
+      "id": "strat03",
+      "nom": "Choix encadré",
+      "principe": "Offrir un nombre limité de choix sur le point de départ ou le support restaure un contrôle sans modifier l'objectif pédagogique.",
+      "gestes": [
+        "Proposer deux ou trois options maximum, réellement acceptables.",
+        "Faire expliciter le choix par l'élève en une phrase.",
+        "Garder la compétence visée identique pour toutes les options.",
+        "Retirer progressivement le choix quand il n'est plus nécessaire."
+      ],
+      "vigilance": "Un choix trop large augmente la charge de décision ; un choix simulé qui ne change rien est perçu comme une contrainte déguisée.",
+      "referenceIds": [
+        "ref-ryan2020",
+        "ref-deci1999",
+        "ref-cast2024",
+        "ref-bandura1997"
+      ]
+    },
+    {
+      "id": "strat04",
+      "nom": "Feedback descriptif et actionnable",
+      "principe": "Un retour utile nomme un point réussi et une étape précise à reprendre, plutôt qu'un jugement global sur la personne.",
+      "gestes": [
+        "Remplacer les adjectifs généraux par une phrase d'action.",
+        "Citer un élément correct de la production.",
+        "Laisser un espace pour une nouvelle tentative.",
+        "Demander à l'élève de reformuler ce qu'il va changer."
+      ],
+      "vigilance": "La précision du commentaire ne suffit pas s'il n'existe aucun temps pour le lire et y répondre.",
+      "referenceIds": [
+        "ref-wisniewski2020",
+        "ref-bandura1997",
+        "ref-schultz1997",
+        "ref-csen-gestes"
+      ]
+    },
+    {
+      "id": "strat05",
+      "nom": "Étayage gradué et retrait de l'aide",
+      "principe": "L'aide est fournie selon le besoin observé, puis retirée par étapes ; la part de décision de l'élève reste identifiée à chaque séance.",
+      "gestes": [
+        "Désigner explicitement la décision qui revient à l'élève.",
+        "Laisser un court délai avant toute aide gestuelle.",
+        "Préférer une aide verbale à une prise en main.",
+        "Noter la nature de l'aide et la réévaluer avec l'accompagnant."
+      ],
+      "vigilance": "Le retrait ne doit jamais être imposé pendant une évaluation notée ni supprimer une condition de sécurité.",
+      "referenceIds": [
+        "ref-eef-send",
+        "ref-bandura1997",
+        "ref-diamond2013",
+        "ref-circulaire2015"
+      ]
+    },
+    {
+      "id": "strat06",
+      "nom": "Rituel de régulation et espace de retrait",
+      "principe": "Un temps de pause accessible sans condition permet de revenir à la tâche ; il ne s'agit ni d'une récompense ni d'une sanction.",
+      "gestes": [
+        "Repérer la source de stimulation qui change brutalement.",
+        "Rendre l'espace de retrait accessible à tous, sans autorisation individuelle.",
+        "Demander à l'élève de noter l'étape en cours avant de partir.",
+        "Prévoir un geste de retour au travail à la fin de la pause."
+      ],
+      "vigilance": "Le retrait peut devenir évitement : le rituel de retour est indispensable, et les temps de pause ne doivent jamais être retirés comme sanction.",
+      "referenceIds": [
+        "ref-diamond2013",
+        "ref-ryan2020",
+        "ref-eef-send",
+        "ref-loi2005"
+      ]
+    },
+    {
+      "id": "strat07",
+      "nom": "Supports visuels et accessibilité",
+      "principe": "Rendre l'information visible et accessible réduit la charge de mémorisation sans réduire le niveau de l'activité.",
+      "gestes": [
+        "Afficher l'ordre des étapes avant de parler.",
+        "Utiliser des pictogrammes ou un plan simplifié.",
+        "Agrandir les supports quand le texte est petit.",
+        "Vérifier que le support est consultable au moment utile."
+      ],
+      "vigilance": "Un support non utilisé au bon moment n'aide pas ; l'accessibilité est à vérifier avec l'élève, pas à supposer.",
+      "referenceIds": [
+        "ref-cast2024",
+        "ref-sweller2011",
+        "ref-decret2017",
+        "ref-loi2005"
+      ]
+    },
+    {
+      "id": "strat08",
+      "nom": "Explicitation du but et de l'usage",
+      "principe": "Avant une tâche qui paraît sans intérêt, montrer ce qu'elle permet de faire et garder cet usage visible pendant l'activité.",
+      "gestes": [
+        "Répondre à la question « à quoi ça sert ? » par un exemple concret.",
+        "Afficher la question de recherche au-dessus du support.",
+        "Montrer une réussite possible avant d'exiger une production longue.",
+        "Faire formuler le but par l'élève lui-même."
+      ],
+      "vigilance": "L'usage montré doit être réel : promettre une récompense ou une sortie incertaine crée une nouvelle attente.",
+      "referenceIds": [
+        "ref-deci1999",
+        "ref-ryan2020",
+        "ref-howard2021",
+        "ref-cerasoli2014"
+      ]
+    },
+    {
+      "id": "strat09",
+      "nom": "Demande d'aide entraînée",
+      "principe": "La demande d'aide est une compétence à enseigner : elle devient plus précise quand l'élève sait nommer l'étape bloquée.",
+      "gestes": [
+        "Donner une phrase courte : « je bloque à l'étape… ».",
+        "Répondre d'abord à l'étape nommée, pas à la personne.",
+        "Féliciter la précision de la demande, pas la vitesse.",
+        "Distinguer aide apportée et décision rendue à l'élève."
+      ],
+      "vigilance": "Une demande systématiquement satisfaite par l'adulte peut empêcher l'essai personnel ; garder un délai court avant de répondre.",
+      "referenceIds": [
+        "ref-fredricks2004",
+        "ref-csen-gestes",
+        "ref-bandura1997",
+        "ref-wisniewski2020"
+      ]
+    },
+    {
+      "id": "strat10",
+      "nom": "Auto-évaluation et métacognition",
+      "principe": "Faire comparer deux essais ou nommer la stratégie utilisée rend le progrès visible sans dépendre d'une note.",
+      "gestes": [
+        "Conserver une première version même imparfaite.",
+        "Demander à l'élève ce qu'il a changé et pourquoi.",
+        "Faire choisir la version à garder.",
+        "Noter la stratégie employée, pas seulement le résultat."
+      ],
+      "vigilance": "L'auto-évaluation ne doit pas devenir un interrogatoire ni un outil de classement entre élèves.",
+      "referenceIds": [
+        "ref-wisniewski2020",
+        "ref-eef-meta",
+        "ref-bandura1997",
+        "ref-deci1999"
+      ]
+    },
+    {
+      "id": "strat11",
+      "nom": "Défi optionnel et complexification",
+      "principe": "Quand une tâche est terminée trop vite, proposer un défi avec une hypothèse et un critère explicites plutôt qu'une quantité supplémentaire identique.",
+      "gestes": [
+        "Prévoir le défi bonus dès la distribution.",
+        "Demander une hypothèse courte avant la manipulation.",
+        "Limiter le temps du défi pour préserver le rangement.",
+        "Faire tourner les rôles de démonstration entre les élèves."
+      ],
+      "vigilance": "Le défi ne doit pas devenir un privilège ni une obligation faite aux élèves rapides d'aider les autres.",
+      "referenceIds": [
+        "ref-deci1999",
+        "ref-ryan2020",
+        "ref-cerasoli2014",
+        "ref-bandura1997"
+      ]
+    },
+    {
+      "id": "strat12",
+      "nom": "Concertation et faits partagés",
+      "principe": "Les professionnels décrivent des moments datés et décident d'un essai limité avec une date de réévaluation, sans poser de diagnostic.",
+      "gestes": [
+        "Noter le moment de séance et le format de consigne.",
+        "Remplacer les adjectifs généraux par des gestes observés.",
+        "Tester un seul aménagement à la fois.",
+        "Réécrire la synthèse avec l'élève et la dater."
+      ],
+      "vigilance": "Une synthèse figée rend les observations contraires invisibles ; la concertation reste révisable et ne prescrit pas de catégorie diagnostique.",
+      "referenceIds": [
+        "ref-csen-gestes",
+        "ref-fredricks2004",
+        "ref-eef-send",
+        "ref-pps",
+        "ref-circulaire2015"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+name: Déploiement GitHub Pages
+
+# Publication automatique du build statique après la réussite de tous les contrôles.
+# Les tests s'exécutent d'abord sur le build réel, service worker compris.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  verifier-et-construire:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupération du dépôt
+        uses: actions/checkout@v4
+
+      - name: Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Dépendances
+        run: npm install --no-audit --no-fund
+
+      - name: Navigateur de test
+        run: npx playwright install --with-deps chromium
+
+      - name: Validation des données
+        run: node tools/validate-data.mjs
+
+      - name: Tests unitaires et typage
+        run: npx tsc --noEmit && npx vitest run
+
+      # Les visuels sont déjà fournis ; la regeneration Pillow n'est pas nécessaire en CI.
+      - name: Tests de parcours sur le build de production
+        run: npx playwright test --reporter=list
+
+      - name: Build de production
+        run: |
+          node tools/copy-assets.mjs
+          npx tsc --noEmit
+          npx vite build
+          node tools/generate-sw.mjs
+          touch dist/.nojekyll
+
+      - name: Contrôle du contenu publié
+        run: |
+          test -f dist/index.html
+          test -f dist/manifest.webmanifest
+          test -f dist/sw.js
+          test -f dist/data/situations/situations.json
+          test -f dist/assets/icons/icon-192.png
+
+      - name: Préparation de l'artefact Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  publier:
+    needs: verifier-et-construire
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploiement.outputs.page_url }}
+    steps:
+      - name: Publication
+        id: deploiement
+        uses: actions/deploy-pages@v4
